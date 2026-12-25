@@ -1,0 +1,4 @@
+specimen_concept_id,specimen_type_concept_id,anatomic_site_concept_id,n_records,n_persons,specimen_concept_name,specimen_concept_vocabulary,specimen_concept_code,specimen_concept_standard,specimen_type_concept_name,specimen_type_concept_vocabulary,specimen_type_concept_code,specimen_type_concept_standard,anatomic_site_concept_name,anatomic_site_concept_vocabulary,anatomic_site_concept_code,anatomic_site_concept_standard
+4001225,32809,,4010,3860,Blood specimen,SNOMED,119297000,S,Case Report Form,Type Concept,OMOP4976882,S,,,,
+4048506,32809,,3380,1610,Specimen,SNOMED,123038009,S,Case Report Form,Type Concept,OMOP4976882,S,,,,
+4046280,32809,,1110,1020,Urine specimen,SNOMED,122575003,S,Case Report Form,Type Concept,OMOP4976882,S,,,,

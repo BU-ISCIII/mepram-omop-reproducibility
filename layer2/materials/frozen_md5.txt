@@ -1,0 +1,15 @@
+# md5 of the materials frozen before the series. Files of this folder have the same md5, except the profile, which is reduced here.
+0a4459218f3606b51fd6cf754e6f5b82 *BRIEF.md
+1754df91a222ba3bc4d3959c9c3e20e4 *inputs/S1_Table_data_dictionary.txt
+a33003823e9ca80ed1f2b0f9e6fdf9a5 *inputs/rows.csv
+90d971cb08ab8d3f47e42548e0dcc83b *inputs/table_shells.md
+eaca687dbec71c5493a983c3cc157634 *inputs_rules/ETL_basic_rules.md
+2fe804a5054e5d3f9c7c69080756858c *expert_practice.md
+a5afff507594d5558127f1479463a7bc *profile (full version, not distributed)/achilles_results.csv
+0198b72f951c7233ab45a4c6d397b151 *profile (full version, not distributed)/achilles_results_dist.csv
+a58ef48e75b35021aebc0fb440b3d0bd *profile (full version, not distributed)/ext01_specimen.csv
+2504672cb3331e83d219580b609a36c3 *profile (full version, not distributed)/ext02_event_links.csv
+d181a5e0b979c03f81327712f64dd0a5 *profile (full version, not distributed)/ext03_fact_relationship.csv
+1e5fa0b86b24bd58685e01a6084ea753 *profile (full version, not distributed)/ext04_episode_events.csv
+6149c81fe4a0015425d2febbd8561a43 *profile (full version, not distributed)/ext05_visit_linkage.csv
+5e4306bed922711606d10d4f7c6193da *profile (full version, not distributed)/ext06_source_to_standard.csv

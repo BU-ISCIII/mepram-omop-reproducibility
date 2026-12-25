@@ -1,0 +1,6 @@
+item,value
+raw_csv_md5,241bdd07af4bc606fa99af0f89436d8f
+reference_tables,"S3-S5 Table of the article; they give the layout of the cells and the printed values"
+verified_analysis,"values computed with the rules of reference/rules.csv from the REDCap export (3855 patients) and from the OMOP instance loaded from it by the MePRAM-Cohort ETL; last verified on 21-12-2026"
+omop_instance,"OMOP-CDM v5.4 instance of MePRAM-Cohort (PostgreSQL) loaded on 21-12-2026 by the MePRAM-Cohort ETL from the REDCap export; vocabulary v5.0 27-AUG-25 (SNOMED CT International Edition 2025-02-01, LOINC 2.80, RxNorm 20250602); 3855 persons, 3855 visits, 33323 condition_occurrence, 159136 observation, 74022 measurement, 10713 drug_exposure and 18104 fact_relationship rows"
+software,R 4.5.2; data.table 1.17.8; DBI 1.3.0; RPostgres 1.4.10

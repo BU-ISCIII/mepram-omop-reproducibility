@@ -1,0 +1,943 @@
+row_id,column,statistic,appendix,section,row,analysts,analysts_reproducing,analysts_reproducing_source_groups,votes,votes_reproducing,analysts_missing,systematic
+s3_04,Overall,%,3,Sociodemographic data,Patients,15,15,15,5,5,0,FALSE
+s3_04,Overall,n,3,Sociodemographic data,Patients,15,15,15,5,5,0,FALSE
+s3_04,Sepsis+/BC+,%,3,Sociodemographic data,Patients,15,9,15,5,5,6,FALSE
+s3_04,Sepsis+/BC+,n,3,Sociodemographic data,Patients,15,9,15,5,4,6,FALSE
+s3_04,Sepsis+/BC-,%,3,Sociodemographic data,Patients,15,9,15,5,4,6,FALSE
+s3_04,Sepsis+/BC-,n,3,Sociodemographic data,Patients,15,9,15,5,4,6,FALSE
+s3_04,Sepsis-/BC+,%,3,Sociodemographic data,Patients,15,9,15,5,5,6,FALSE
+s3_04,Sepsis-/BC+,n,3,Sociodemographic data,Patients,15,9,15,5,5,6,FALSE
+s3_04,Sepsis-/BC-,%,3,Sociodemographic data,Patients,15,15,15,5,5,0,FALSE
+s3_04,Sepsis-/BC-,n,3,Sociodemographic data,Patients,15,9,15,5,5,6,FALSE
+s3_05,Overall,IQR,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_05,Overall,median,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_05,Sepsis+/BC+,IQR,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_05,Sepsis+/BC+,median,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_05,Sepsis+/BC-,IQR,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_05,Sepsis+/BC-,median,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_05,Sepsis-/BC+,IQR,3,Sociodemographic data,Age [median (IQR)],15,13,15,5,5,2,FALSE
+s3_05,Sepsis-/BC+,median,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_05,Sepsis-/BC-,IQR,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_05,Sepsis-/BC-,median,3,Sociodemographic data,Age [median (IQR)],15,15,15,5,5,0,FALSE
+s3_06,Overall,%,3,Sociodemographic data,Over 65,15,15,15,5,5,0,FALSE
+s3_06,Overall,n,3,Sociodemographic data,Over 65,15,15,15,5,5,0,FALSE
+s3_06,Sepsis+/BC+,%,3,Sociodemographic data,Over 65,15,9,15,5,4,6,FALSE
+s3_06,Sepsis+/BC+,n,3,Sociodemographic data,Over 65,15,9,15,5,5,6,FALSE
+s3_06,Sepsis+/BC-,%,3,Sociodemographic data,Over 65,15,9,15,5,4,6,FALSE
+s3_06,Sepsis+/BC-,n,3,Sociodemographic data,Over 65,15,9,15,5,5,6,FALSE
+s3_06,Sepsis-/BC+,%,3,Sociodemographic data,Over 65,15,13,15,5,5,2,FALSE
+s3_06,Sepsis-/BC+,n,3,Sociodemographic data,Over 65,15,9,15,5,5,6,FALSE
+s3_06,Sepsis-/BC-,%,3,Sociodemographic data,Over 65,15,13,15,5,5,2,FALSE
+s3_06,Sepsis-/BC-,n,3,Sociodemographic data,Over 65,15,9,15,5,5,6,FALSE
+s3_07,Overall,%,3,Sociodemographic data,Men,15,15,15,5,5,0,FALSE
+s3_07,Overall,n,3,Sociodemographic data,Men,15,15,15,5,5,0,FALSE
+s3_07,Sepsis+/BC+,%,3,Sociodemographic data,Men,15,13,15,5,4,2,FALSE
+s3_07,Sepsis+/BC+,n,3,Sociodemographic data,Men,15,9,15,5,4,6,FALSE
+s3_07,Sepsis+/BC-,%,3,Sociodemographic data,Men,15,13,15,5,4,2,FALSE
+s3_07,Sepsis+/BC-,n,3,Sociodemographic data,Men,15,9,15,5,4,6,FALSE
+s3_07,Sepsis-/BC+,%,3,Sociodemographic data,Men,15,9,15,5,5,6,FALSE
+s3_07,Sepsis-/BC+,n,3,Sociodemographic data,Men,15,11,15,5,5,4,FALSE
+s3_07,Sepsis-/BC-,%,3,Sociodemographic data,Men,15,9,15,5,5,6,FALSE
+s3_07,Sepsis-/BC-,n,3,Sociodemographic data,Men,15,11,15,5,5,4,FALSE
+s3_09,Overall,%,3,Symptoms,Fever,15,15,15,5,5,0,FALSE
+s3_09,Overall,n,3,Symptoms,Fever,15,15,15,5,5,0,FALSE
+s3_09,Sepsis+/BC+,%,3,Symptoms,Fever,15,9,15,5,4,6,FALSE
+s3_09,Sepsis+/BC+,n,3,Symptoms,Fever,15,9,15,5,5,6,FALSE
+s3_09,Sepsis+/BC-,%,3,Symptoms,Fever,15,9,15,5,4,6,FALSE
+s3_09,Sepsis+/BC-,n,3,Symptoms,Fever,15,9,15,5,5,6,FALSE
+s3_09,Sepsis-/BC+,%,3,Symptoms,Fever,15,13,15,5,5,2,FALSE
+s3_09,Sepsis-/BC+,n,3,Symptoms,Fever,15,11,15,5,5,4,FALSE
+s3_09,Sepsis-/BC-,%,3,Symptoms,Fever,15,13,15,5,5,2,FALSE
+s3_09,Sepsis-/BC-,n,3,Symptoms,Fever,15,11,15,5,5,4,FALSE
+s3_10,Overall,%,3,Symptoms,Shortness of breath,15,15,15,5,5,0,FALSE
+s3_10,Overall,n,3,Symptoms,Shortness of breath,15,15,15,5,5,0,FALSE
+s3_10,Sepsis+/BC+,%,3,Symptoms,Shortness of breath,15,13,15,5,4,2,FALSE
+s3_10,Sepsis+/BC+,n,3,Symptoms,Shortness of breath,15,9,15,5,5,6,FALSE
+s3_10,Sepsis+/BC-,%,3,Symptoms,Shortness of breath,15,13,15,5,5,2,FALSE
+s3_10,Sepsis+/BC-,n,3,Symptoms,Shortness of breath,15,9,15,5,5,6,FALSE
+s3_10,Sepsis-/BC+,%,3,Symptoms,Shortness of breath,15,15,15,5,5,0,FALSE
+s3_10,Sepsis-/BC+,n,3,Symptoms,Shortness of breath,15,15,15,5,5,0,FALSE
+s3_10,Sepsis-/BC-,%,3,Symptoms,Shortness of breath,15,11,15,5,5,4,FALSE
+s3_10,Sepsis-/BC-,n,3,Symptoms,Shortness of breath,15,15,15,5,5,0,FALSE
+s3_11,Overall,%,3,Symptoms,Cough,15,15,15,5,5,0,FALSE
+s3_11,Overall,n,3,Symptoms,Cough,15,15,15,5,5,0,FALSE
+s3_11,Sepsis+/BC+,%,3,Symptoms,Cough,15,11,15,5,5,4,FALSE
+s3_11,Sepsis+/BC+,n,3,Symptoms,Cough,15,13,15,5,5,2,FALSE
+s3_11,Sepsis+/BC-,%,3,Symptoms,Cough,15,9,15,5,5,6,FALSE
+s3_11,Sepsis+/BC-,n,3,Symptoms,Cough,15,13,15,5,5,2,FALSE
+s3_11,Sepsis-/BC+,%,3,Symptoms,Cough,15,9,15,5,5,6,FALSE
+s3_11,Sepsis-/BC+,n,3,Symptoms,Cough,15,15,15,5,5,0,FALSE
+s3_11,Sepsis-/BC-,%,3,Symptoms,Cough,15,15,15,5,5,0,FALSE
+s3_11,Sepsis-/BC-,n,3,Symptoms,Cough,15,15,15,5,5,0,FALSE
+s3_12,Overall,%,3,Symptoms,Abdominal pain,15,14,14,5,5,1,FALSE
+s3_12,Overall,n,3,Symptoms,Abdominal pain,15,14,14,5,5,1,FALSE
+s3_12,Sepsis+/BC+,%,3,Symptoms,Abdominal pain,15,10,14,5,5,5,FALSE
+s3_12,Sepsis+/BC+,n,3,Symptoms,Abdominal pain,15,8,14,5,5,7,FALSE
+s3_12,Sepsis+/BC-,%,3,Symptoms,Abdominal pain,15,8,14,5,5,7,FALSE
+s3_12,Sepsis+/BC-,n,3,Symptoms,Abdominal pain,15,8,14,5,5,7,FALSE
+s3_12,Sepsis-/BC+,%,3,Symptoms,Abdominal pain,15,8,14,5,5,7,FALSE
+s3_12,Sepsis-/BC+,n,3,Symptoms,Abdominal pain,15,14,14,5,5,1,FALSE
+s3_12,Sepsis-/BC-,%,3,Symptoms,Abdominal pain,15,14,14,5,5,1,FALSE
+s3_12,Sepsis-/BC-,n,3,Symptoms,Abdominal pain,15,14,14,5,5,1,FALSE
+s3_13,Overall,%,3,Symptoms,Vomiting,15,15,15,5,5,0,FALSE
+s3_13,Overall,n,3,Symptoms,Vomiting,15,15,15,5,5,0,FALSE
+s3_13,Sepsis+/BC+,%,3,Symptoms,Vomiting,15,9,15,5,4,6,FALSE
+s3_13,Sepsis+/BC+,n,3,Symptoms,Vomiting,15,9,15,5,4,6,FALSE
+s3_13,Sepsis+/BC-,%,3,Symptoms,Vomiting,15,9,15,5,4,6,FALSE
+s3_13,Sepsis+/BC-,n,3,Symptoms,Vomiting,15,9,15,5,4,6,FALSE
+s3_13,Sepsis-/BC+,%,3,Symptoms,Vomiting,15,13,15,5,5,2,FALSE
+s3_13,Sepsis-/BC+,n,3,Symptoms,Vomiting,15,13,15,5,5,2,FALSE
+s3_13,Sepsis-/BC-,%,3,Symptoms,Vomiting,15,11,15,5,5,4,FALSE
+s3_13,Sepsis-/BC-,n,3,Symptoms,Vomiting,15,13,15,5,5,2,FALSE
+s3_14,Overall,%,3,Symptoms,Dysuria,15,15,15,5,5,0,FALSE
+s3_14,Overall,n,3,Symptoms,Dysuria,15,15,15,5,5,0,FALSE
+s3_14,Sepsis+/BC+,%,3,Symptoms,Dysuria,15,9,15,5,5,6,FALSE
+s3_14,Sepsis+/BC+,n,3,Symptoms,Dysuria,15,11,15,5,5,4,FALSE
+s3_14,Sepsis+/BC-,%,3,Symptoms,Dysuria,15,9,15,5,5,6,FALSE
+s3_14,Sepsis+/BC-,n,3,Symptoms,Dysuria,15,11,15,5,5,4,FALSE
+s3_14,Sepsis-/BC+,%,3,Symptoms,Dysuria,15,15,15,5,5,0,FALSE
+s3_14,Sepsis-/BC+,n,3,Symptoms,Dysuria,15,15,15,5,5,0,FALSE
+s3_14,Sepsis-/BC-,%,3,Symptoms,Dysuria,15,15,15,5,5,0,FALSE
+s3_14,Sepsis-/BC-,n,3,Symptoms,Dysuria,15,15,15,5,5,0,FALSE
+s3_15,Overall,%,3,Symptoms,Diarrhoea,15,15,15,5,5,0,FALSE
+s3_15,Overall,n,3,Symptoms,Diarrhoea,15,15,15,5,5,0,FALSE
+s3_15,Sepsis+/BC+,%,3,Symptoms,Diarrhoea,15,11,15,5,5,4,FALSE
+s3_15,Sepsis+/BC+,n,3,Symptoms,Diarrhoea,15,13,15,5,5,2,FALSE
+s3_15,Sepsis+/BC-,%,3,Symptoms,Diarrhoea,15,11,15,5,4,4,FALSE
+s3_15,Sepsis+/BC-,n,3,Symptoms,Diarrhoea,15,13,15,5,5,2,FALSE
+s3_15,Sepsis-/BC+,%,3,Symptoms,Diarrhoea,15,9,15,5,5,6,FALSE
+s3_15,Sepsis-/BC+,n,3,Symptoms,Diarrhoea,15,15,15,5,5,0,FALSE
+s3_15,Sepsis-/BC-,%,3,Symptoms,Diarrhoea,15,15,15,5,5,0,FALSE
+s3_15,Sepsis-/BC-,n,3,Symptoms,Diarrhoea,15,15,15,5,5,0,FALSE
+s3_16,Overall,%,3,Symptoms,Pain in the renal fossa,15,15,15,5,5,0,FALSE
+s3_16,Overall,n,3,Symptoms,Pain in the renal fossa,15,15,15,5,5,0,FALSE
+s3_16,Sepsis+/BC+,%,3,Symptoms,Pain in the renal fossa,15,13,15,5,5,2,FALSE
+s3_16,Sepsis+/BC+,n,3,Symptoms,Pain in the renal fossa,15,15,15,5,5,0,FALSE
+s3_16,Sepsis+/BC-,%,3,Symptoms,Pain in the renal fossa,15,9,15,5,5,6,FALSE
+s3_16,Sepsis+/BC-,n,3,Symptoms,Pain in the renal fossa,15,15,15,5,5,0,FALSE
+s3_16,Sepsis-/BC+,%,3,Symptoms,Pain in the renal fossa,15,9,15,5,5,6,FALSE
+s3_16,Sepsis-/BC+,n,3,Symptoms,Pain in the renal fossa,15,15,15,5,5,0,FALSE
+s3_16,Sepsis-/BC-,%,3,Symptoms,Pain in the renal fossa,15,15,15,5,5,0,FALSE
+s3_16,Sepsis-/BC-,n,3,Symptoms,Pain in the renal fossa,15,15,15,5,5,0,FALSE
+s3_17,Overall,%,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_17,Overall,n,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_17,Sepsis+/BC+,%,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_17,Sepsis+/BC+,n,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_17,Sepsis+/BC-,%,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_17,Sepsis+/BC-,n,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_17,Sepsis-/BC+,%,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_17,Sepsis-/BC+,n,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_17,Sepsis-/BC-,%,3,Symptoms,Joint pain,15,11,15,5,5,4,FALSE
+s3_17,Sepsis-/BC-,n,3,Symptoms,Joint pain,15,15,15,5,5,0,FALSE
+s3_18,Overall,%,3,Symptoms,Nausea,15,15,15,5,5,0,FALSE
+s3_18,Overall,n,3,Symptoms,Nausea,15,15,15,5,5,0,FALSE
+s3_18,Sepsis+/BC+,%,3,Symptoms,Nausea,15,9,15,5,4,6,FALSE
+s3_18,Sepsis+/BC+,n,3,Symptoms,Nausea,15,9,15,5,4,6,FALSE
+s3_18,Sepsis+/BC-,%,3,Symptoms,Nausea,15,9,15,5,4,6,FALSE
+s3_18,Sepsis+/BC-,n,3,Symptoms,Nausea,15,9,15,5,4,6,FALSE
+s3_18,Sepsis-/BC+,%,3,Symptoms,Nausea,15,13,15,5,5,2,FALSE
+s3_18,Sepsis-/BC+,n,3,Symptoms,Nausea,15,13,15,5,5,2,FALSE
+s3_18,Sepsis-/BC-,%,3,Symptoms,Nausea,15,13,15,5,5,2,FALSE
+s3_18,Sepsis-/BC-,n,3,Symptoms,Nausea,15,13,15,5,5,2,FALSE
+s3_19,Overall,%,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_19,Overall,n,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_19,Sepsis+/BC+,%,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_19,Sepsis+/BC+,n,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_19,Sepsis+/BC-,%,3,Symptoms,Skin lesions,15,11,13,5,5,4,FALSE
+s3_19,Sepsis+/BC-,n,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_19,Sepsis-/BC+,%,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_19,Sepsis-/BC+,n,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_19,Sepsis-/BC-,%,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_19,Sepsis-/BC-,n,3,Symptoms,Skin lesions,15,13,13,5,5,2,FALSE
+s3_20,Overall,%,3,Symptoms,Cephalalgia,15,15,15,5,5,0,FALSE
+s3_20,Overall,n,3,Symptoms,Cephalalgia,15,15,15,5,5,0,FALSE
+s3_20,Sepsis+/BC+,%,3,Symptoms,Cephalalgia,15,13,15,5,5,2,FALSE
+s3_20,Sepsis+/BC+,n,3,Symptoms,Cephalalgia,15,15,15,5,5,0,FALSE
+s3_20,Sepsis+/BC-,%,3,Symptoms,Cephalalgia,15,15,15,5,5,0,FALSE
+s3_20,Sepsis+/BC-,n,3,Symptoms,Cephalalgia,15,15,15,5,5,0,FALSE
+s3_20,Sepsis-/BC+,%,3,Symptoms,Cephalalgia,15,13,15,5,5,2,FALSE
+s3_20,Sepsis-/BC+,n,3,Symptoms,Cephalalgia,15,13,15,5,5,2,FALSE
+s3_20,Sepsis-/BC-,%,3,Symptoms,Cephalalgia,15,13,15,5,5,2,FALSE
+s3_20,Sepsis-/BC-,n,3,Symptoms,Cephalalgia,15,13,15,5,5,2,FALSE
+s3_21,Overall,%,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_21,Overall,n,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_21,Sepsis+/BC+,%,3,Symptoms,Rib pain,15,13,15,5,5,2,FALSE
+s3_21,Sepsis+/BC+,n,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_21,Sepsis+/BC-,%,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_21,Sepsis+/BC-,n,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_21,Sepsis-/BC+,%,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_21,Sepsis-/BC+,n,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_21,Sepsis-/BC-,%,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_21,Sepsis-/BC-,n,3,Symptoms,Rib pain,15,15,15,5,5,0,FALSE
+s3_22,Overall,%,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_22,Overall,n,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_22,Sepsis+/BC+,%,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_22,Sepsis+/BC+,n,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_22,Sepsis+/BC-,%,3,Symptoms,Pollakiuria,15,9,15,5,5,6,FALSE
+s3_22,Sepsis+/BC-,n,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_22,Sepsis-/BC+,%,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_22,Sepsis-/BC+,n,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_22,Sepsis-/BC-,%,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_22,Sepsis-/BC-,n,3,Symptoms,Pollakiuria,15,15,15,5,5,0,FALSE
+s3_23,Overall,%,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Overall,n,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Sepsis+/BC+,%,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Sepsis+/BC+,n,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Sepsis+/BC-,%,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Sepsis+/BC-,n,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Sepsis-/BC+,%,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Sepsis-/BC+,n,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Sepsis-/BC-,%,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_23,Sepsis-/BC-,n,3,Symptoms,Mucous membranes lesions,15,15,15,5,5,0,FALSE
+s3_24,Overall,%,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_24,Overall,n,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_24,Sepsis+/BC+,%,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_24,Sepsis+/BC+,n,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_24,Sepsis+/BC-,%,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_24,Sepsis+/BC-,n,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_24,Sepsis-/BC+,%,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_24,Sepsis-/BC+,n,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_24,Sepsis-/BC-,%,3,Symptoms,Tenesmus,15,9,13,5,5,6,FALSE
+s3_24,Sepsis-/BC-,n,3,Symptoms,Tenesmus,15,13,13,5,5,2,FALSE
+s3_26,Overall,%,3,Signs,Tachycardia,15,15,15,5,5,0,FALSE
+s3_26,Overall,n,3,Signs,Tachycardia,15,15,15,5,5,0,FALSE
+s3_26,Sepsis+/BC+,%,3,Signs,Tachycardia,15,11,15,5,5,4,FALSE
+s3_26,Sepsis+/BC+,n,3,Signs,Tachycardia,15,9,15,5,4,6,FALSE
+s3_26,Sepsis+/BC-,%,3,Signs,Tachycardia,15,11,15,5,5,4,FALSE
+s3_26,Sepsis+/BC-,n,3,Signs,Tachycardia,15,9,15,5,4,6,FALSE
+s3_26,Sepsis-/BC+,%,3,Signs,Tachycardia,15,11,15,5,5,4,FALSE
+s3_26,Sepsis-/BC+,n,3,Signs,Tachycardia,15,9,15,5,5,6,FALSE
+s3_26,Sepsis-/BC-,%,3,Signs,Tachycardia,15,15,15,5,5,0,FALSE
+s3_26,Sepsis-/BC-,n,3,Signs,Tachycardia,15,9,15,5,5,6,FALSE
+s3_27,Overall,%,3,Signs,Hypoxaemia,15,14,14,5,5,1,FALSE
+s3_27,Overall,n,3,Signs,Hypoxaemia,15,14,14,5,5,1,FALSE
+s3_27,Sepsis+/BC+,%,3,Signs,Hypoxaemia,15,12,14,5,5,3,FALSE
+s3_27,Sepsis+/BC+,n,3,Signs,Hypoxaemia,15,8,14,5,5,7,FALSE
+s3_27,Sepsis+/BC-,%,3,Signs,Hypoxaemia,15,12,14,5,5,3,FALSE
+s3_27,Sepsis+/BC-,n,3,Signs,Hypoxaemia,15,8,14,5,5,7,FALSE
+s3_27,Sepsis-/BC+,%,3,Signs,Hypoxaemia,15,14,14,5,5,1,FALSE
+s3_27,Sepsis-/BC+,n,3,Signs,Hypoxaemia,15,14,14,5,5,1,FALSE
+s3_27,Sepsis-/BC-,%,3,Signs,Hypoxaemia,15,14,14,5,5,1,FALSE
+s3_27,Sepsis-/BC-,n,3,Signs,Hypoxaemia,15,14,14,5,5,1,FALSE
+s3_28,Overall,%,3,Signs,Hypotension,15,15,15,5,5,0,FALSE
+s3_28,Overall,n,3,Signs,Hypotension,15,15,15,5,5,0,FALSE
+s3_28,Sepsis+/BC+,%,3,Signs,Hypotension,15,13,15,5,4,2,FALSE
+s3_28,Sepsis+/BC+,n,3,Signs,Hypotension,15,9,15,5,4,6,FALSE
+s3_28,Sepsis+/BC-,%,3,Signs,Hypotension,15,9,15,5,4,6,FALSE
+s3_28,Sepsis+/BC-,n,3,Signs,Hypotension,15,9,15,5,4,6,FALSE
+s3_28,Sepsis-/BC+,%,3,Signs,Hypotension,15,11,15,5,5,4,FALSE
+s3_28,Sepsis-/BC+,n,3,Signs,Hypotension,15,15,15,5,5,0,FALSE
+s3_28,Sepsis-/BC-,%,3,Signs,Hypotension,15,15,15,5,5,0,FALSE
+s3_28,Sepsis-/BC-,n,3,Signs,Hypotension,15,15,15,5,5,0,FALSE
+s3_29,Overall,%,3,Signs,Fever,15,15,15,5,5,0,FALSE
+s3_29,Overall,n,3,Signs,Fever,15,15,15,5,5,0,FALSE
+s3_29,Sepsis+/BC+,%,3,Signs,Fever,15,9,15,5,5,6,FALSE
+s3_29,Sepsis+/BC+,n,3,Signs,Fever,15,9,15,5,4,6,FALSE
+s3_29,Sepsis+/BC-,%,3,Signs,Fever,15,9,15,5,4,6,FALSE
+s3_29,Sepsis+/BC-,n,3,Signs,Fever,15,9,15,5,4,6,FALSE
+s3_29,Sepsis-/BC+,%,3,Signs,Fever,15,9,15,5,5,6,FALSE
+s3_29,Sepsis-/BC+,n,3,Signs,Fever,15,15,15,5,5,0,FALSE
+s3_29,Sepsis-/BC-,%,3,Signs,Fever,15,15,15,5,5,0,FALSE
+s3_29,Sepsis-/BC-,n,3,Signs,Fever,15,15,15,5,5,0,FALSE
+s3_30,Overall,%,3,Signs,Tachypnoea,15,15,15,5,5,0,FALSE
+s3_30,Overall,n,3,Signs,Tachypnoea,15,15,15,5,5,0,FALSE
+s3_30,Sepsis+/BC+,%,3,Signs,Tachypnoea,15,15,15,5,5,0,FALSE
+s3_30,Sepsis+/BC+,n,3,Signs,Tachypnoea,15,9,15,5,5,6,FALSE
+s3_30,Sepsis+/BC-,%,3,Signs,Tachypnoea,15,9,15,5,4,6,FALSE
+s3_30,Sepsis+/BC-,n,3,Signs,Tachypnoea,15,9,15,5,5,6,FALSE
+s3_30,Sepsis-/BC+,%,3,Signs,Tachypnoea,15,11,15,5,5,4,FALSE
+s3_30,Sepsis-/BC+,n,3,Signs,Tachypnoea,15,11,15,5,5,4,FALSE
+s3_30,Sepsis-/BC-,%,3,Signs,Tachypnoea,15,15,15,5,5,0,FALSE
+s3_30,Sepsis-/BC-,n,3,Signs,Tachypnoea,15,11,15,5,5,4,FALSE
+s3_31,Overall,%,3,Signs,Altered mental status,15,14,14,5,5,1,FALSE
+s3_31,Overall,n,3,Signs,Altered mental status,15,14,14,5,5,1,FALSE
+s3_31,Sepsis+/BC+,%,3,Signs,Altered mental status,15,12,14,5,4,3,FALSE
+s3_31,Sepsis+/BC+,n,3,Signs,Altered mental status,15,8,14,5,5,7,FALSE
+s3_31,Sepsis+/BC-,%,3,Signs,Altered mental status,15,12,14,5,5,3,FALSE
+s3_31,Sepsis+/BC-,n,3,Signs,Altered mental status,15,8,14,5,5,7,FALSE
+s3_31,Sepsis-/BC+,%,3,Signs,Altered mental status,15,14,14,5,5,1,FALSE
+s3_31,Sepsis-/BC+,n,3,Signs,Altered mental status,15,14,14,5,5,1,FALSE
+s3_31,Sepsis-/BC-,%,3,Signs,Altered mental status,15,14,14,5,5,1,FALSE
+s3_31,Sepsis-/BC-,n,3,Signs,Altered mental status,15,14,14,5,5,1,FALSE
+s3_32,Overall,%,3,Signs,Hypothermia,15,15,15,5,5,0,FALSE
+s3_32,Overall,n,3,Signs,Hypothermia,15,15,15,5,5,0,FALSE
+s3_32,Sepsis+/BC+,%,3,Signs,Hypothermia,15,9,15,5,4,6,FALSE
+s3_32,Sepsis+/BC+,n,3,Signs,Hypothermia,15,15,15,5,5,0,FALSE
+s3_32,Sepsis+/BC-,%,3,Signs,Hypothermia,15,13,15,5,5,2,FALSE
+s3_32,Sepsis+/BC-,n,3,Signs,Hypothermia,15,15,15,5,5,0,FALSE
+s3_32,Sepsis-/BC+,%,3,Signs,Hypothermia,15,15,15,5,5,0,FALSE
+s3_32,Sepsis-/BC+,n,3,Signs,Hypothermia,15,15,15,5,5,0,FALSE
+s3_32,Sepsis-/BC-,%,3,Signs,Hypothermia,15,15,15,5,5,0,FALSE
+s3_32,Sepsis-/BC-,n,3,Signs,Hypothermia,15,15,15,5,5,0,FALSE
+s3_34,Overall,%,3,Comorbidities,Diabetes,15,15,15,5,5,0,FALSE
+s3_34,Overall,n,3,Comorbidities,Diabetes,15,15,15,5,5,0,FALSE
+s3_34,Sepsis+/BC+,%,3,Comorbidities,Diabetes,15,9,15,5,4,6,FALSE
+s3_34,Sepsis+/BC+,n,3,Comorbidities,Diabetes,15,9,15,5,5,6,FALSE
+s3_34,Sepsis+/BC-,%,3,Comorbidities,Diabetes,15,11,15,5,5,4,FALSE
+s3_34,Sepsis+/BC-,n,3,Comorbidities,Diabetes,15,9,15,5,5,6,FALSE
+s3_34,Sepsis-/BC+,%,3,Comorbidities,Diabetes,15,11,15,5,5,4,FALSE
+s3_34,Sepsis-/BC+,n,3,Comorbidities,Diabetes,15,13,15,5,5,2,FALSE
+s3_34,Sepsis-/BC-,%,3,Comorbidities,Diabetes,15,13,15,5,5,2,FALSE
+s3_34,Sepsis-/BC-,n,3,Comorbidities,Diabetes,15,13,15,5,5,2,FALSE
+s3_35,Overall,%,3,Comorbidities,Immunosuppression,15,15,15,5,5,0,FALSE
+s3_35,Overall,n,3,Comorbidities,Immunosuppression,15,15,15,5,5,0,FALSE
+s3_35,Sepsis+/BC+,%,3,Comorbidities,Immunosuppression,15,15,15,5,4,0,FALSE
+s3_35,Sepsis+/BC+,n,3,Comorbidities,Immunosuppression,15,9,15,5,4,6,FALSE
+s3_35,Sepsis+/BC-,%,3,Comorbidities,Immunosuppression,15,15,15,5,5,0,FALSE
+s3_35,Sepsis+/BC-,n,3,Comorbidities,Immunosuppression,15,9,15,5,4,6,FALSE
+s3_35,Sepsis-/BC+,%,3,Comorbidities,Immunosuppression,15,9,15,5,5,6,FALSE
+s3_35,Sepsis-/BC+,n,3,Comorbidities,Immunosuppression,15,9,15,5,5,6,FALSE
+s3_35,Sepsis-/BC-,%,3,Comorbidities,Immunosuppression,15,9,15,5,5,6,FALSE
+s3_35,Sepsis-/BC-,n,3,Comorbidities,Immunosuppression,15,9,15,5,5,6,FALSE
+s3_36,Overall,%,3,Comorbidities,Neoplasia,15,15,15,5,5,0,FALSE
+s3_36,Overall,n,3,Comorbidities,Neoplasia,15,15,15,5,5,0,FALSE
+s3_36,Sepsis+/BC+,%,3,Comorbidities,Neoplasia,15,9,15,5,4,6,FALSE
+s3_36,Sepsis+/BC+,n,3,Comorbidities,Neoplasia,15,9,15,5,4,6,FALSE
+s3_36,Sepsis+/BC-,%,3,Comorbidities,Neoplasia,15,13,15,5,4,2,FALSE
+s3_36,Sepsis+/BC-,n,3,Comorbidities,Neoplasia,15,9,15,5,4,6,FALSE
+s3_36,Sepsis-/BC+,%,3,Comorbidities,Neoplasia,15,13,15,5,5,2,FALSE
+s3_36,Sepsis-/BC+,n,3,Comorbidities,Neoplasia,15,13,15,5,5,2,FALSE
+s3_36,Sepsis-/BC-,%,3,Comorbidities,Neoplasia,15,13,15,5,5,2,FALSE
+s3_36,Sepsis-/BC-,n,3,Comorbidities,Neoplasia,15,13,15,5,5,2,FALSE
+s3_37,Overall,%,3,Comorbidities,Chronic kidney disease,15,15,15,5,5,0,FALSE
+s3_37,Overall,n,3,Comorbidities,Chronic kidney disease,15,15,15,5,5,0,FALSE
+s3_37,Sepsis+/BC+,%,3,Comorbidities,Chronic kidney disease,15,13,15,5,5,2,FALSE
+s3_37,Sepsis+/BC+,n,3,Comorbidities,Chronic kidney disease,15,13,15,5,5,2,FALSE
+s3_37,Sepsis+/BC-,%,3,Comorbidities,Chronic kidney disease,15,11,15,5,5,4,FALSE
+s3_37,Sepsis+/BC-,n,3,Comorbidities,Chronic kidney disease,15,13,15,5,5,2,FALSE
+s3_37,Sepsis-/BC+,%,3,Comorbidities,Chronic kidney disease,15,15,15,5,5,0,FALSE
+s3_37,Sepsis-/BC+,n,3,Comorbidities,Chronic kidney disease,15,15,15,5,5,0,FALSE
+s3_37,Sepsis-/BC-,%,3,Comorbidities,Chronic kidney disease,15,15,15,5,5,0,FALSE
+s3_37,Sepsis-/BC-,n,3,Comorbidities,Chronic kidney disease,15,15,15,5,5,0,FALSE
+s3_38,Overall,%,3,Comorbidities,Congestive heart failure,15,15,15,5,5,0,FALSE
+s3_38,Overall,n,3,Comorbidities,Congestive heart failure,15,15,15,5,5,0,FALSE
+s3_38,Sepsis+/BC+,%,3,Comorbidities,Congestive heart failure,15,13,15,5,5,2,FALSE
+s3_38,Sepsis+/BC+,n,3,Comorbidities,Congestive heart failure,15,15,15,5,5,0,FALSE
+s3_38,Sepsis+/BC-,%,3,Comorbidities,Congestive heart failure,15,9,15,5,4,6,FALSE
+s3_38,Sepsis+/BC-,n,3,Comorbidities,Congestive heart failure,15,15,15,5,5,0,FALSE
+s3_38,Sepsis-/BC+,%,3,Comorbidities,Congestive heart failure,15,15,15,5,5,0,FALSE
+s3_38,Sepsis-/BC+,n,3,Comorbidities,Congestive heart failure,15,15,15,5,5,0,FALSE
+s3_38,Sepsis-/BC-,%,3,Comorbidities,Congestive heart failure,15,15,15,5,5,0,FALSE
+s3_38,Sepsis-/BC-,n,3,Comorbidities,Congestive heart failure,15,15,15,5,5,0,FALSE
+s3_39,Overall,%,3,Comorbidities,Chronic lung disease,15,14,14,5,5,1,FALSE
+s3_39,Overall,n,3,Comorbidities,Chronic lung disease,15,14,14,5,5,1,FALSE
+s3_39,Sepsis+/BC+,%,3,Comorbidities,Chronic lung disease,15,8,14,5,5,7,FALSE
+s3_39,Sepsis+/BC+,n,3,Comorbidities,Chronic lung disease,15,14,14,5,5,1,FALSE
+s3_39,Sepsis+/BC-,%,3,Comorbidities,Chronic lung disease,15,8,14,5,5,7,FALSE
+s3_39,Sepsis+/BC-,n,3,Comorbidities,Chronic lung disease,15,14,14,5,5,1,FALSE
+s3_39,Sepsis-/BC+,%,3,Comorbidities,Chronic lung disease,15,12,14,5,5,3,FALSE
+s3_39,Sepsis-/BC+,n,3,Comorbidities,Chronic lung disease,15,12,14,5,5,3,FALSE
+s3_39,Sepsis-/BC-,%,3,Comorbidities,Chronic lung disease,15,10,14,5,5,5,FALSE
+s3_39,Sepsis-/BC-,n,3,Comorbidities,Chronic lung disease,15,12,14,5,5,3,FALSE
+s3_40,Overall,%,3,Comorbidities,Cerebrovascular disease,15,15,15,5,5,0,FALSE
+s3_40,Overall,n,3,Comorbidities,Cerebrovascular disease,15,15,15,5,5,0,FALSE
+s3_40,Sepsis+/BC+,%,3,Comorbidities,Cerebrovascular disease,15,13,15,5,5,2,FALSE
+s3_40,Sepsis+/BC+,n,3,Comorbidities,Cerebrovascular disease,15,13,15,5,5,2,FALSE
+s3_40,Sepsis+/BC-,%,3,Comorbidities,Cerebrovascular disease,15,13,15,5,5,2,FALSE
+s3_40,Sepsis+/BC-,n,3,Comorbidities,Cerebrovascular disease,15,13,15,5,5,2,FALSE
+s3_40,Sepsis-/BC+,%,3,Comorbidities,Cerebrovascular disease,15,11,15,5,5,4,FALSE
+s3_40,Sepsis-/BC+,n,3,Comorbidities,Cerebrovascular disease,15,15,15,5,5,0,FALSE
+s3_40,Sepsis-/BC-,%,3,Comorbidities,Cerebrovascular disease,15,15,15,5,5,0,FALSE
+s3_40,Sepsis-/BC-,n,3,Comorbidities,Cerebrovascular disease,15,15,15,5,5,0,FALSE
+s3_41,Overall,%,3,Comorbidities,Peripheral vascular disease,15,15,15,5,5,0,FALSE
+s3_41,Overall,n,3,Comorbidities,Peripheral vascular disease,15,15,15,5,5,0,FALSE
+s3_41,Sepsis+/BC+,%,3,Comorbidities,Peripheral vascular disease,15,13,15,5,5,2,FALSE
+s3_41,Sepsis+/BC+,n,3,Comorbidities,Peripheral vascular disease,15,15,15,5,5,0,FALSE
+s3_41,Sepsis+/BC-,%,3,Comorbidities,Peripheral vascular disease,15,13,15,5,5,2,FALSE
+s3_41,Sepsis+/BC-,n,3,Comorbidities,Peripheral vascular disease,15,15,15,5,5,0,FALSE
+s3_41,Sepsis-/BC+,%,3,Comorbidities,Peripheral vascular disease,15,15,15,5,5,0,FALSE
+s3_41,Sepsis-/BC+,n,3,Comorbidities,Peripheral vascular disease,15,15,15,5,5,0,FALSE
+s3_41,Sepsis-/BC-,%,3,Comorbidities,Peripheral vascular disease,15,15,15,5,5,0,FALSE
+s3_41,Sepsis-/BC-,n,3,Comorbidities,Peripheral vascular disease,15,15,15,5,5,0,FALSE
+s3_42,Overall,%,3,Comorbidities,Dementia,15,15,15,5,5,0,FALSE
+s3_42,Overall,n,3,Comorbidities,Dementia,15,15,15,5,5,0,FALSE
+s3_42,Sepsis+/BC+,%,3,Comorbidities,Dementia,15,13,15,5,5,2,FALSE
+s3_42,Sepsis+/BC+,n,3,Comorbidities,Dementia,15,13,15,5,5,2,FALSE
+s3_42,Sepsis+/BC-,%,3,Comorbidities,Dementia,15,15,15,5,5,0,FALSE
+s3_42,Sepsis+/BC-,n,3,Comorbidities,Dementia,15,13,15,5,5,2,FALSE
+s3_42,Sepsis-/BC+,%,3,Comorbidities,Dementia,15,15,15,5,5,0,FALSE
+s3_42,Sepsis-/BC+,n,3,Comorbidities,Dementia,15,15,15,5,5,0,FALSE
+s3_42,Sepsis-/BC-,%,3,Comorbidities,Dementia,15,15,15,5,5,0,FALSE
+s3_42,Sepsis-/BC-,n,3,Comorbidities,Dementia,15,15,15,5,5,0,FALSE
+s3_43,Overall,%,3,Comorbidities,Liver disease,15,5,5,5,1,10,FALSE
+s3_43,Overall,n,3,Comorbidities,Liver disease,15,5,5,5,1,10,FALSE
+s3_43,Sepsis+/BC+,%,3,Comorbidities,Liver disease,15,2,5,5,1,13,TRUE
+s3_43,Sepsis+/BC+,n,3,Comorbidities,Liver disease,15,2,5,5,1,13,TRUE
+s3_43,Sepsis+/BC-,%,3,Comorbidities,Liver disease,15,2,5,5,1,13,TRUE
+s3_43,Sepsis+/BC-,n,3,Comorbidities,Liver disease,15,2,5,5,1,13,TRUE
+s3_43,Sepsis-/BC+,%,3,Comorbidities,Liver disease,15,5,5,5,1,10,FALSE
+s3_43,Sepsis-/BC+,n,3,Comorbidities,Liver disease,15,5,5,5,1,10,FALSE
+s3_43,Sepsis-/BC-,%,3,Comorbidities,Liver disease,15,5,5,5,1,10,FALSE
+s3_43,Sepsis-/BC-,n,3,Comorbidities,Liver disease,15,5,5,5,1,10,FALSE
+s3_44,Overall,%,3,Comorbidities,Myocardial infarction,15,15,15,5,5,0,FALSE
+s3_44,Overall,n,3,Comorbidities,Myocardial infarction,15,15,15,5,5,0,FALSE
+s3_44,Sepsis+/BC+,%,3,Comorbidities,Myocardial infarction,15,11,15,5,5,4,FALSE
+s3_44,Sepsis+/BC+,n,3,Comorbidities,Myocardial infarction,15,13,15,5,5,2,FALSE
+s3_44,Sepsis+/BC-,%,3,Comorbidities,Myocardial infarction,15,13,15,5,5,2,FALSE
+s3_44,Sepsis+/BC-,n,3,Comorbidities,Myocardial infarction,15,13,15,5,5,2,FALSE
+s3_44,Sepsis-/BC+,%,3,Comorbidities,Myocardial infarction,15,15,15,5,5,0,FALSE
+s3_44,Sepsis-/BC+,n,3,Comorbidities,Myocardial infarction,15,15,15,5,5,0,FALSE
+s3_44,Sepsis-/BC-,%,3,Comorbidities,Myocardial infarction,15,15,15,5,5,0,FALSE
+s3_44,Sepsis-/BC-,n,3,Comorbidities,Myocardial infarction,15,15,15,5,5,0,FALSE
+s3_45,Overall,%,3,Comorbidities,Lymphoma,15,15,15,5,5,0,FALSE
+s3_45,Overall,n,3,Comorbidities,Lymphoma,15,15,15,5,5,0,FALSE
+s3_45,Sepsis+/BC+,%,3,Comorbidities,Lymphoma,15,15,15,5,5,0,FALSE
+s3_45,Sepsis+/BC+,n,3,Comorbidities,Lymphoma,15,15,15,5,5,0,FALSE
+s3_45,Sepsis+/BC-,%,3,Comorbidities,Lymphoma,15,13,15,5,5,2,FALSE
+s3_45,Sepsis+/BC-,n,3,Comorbidities,Lymphoma,15,15,15,5,5,0,FALSE
+s3_45,Sepsis-/BC+,%,3,Comorbidities,Lymphoma,15,15,15,5,5,0,FALSE
+s3_45,Sepsis-/BC+,n,3,Comorbidities,Lymphoma,15,15,15,5,5,0,FALSE
+s3_45,Sepsis-/BC-,%,3,Comorbidities,Lymphoma,15,11,15,5,5,4,FALSE
+s3_45,Sepsis-/BC-,n,3,Comorbidities,Lymphoma,15,15,15,5,5,0,FALSE
+s3_46,Overall,%,3,Comorbidities,Leukaemia,15,15,15,5,5,0,FALSE
+s3_46,Overall,n,3,Comorbidities,Leukaemia,15,15,15,5,5,0,FALSE
+s3_46,Sepsis+/BC+,%,3,Comorbidities,Leukaemia,15,11,15,5,5,4,FALSE
+s3_46,Sepsis+/BC+,n,3,Comorbidities,Leukaemia,15,13,15,5,5,2,FALSE
+s3_46,Sepsis+/BC-,%,3,Comorbidities,Leukaemia,15,13,15,5,5,2,FALSE
+s3_46,Sepsis+/BC-,n,3,Comorbidities,Leukaemia,15,13,15,5,5,2,FALSE
+s3_46,Sepsis-/BC+,%,3,Comorbidities,Leukaemia,15,11,15,5,5,4,FALSE
+s3_46,Sepsis-/BC+,n,3,Comorbidities,Leukaemia,15,11,15,5,5,4,FALSE
+s3_46,Sepsis-/BC-,%,3,Comorbidities,Leukaemia,15,11,15,5,5,4,FALSE
+s3_46,Sepsis-/BC-,n,3,Comorbidities,Leukaemia,15,11,15,5,5,4,FALSE
+s3_47,Overall,%,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_47,Overall,n,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_47,Sepsis+/BC+,%,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_47,Sepsis+/BC+,n,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_47,Sepsis+/BC-,%,3,Comorbidities,Collagenopathy,15,13,15,5,5,2,FALSE
+s3_47,Sepsis+/BC-,n,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_47,Sepsis-/BC+,%,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_47,Sepsis-/BC+,n,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_47,Sepsis-/BC-,%,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_47,Sepsis-/BC-,n,3,Comorbidities,Collagenopathy,15,15,15,5,5,0,FALSE
+s3_48,Overall,%,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_48,Overall,n,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_48,Sepsis+/BC+,%,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_48,Sepsis+/BC+,n,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_48,Sepsis+/BC-,%,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_48,Sepsis+/BC-,n,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_48,Sepsis-/BC+,%,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_48,Sepsis-/BC+,n,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_48,Sepsis-/BC-,%,3,Comorbidities,Peptic ulcer,15,11,15,5,5,4,FALSE
+s3_48,Sepsis-/BC-,n,3,Comorbidities,Peptic ulcer,15,15,15,5,5,0,FALSE
+s3_49,Overall,%,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_49,Overall,n,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_49,Sepsis+/BC+,%,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_49,Sepsis+/BC+,n,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_49,Sepsis+/BC-,%,3,Comorbidities,AIDS,15,9,15,5,5,6,FALSE
+s3_49,Sepsis+/BC-,n,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_49,Sepsis-/BC+,%,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_49,Sepsis-/BC+,n,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_49,Sepsis-/BC-,%,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_49,Sepsis-/BC-,n,3,Comorbidities,AIDS,15,15,15,5,5,0,FALSE
+s3_50,Overall,%,3,Comorbidities,Hemiplegia,15,15,15,5,5,0,FALSE
+s3_50,Overall,n,3,Comorbidities,Hemiplegia,15,15,15,5,5,0,FALSE
+s3_50,Sepsis+/BC+,%,3,Comorbidities,Hemiplegia,15,13,15,5,5,2,FALSE
+s3_50,Sepsis+/BC+,n,3,Comorbidities,Hemiplegia,15,13,15,5,5,2,FALSE
+s3_50,Sepsis+/BC-,%,3,Comorbidities,Hemiplegia,15,13,15,5,5,2,FALSE
+s3_50,Sepsis+/BC-,n,3,Comorbidities,Hemiplegia,15,13,15,5,5,2,FALSE
+s3_50,Sepsis-/BC+,%,3,Comorbidities,Hemiplegia,15,15,15,5,5,0,FALSE
+s3_50,Sepsis-/BC+,n,3,Comorbidities,Hemiplegia,15,15,15,5,5,0,FALSE
+s3_50,Sepsis-/BC-,%,3,Comorbidities,Hemiplegia,15,15,15,5,5,0,FALSE
+s3_50,Sepsis-/BC-,n,3,Comorbidities,Hemiplegia,15,15,15,5,5,0,FALSE
+s3_51,Overall,SD,3,Comorbidities,Charlson index [mean (SD)],15,15,15,5,5,0,FALSE
+s3_51,Overall,mean,3,Comorbidities,Charlson index [mean (SD)],15,15,15,5,5,0,FALSE
+s3_51,Sepsis+/BC+,SD,3,Comorbidities,Charlson index [mean (SD)],15,13,15,5,5,2,FALSE
+s3_51,Sepsis+/BC+,mean,3,Comorbidities,Charlson index [mean (SD)],15,13,15,5,5,2,FALSE
+s3_51,Sepsis+/BC-,SD,3,Comorbidities,Charlson index [mean (SD)],15,15,15,5,5,0,FALSE
+s3_51,Sepsis+/BC-,mean,3,Comorbidities,Charlson index [mean (SD)],15,13,15,5,5,2,FALSE
+s3_51,Sepsis-/BC+,SD,3,Comorbidities,Charlson index [mean (SD)],15,15,15,5,5,0,FALSE
+s3_51,Sepsis-/BC+,mean,3,Comorbidities,Charlson index [mean (SD)],15,13,15,5,5,2,FALSE
+s3_51,Sepsis-/BC-,SD,3,Comorbidities,Charlson index [mean (SD)],15,15,15,5,5,0,FALSE
+s3_51,Sepsis-/BC-,mean,3,Comorbidities,Charlson index [mean (SD)],15,13,15,5,5,2,FALSE
+s3_53,Overall,SD,3,Severity,SOFA [mean (SD)],15,15,15,5,5,0,FALSE
+s3_53,Overall,mean,3,Severity,SOFA [mean (SD)],15,15,15,5,5,0,FALSE
+s3_53,Sepsis+/BC+,SD,3,Severity,SOFA [mean (SD)],15,15,15,5,5,0,FALSE
+s3_53,Sepsis+/BC+,mean,3,Severity,SOFA [mean (SD)],15,11,15,5,4,4,FALSE
+s3_53,Sepsis+/BC-,SD,3,Severity,SOFA [mean (SD)],15,15,15,5,5,0,FALSE
+s3_53,Sepsis+/BC-,mean,3,Severity,SOFA [mean (SD)],15,13,15,5,5,2,FALSE
+s3_53,Sepsis-/BC+,SD,3,Severity,SOFA [mean (SD)],15,15,15,5,5,0,FALSE
+s3_53,Sepsis-/BC+,mean,3,Severity,SOFA [mean (SD)],15,13,15,5,5,2,FALSE
+s3_53,Sepsis-/BC-,SD,3,Severity,SOFA [mean (SD)],15,15,15,5,5,0,FALSE
+s3_53,Sepsis-/BC-,mean,3,Severity,SOFA [mean (SD)],15,15,15,5,5,0,FALSE
+s3_54,Overall,%,3,Severity,qSOFA 0,15,15,15,5,5,0,FALSE
+s3_54,Overall,n,3,Severity,qSOFA 0,15,15,15,5,5,0,FALSE
+s3_54,Sepsis+/BC+,%,3,Severity,qSOFA 0,15,9,15,5,5,6,FALSE
+s3_54,Sepsis+/BC+,n,3,Severity,qSOFA 0,15,9,15,5,5,6,FALSE
+s3_54,Sepsis+/BC-,%,3,Severity,qSOFA 0,15,13,15,5,5,2,FALSE
+s3_54,Sepsis+/BC-,n,3,Severity,qSOFA 0,15,9,15,5,5,6,FALSE
+s3_54,Sepsis-/BC+,%,3,Severity,qSOFA 0,15,11,15,5,5,4,FALSE
+s3_54,Sepsis-/BC+,n,3,Severity,qSOFA 0,15,9,15,5,5,6,FALSE
+s3_54,Sepsis-/BC-,%,3,Severity,qSOFA 0,15,11,15,5,5,4,FALSE
+s3_54,Sepsis-/BC-,n,3,Severity,qSOFA 0,15,9,15,5,5,6,FALSE
+s3_55,Overall,%,3,Severity,qSOFA 1,15,15,15,5,5,0,FALSE
+s3_55,Overall,n,3,Severity,qSOFA 1,15,15,15,5,5,0,FALSE
+s3_55,Sepsis+/BC+,%,3,Severity,qSOFA 1,15,15,15,5,4,0,FALSE
+s3_55,Sepsis+/BC+,n,3,Severity,qSOFA 1,15,9,15,5,4,6,FALSE
+s3_55,Sepsis+/BC-,%,3,Severity,qSOFA 1,15,15,15,5,4,0,FALSE
+s3_55,Sepsis+/BC-,n,3,Severity,qSOFA 1,15,9,15,5,4,6,FALSE
+s3_55,Sepsis-/BC+,%,3,Severity,qSOFA 1,15,13,15,5,5,2,FALSE
+s3_55,Sepsis-/BC+,n,3,Severity,qSOFA 1,15,11,15,5,5,4,FALSE
+s3_55,Sepsis-/BC-,%,3,Severity,qSOFA 1,15,11,15,5,5,4,FALSE
+s3_55,Sepsis-/BC-,n,3,Severity,qSOFA 1,15,11,15,5,5,4,FALSE
+s3_56,Overall,%,3,Severity,qSOFA 2,15,15,15,5,5,0,FALSE
+s3_56,Overall,n,3,Severity,qSOFA 2,15,15,15,5,5,0,FALSE
+s3_56,Sepsis+/BC+,%,3,Severity,qSOFA 2,15,11,15,5,5,4,FALSE
+s3_56,Sepsis+/BC+,n,3,Severity,qSOFA 2,15,13,15,5,5,2,FALSE
+s3_56,Sepsis+/BC-,%,3,Severity,qSOFA 2,15,11,15,5,5,4,FALSE
+s3_56,Sepsis+/BC-,n,3,Severity,qSOFA 2,15,13,15,5,5,2,FALSE
+s3_56,Sepsis-/BC+,%,3,Severity,qSOFA 2,15,15,15,5,5,0,FALSE
+s3_56,Sepsis-/BC+,n,3,Severity,qSOFA 2,15,15,15,5,5,0,FALSE
+s3_56,Sepsis-/BC-,%,3,Severity,qSOFA 2,15,15,15,5,5,0,FALSE
+s3_56,Sepsis-/BC-,n,3,Severity,qSOFA 2,15,15,15,5,5,0,FALSE
+s3_57,Overall,%,3,Severity,qSOFA 3,15,15,15,5,5,0,FALSE
+s3_57,Overall,n,3,Severity,qSOFA 3,15,15,15,5,5,0,FALSE
+s3_57,Sepsis+/BC+,%,3,Severity,qSOFA 3,15,11,15,5,5,4,FALSE
+s3_57,Sepsis+/BC+,n,3,Severity,qSOFA 3,15,11,15,5,5,4,FALSE
+s3_57,Sepsis+/BC-,%,3,Severity,qSOFA 3,15,11,15,5,5,4,FALSE
+s3_57,Sepsis+/BC-,n,3,Severity,qSOFA 3,15,11,15,5,5,4,FALSE
+s3_57,Sepsis-/BC+,%,3,Severity,qSOFA 3,15,15,15,5,5,0,FALSE
+s3_57,Sepsis-/BC+,n,3,Severity,qSOFA 3,15,15,15,5,5,0,FALSE
+s3_57,Sepsis-/BC-,%,3,Severity,qSOFA 3,15,15,15,5,5,0,FALSE
+s3_57,Sepsis-/BC-,n,3,Severity,qSOFA 3,15,15,15,5,5,0,FALSE
+s3_59,Overall,%,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,12,12,5,5,3,FALSE
+s3_59,Overall,n,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,12,12,5,5,3,FALSE
+s3_59,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,7,12,5,4,8,FALSE
+s3_59,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,7,12,5,4,8,FALSE
+s3_59,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,9,12,5,5,6,FALSE
+s3_59,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,7,12,5,4,8,FALSE
+s3_59,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,7,12,5,5,8,FALSE
+s3_59,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,9,12,5,5,6,FALSE
+s3_59,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,9,12,5,5,6,FALSE
+s3_59,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Hospital admission < last 12 months,15,9,12,5,5,6,FALSE
+s3_60,Overall,%,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,7,7,5,2,8,FALSE
+s3_60,Overall,n,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,7,7,5,2,8,FALSE
+s3_60,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,6,7,5,1,9,FALSE
+s3_60,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,6,7,5,1,9,FALSE
+s3_60,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,9,15,5,4,6,FALSE
+s3_60,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,9,15,5,4,6,FALSE
+s3_60,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,7,7,5,2,8,FALSE
+s3_60,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,7,7,5,2,8,FALSE
+s3_60,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,9,15,5,5,6,FALSE
+s3_60,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Antibiotics < last 3 months,15,11,15,5,5,4,FALSE
+s3_61,Overall,%,3,Previous risk factors for MDRO,Infection < last 12 months,15,2,2,5,0,13,TRUE
+s3_61,Overall,n,3,Previous risk factors for MDRO,Infection < last 12 months,15,0,0,5,0,15,TRUE
+s3_61,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Infection < last 12 months,15,2,2,5,0,13,TRUE
+s3_61,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Infection < last 12 months,15,2,2,5,0,13,TRUE
+s3_61,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Infection < last 12 months,15,2,7,5,4,13,TRUE
+s3_61,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Infection < last 12 months,15,2,7,5,4,13,TRUE
+s3_61,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Infection < last 12 months,15,7,2,5,0,8,FALSE
+s3_61,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Infection < last 12 months,15,2,2,5,0,13,TRUE
+s3_61,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Infection < last 12 months,15,5,10,5,5,10,FALSE
+s3_61,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Infection < last 12 months,15,10,10,5,5,5,FALSE
+s3_62,Overall,%,3,Previous risk factors for MDRO,Hospital admission < last month,15,12,12,5,5,3,FALSE
+s3_62,Overall,n,3,Previous risk factors for MDRO,Hospital admission < last month,15,12,12,5,5,3,FALSE
+s3_62,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Hospital admission < last month,15,10,12,5,5,5,FALSE
+s3_62,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Hospital admission < last month,15,7,12,5,5,8,FALSE
+s3_62,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Hospital admission < last month,15,9,12,5,5,6,FALSE
+s3_62,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Hospital admission < last month,15,7,12,5,5,8,FALSE
+s3_62,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Hospital admission < last month,15,12,12,5,5,3,FALSE
+s3_62,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Hospital admission < last month,15,9,12,5,5,6,FALSE
+s3_62,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Hospital admission < last month,15,9,12,5,5,6,FALSE
+s3_62,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Hospital admission < last month,15,9,12,5,5,6,FALSE
+s3_63,Overall,%,3,Previous risk factors for MDRO,Venous catheter,15,10,10,5,4,5,FALSE
+s3_63,Overall,n,3,Previous risk factors for MDRO,Venous catheter,15,10,10,5,4,5,FALSE
+s3_63,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Venous catheter,15,9,10,5,4,6,FALSE
+s3_63,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Venous catheter,15,9,10,5,4,6,FALSE
+s3_63,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Venous catheter,15,10,10,5,4,5,FALSE
+s3_63,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Venous catheter,15,9,10,5,4,6,FALSE
+s3_63,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Venous catheter,15,7,10,5,4,8,FALSE
+s3_63,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Venous catheter,15,7,10,5,4,8,FALSE
+s3_63,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Venous catheter,15,7,10,5,4,8,FALSE
+s3_63,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Venous catheter,15,7,10,5,4,8,FALSE
+s3_64,Overall,%,3,Previous risk factors for MDRO,Other indwelling devices,15,7,7,5,3,8,FALSE
+s3_64,Overall,n,3,Previous risk factors for MDRO,Other indwelling devices,15,7,7,5,3,8,FALSE
+s3_64,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Other indwelling devices,15,6,7,5,3,9,FALSE
+s3_64,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Other indwelling devices,15,6,7,5,3,9,FALSE
+s3_64,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Other indwelling devices,15,7,7,5,3,8,FALSE
+s3_64,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Other indwelling devices,15,6,7,5,3,9,FALSE
+s3_64,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Other indwelling devices,15,5,7,5,3,10,FALSE
+s3_64,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Other indwelling devices,15,6,7,5,3,9,FALSE
+s3_64,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Other indwelling devices,15,6,7,5,3,9,FALSE
+s3_64,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Other indwelling devices,15,6,7,5,3,9,FALSE
+s3_65,Overall,%,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,12,12,5,5,3,FALSE
+s3_65,Overall,n,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,12,12,5,5,3,FALSE
+s3_65,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,12,12,5,5,3,FALSE
+s3_65,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,10,12,5,5,5,FALSE
+s3_65,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,10,12,5,5,5,FALSE
+s3_65,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,10,12,5,5,5,FALSE
+s3_65,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,10,12,5,5,5,FALSE
+s3_65,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,10,12,5,5,5,FALSE
+s3_65,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,9,12,5,5,6,FALSE
+s3_65,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,15,10,12,5,5,5,FALSE
+s3_66,Overall,%,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,8,8,5,4,7,FALSE
+s3_66,Overall,n,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,8,8,5,4,7,FALSE
+s3_66,Sepsis+/BC+,%,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,4,10,5,4,11,FALSE
+s3_66,Sepsis+/BC+,n,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,8,10,5,4,7,FALSE
+s3_66,Sepsis+/BC-,%,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,7,9,5,4,8,FALSE
+s3_66,Sepsis+/BC-,n,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,7,9,5,4,8,FALSE
+s3_66,Sepsis-/BC+,%,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,8,8,5,4,7,FALSE
+s3_66,Sepsis-/BC+,n,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,8,8,5,4,7,FALSE
+s3_66,Sepsis-/BC-,%,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,10,9,5,4,5,FALSE
+s3_66,Sepsis-/BC-,n,3,Previous risk factors for MDRO,MDRO infection < last 12 months,15,9,9,5,4,6,FALSE
+s3_67,Overall,%,3,Previous risk factors for MDRO,Urinary catheter,15,7,7,5,3,8,FALSE
+s3_67,Overall,n,3,Previous risk factors for MDRO,Urinary catheter,15,7,7,5,3,8,FALSE
+s3_67,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Urinary catheter,15,5,7,5,2,10,FALSE
+s3_67,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Urinary catheter,15,6,7,5,3,9,FALSE
+s3_67,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Urinary catheter,15,5,7,5,3,10,FALSE
+s3_67,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Urinary catheter,15,6,7,5,3,9,FALSE
+s3_67,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Urinary catheter,15,7,7,5,3,8,FALSE
+s3_67,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Urinary catheter,15,7,7,5,3,8,FALSE
+s3_67,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Urinary catheter,15,7,7,5,3,8,FALSE
+s3_67,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Urinary catheter,15,7,7,5,3,8,FALSE
+s3_68,Overall,%,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,7,7,5,3,8,FALSE
+s3_68,Overall,n,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,7,7,5,3,8,FALSE
+s3_68,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,5,7,5,3,10,FALSE
+s3_68,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,5,7,5,3,10,FALSE
+s3_68,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,5,7,5,3,10,FALSE
+s3_68,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,5,7,5,3,10,FALSE
+s3_68,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,5,7,5,3,10,FALSE
+s3_68,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,7,7,5,3,8,FALSE
+s3_68,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,3,7,5,3,12,TRUE
+s3_68,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,15,7,7,5,3,8,FALSE
+s3_69,Overall,%,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,14,14,5,5,1,FALSE
+s3_69,Overall,n,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,14,14,5,5,1,FALSE
+s3_69,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,12,14,5,5,3,FALSE
+s3_69,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,14,14,5,5,1,FALSE
+s3_69,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,12,14,5,5,3,FALSE
+s3_69,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,14,14,5,5,1,FALSE
+s3_69,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,10,14,5,5,5,FALSE
+s3_69,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,14,14,5,5,1,FALSE
+s3_69,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,14,14,5,5,1,FALSE
+s3_69,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Colonisation < last 12 months,15,14,14,5,5,1,FALSE
+s3_70,Overall,%,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,8,8,5,5,7,FALSE
+s3_70,Overall,n,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,8,8,5,4,7,FALSE
+s3_70,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,4,8,5,5,11,FALSE
+s3_70,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,6,8,5,5,9,FALSE
+s3_70,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,6,8,5,5,9,FALSE
+s3_70,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,6,8,5,5,9,FALSE
+s3_70,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,8,8,5,4,7,FALSE
+s3_70,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,8,8,5,4,7,FALSE
+s3_70,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,8,8,5,5,7,FALSE
+s3_70,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,15,8,8,5,5,7,FALSE
+s3_71,Overall,%,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,11,11,5,5,4,FALSE
+s3_71,Overall,n,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,11,11,5,5,4,FALSE
+s3_71,Sepsis+/BC+,%,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,9,11,5,5,6,FALSE
+s3_71,Sepsis+/BC+,n,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,11,11,5,5,4,FALSE
+s3_71,Sepsis+/BC-,%,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,11,11,5,5,4,FALSE
+s3_71,Sepsis+/BC-,n,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,11,11,5,5,4,FALSE
+s3_71,Sepsis-/BC+,%,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,6,11,5,5,9,FALSE
+s3_71,Sepsis-/BC+,n,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,11,11,5,5,4,FALSE
+s3_71,Sepsis-/BC-,%,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,11,11,5,5,4,FALSE
+s3_71,Sepsis-/BC-,n,3,Previous risk factors for MDRO,ICU admission < last 12 months,15,11,11,5,5,4,FALSE
+s3_72,Overall,%,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,15,15,5,5,0,FALSE
+s3_72,Overall,n,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,15,15,5,5,0,FALSE
+s3_72,Sepsis+/BC+,%,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,13,15,5,5,2,FALSE
+s3_72,Sepsis+/BC+,n,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,15,15,5,5,0,FALSE
+s3_72,Sepsis+/BC-,%,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,13,15,5,5,2,FALSE
+s3_72,Sepsis+/BC-,n,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,15,15,5,5,0,FALSE
+s3_72,Sepsis-/BC+,%,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,11,15,5,5,4,FALSE
+s3_72,Sepsis-/BC+,n,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,15,15,5,5,0,FALSE
+s3_72,Sepsis-/BC-,%,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,15,15,5,5,0,FALSE
+s3_72,Sepsis-/BC-,n,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,15,15,15,5,5,0,FALSE
+s3_73,Overall,%,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Overall,n,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_73,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Prosthetic cardiac valve,15,11,11,5,4,4,FALSE
+s3_74,Overall,%,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Overall,n,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_74,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Permanent haemodialysis,15,14,14,5,5,1,FALSE
+s3_75,Overall,%,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Overall,n,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_75,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Peritoneal dialysis,15,14,14,5,5,1,FALSE
+s3_76,Overall,%,3,Previous risk factors for MDRO,Nasogastric tube,15,10,10,5,4,5,FALSE
+s3_76,Overall,n,3,Previous risk factors for MDRO,Nasogastric tube,15,10,10,5,4,5,FALSE
+s3_76,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Nasogastric tube,15,10,10,5,4,5,FALSE
+s3_76,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Nasogastric tube,15,10,10,5,4,5,FALSE
+s3_76,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Nasogastric tube,15,10,10,5,4,5,FALSE
+s3_76,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Nasogastric tube,15,10,10,5,4,5,FALSE
+s3_76,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Nasogastric tube,15,14,14,5,5,1,FALSE
+s3_76,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Nasogastric tube,15,14,14,5,5,1,FALSE
+s3_76,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Nasogastric tube,15,10,10,5,4,5,FALSE
+s3_76,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Nasogastric tube,15,10,10,5,4,5,FALSE
+s3_77,Overall,%,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Overall,n,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Sepsis+/BC+,%,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Sepsis+/BC+,n,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Sepsis+/BC-,%,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Sepsis+/BC-,n,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Sepsis-/BC+,%,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Sepsis-/BC+,n,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Sepsis-/BC-,%,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_77,Sepsis-/BC-,n,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,15,12,12,5,5,3,FALSE
+s3_79,Overall,%,3,Site of infection,Urinary,15,15,15,5,5,0,FALSE
+s3_79,Overall,n,3,Site of infection,Urinary,15,14,14,5,5,1,FALSE
+s3_79,Sepsis+/BC+,%,3,Site of infection,Urinary,15,11,15,5,5,4,FALSE
+s3_79,Sepsis+/BC+,n,3,Site of infection,Urinary,15,9,15,5,5,6,FALSE
+s3_79,Sepsis+/BC-,%,3,Site of infection,Urinary,15,9,15,5,5,6,FALSE
+s3_79,Sepsis+/BC-,n,3,Site of infection,Urinary,15,9,15,5,5,6,FALSE
+s3_79,Sepsis-/BC+,%,3,Site of infection,Urinary,15,10,14,5,5,5,FALSE
+s3_79,Sepsis-/BC+,n,3,Site of infection,Urinary,15,14,14,5,5,1,FALSE
+s3_79,Sepsis-/BC-,%,3,Site of infection,Urinary,15,15,15,5,5,0,FALSE
+s3_79,Sepsis-/BC-,n,3,Site of infection,Urinary,15,15,15,5,5,0,FALSE
+s3_80,Overall,%,3,Site of infection,Pulmonary,15,15,15,5,5,0,FALSE
+s3_80,Overall,n,3,Site of infection,Pulmonary,15,15,15,5,5,0,FALSE
+s3_80,Sepsis+/BC+,%,3,Site of infection,Pulmonary,15,9,15,5,4,6,FALSE
+s3_80,Sepsis+/BC+,n,3,Site of infection,Pulmonary,15,15,15,5,5,0,FALSE
+s3_80,Sepsis+/BC-,%,3,Site of infection,Pulmonary,15,9,15,5,5,6,FALSE
+s3_80,Sepsis+/BC-,n,3,Site of infection,Pulmonary,15,15,15,5,5,0,FALSE
+s3_80,Sepsis-/BC+,%,3,Site of infection,Pulmonary,15,9,15,5,5,6,FALSE
+s3_80,Sepsis-/BC+,n,3,Site of infection,Pulmonary,15,15,15,5,5,0,FALSE
+s3_80,Sepsis-/BC-,%,3,Site of infection,Pulmonary,15,9,15,5,5,6,FALSE
+s3_80,Sepsis-/BC-,n,3,Site of infection,Pulmonary,15,15,15,5,5,0,FALSE
+s3_81,Overall,%,3,Site of infection,Unknown,15,9,9,5,5,6,FALSE
+s3_81,Overall,n,3,Site of infection,Unknown,15,6,6,5,5,9,FALSE
+s3_81,Sepsis+/BC+,%,3,Site of infection,Unknown,15,7,9,5,4,8,FALSE
+s3_81,Sepsis+/BC+,n,3,Site of infection,Unknown,15,5,9,5,4,10,FALSE
+s3_81,Sepsis+/BC-,%,3,Site of infection,Unknown,15,3,6,5,4,12,TRUE
+s3_81,Sepsis+/BC-,n,3,Site of infection,Unknown,15,3,6,5,4,12,TRUE
+s3_81,Sepsis-/BC+,%,3,Site of infection,Unknown,15,9,9,5,5,6,FALSE
+s3_81,Sepsis-/BC+,n,3,Site of infection,Unknown,15,9,9,5,5,6,FALSE
+s3_81,Sepsis-/BC-,%,3,Site of infection,Unknown,15,9,9,5,5,6,FALSE
+s3_81,Sepsis-/BC-,n,3,Site of infection,Unknown,15,9,9,5,5,6,FALSE
+s3_82,Overall,%,3,Site of infection,Intra-abdominal,15,15,15,5,5,0,FALSE
+s3_82,Overall,n,3,Site of infection,Intra-abdominal,15,15,15,5,5,0,FALSE
+s3_82,Sepsis+/BC+,%,3,Site of infection,Intra-abdominal,15,9,15,5,5,6,FALSE
+s3_82,Sepsis+/BC+,n,3,Site of infection,Intra-abdominal,15,13,15,5,5,2,FALSE
+s3_82,Sepsis+/BC-,%,3,Site of infection,Intra-abdominal,15,13,15,5,5,2,FALSE
+s3_82,Sepsis+/BC-,n,3,Site of infection,Intra-abdominal,15,13,15,5,5,2,FALSE
+s3_82,Sepsis-/BC+,%,3,Site of infection,Intra-abdominal,15,15,15,5,5,0,FALSE
+s3_82,Sepsis-/BC+,n,3,Site of infection,Intra-abdominal,15,15,15,5,5,0,FALSE
+s3_82,Sepsis-/BC-,%,3,Site of infection,Intra-abdominal,15,11,15,5,5,4,FALSE
+s3_82,Sepsis-/BC-,n,3,Site of infection,Intra-abdominal,15,15,15,5,5,0,FALSE
+s3_83,Overall,%,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_83,Overall,n,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_83,Sepsis+/BC+,%,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_83,Sepsis+/BC+,n,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_83,Sepsis+/BC-,%,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_83,Sepsis+/BC-,n,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_83,Sepsis-/BC+,%,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_83,Sepsis-/BC+,n,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_83,Sepsis-/BC-,%,3,Site of infection,Biliary,15,11,15,5,5,4,FALSE
+s3_83,Sepsis-/BC-,n,3,Site of infection,Biliary,15,15,15,5,5,0,FALSE
+s3_84,Overall,%,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Overall,n,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Sepsis+/BC+,%,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Sepsis+/BC+,n,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Sepsis+/BC-,%,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Sepsis+/BC-,n,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Sepsis-/BC+,%,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Sepsis-/BC+,n,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Sepsis-/BC-,%,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_84,Sepsis-/BC-,n,3,Site of infection,Skin and soft tissue,15,15,15,5,5,0,FALSE
+s3_85,Overall,%,3,Site of infection,Venous catheter,15,15,15,5,5,0,FALSE
+s3_85,Overall,n,3,Site of infection,Venous catheter,15,15,15,5,5,0,FALSE
+s3_85,Sepsis+/BC+,%,3,Site of infection,Venous catheter,15,15,15,5,5,0,FALSE
+s3_85,Sepsis+/BC+,n,3,Site of infection,Venous catheter,15,15,15,5,5,0,FALSE
+s3_85,Sepsis+/BC-,%,3,Site of infection,Venous catheter,15,15,15,5,5,0,FALSE
+s3_85,Sepsis+/BC-,n,3,Site of infection,Venous catheter,15,15,15,5,5,0,FALSE
+s3_85,Sepsis-/BC+,%,3,Site of infection,Venous catheter,15,9,15,5,5,6,FALSE
+s3_85,Sepsis-/BC+,n,3,Site of infection,Venous catheter,15,9,15,5,5,6,FALSE
+s3_85,Sepsis-/BC-,%,3,Site of infection,Venous catheter,15,9,15,5,5,6,FALSE
+s3_85,Sepsis-/BC-,n,3,Site of infection,Venous catheter,15,9,15,5,5,6,FALSE
+s3_86,Overall,%,3,Site of infection,"Ear, nose and throath",15,15,15,5,5,0,FALSE
+s3_86,Overall,n,3,Site of infection,"Ear, nose and throath",15,14,14,5,5,1,FALSE
+s3_86,Sepsis+/BC+,%,3,Site of infection,"Ear, nose and throath",15,15,15,5,5,0,FALSE
+s3_86,Sepsis+/BC+,n,3,Site of infection,"Ear, nose and throath",15,15,15,5,5,0,FALSE
+s3_86,Sepsis+/BC-,%,3,Site of infection,"Ear, nose and throath",15,15,15,5,5,0,FALSE
+s3_86,Sepsis+/BC-,n,3,Site of infection,"Ear, nose and throath",15,15,15,5,5,0,FALSE
+s3_86,Sepsis-/BC+,%,3,Site of infection,"Ear, nose and throath",15,14,14,5,5,1,FALSE
+s3_86,Sepsis-/BC+,n,3,Site of infection,"Ear, nose and throath",15,14,14,5,5,1,FALSE
+s3_86,Sepsis-/BC-,%,3,Site of infection,"Ear, nose and throath",15,15,15,5,5,0,FALSE
+s3_86,Sepsis-/BC-,n,3,Site of infection,"Ear, nose and throath",15,15,15,5,5,0,FALSE
+s3_87,Overall,%,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_87,Overall,n,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_87,Sepsis+/BC+,%,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_87,Sepsis+/BC+,n,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_87,Sepsis+/BC-,%,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_87,Sepsis+/BC-,n,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_87,Sepsis-/BC+,%,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_87,Sepsis-/BC+,n,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_87,Sepsis-/BC-,%,3,Site of infection,Cardiovascular,15,11,15,5,5,4,FALSE
+s3_87,Sepsis-/BC-,n,3,Site of infection,Cardiovascular,15,15,15,5,5,0,FALSE
+s3_88,Overall,%,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Overall,n,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Sepsis+/BC+,%,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Sepsis+/BC+,n,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Sepsis+/BC-,%,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Sepsis+/BC-,n,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Sepsis-/BC+,%,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Sepsis-/BC+,n,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Sepsis-/BC-,%,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_88,Sepsis-/BC-,n,3,Site of infection,Osteoarticular,15,5,5,5,1,10,FALSE
+s3_89,Overall,%,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Overall,n,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Sepsis+/BC+,%,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Sepsis+/BC+,n,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Sepsis+/BC-,%,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Sepsis+/BC-,n,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Sepsis-/BC+,%,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Sepsis-/BC+,n,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Sepsis-/BC-,%,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_89,Sepsis-/BC-,n,3,Site of infection,Central Nervous System,15,15,15,5,5,0,FALSE
+s3_90,Overall,%,3,Site of infection,Obstetrics-gynaecological,15,11,11,5,4,4,FALSE
+s3_90,Overall,n,3,Site of infection,Obstetrics-gynaecological,15,11,11,5,4,4,FALSE
+s3_90,Sepsis+/BC+,%,3,Site of infection,Obstetrics-gynaecological,15,15,15,5,5,0,FALSE
+s3_90,Sepsis+/BC+,n,3,Site of infection,Obstetrics-gynaecological,15,15,15,5,5,0,FALSE
+s3_90,Sepsis+/BC-,%,3,Site of infection,Obstetrics-gynaecological,15,11,11,5,4,4,FALSE
+s3_90,Sepsis+/BC-,n,3,Site of infection,Obstetrics-gynaecological,15,11,11,5,4,4,FALSE
+s3_90,Sepsis-/BC+,%,3,Site of infection,Obstetrics-gynaecological,15,11,11,5,4,4,FALSE
+s3_90,Sepsis-/BC+,n,3,Site of infection,Obstetrics-gynaecological,15,11,11,5,4,4,FALSE
+s3_90,Sepsis-/BC-,%,3,Site of infection,Obstetrics-gynaecological,15,11,11,5,4,4,FALSE
+s3_90,Sepsis-/BC-,n,3,Site of infection,Obstetrics-gynaecological,15,11,11,5,4,4,FALSE
+s4_02,Overall,%,4,,Escherichia coli,15,7,7,5,3,8,FALSE
+s4_02,Overall,n,4,,Escherichia coli,15,10,10,5,3,5,FALSE
+s4_02,Sepsis+/BC+,%,4,,Escherichia coli,15,7,7,5,3,8,FALSE
+s4_02,Sepsis+/BC+,n,4,,Escherichia coli,15,10,10,5,3,5,FALSE
+s4_02,Sepsis-/BC+,%,4,,Escherichia coli,15,9,9,5,5,6,FALSE
+s4_02,Sepsis-/BC+,n,4,,Escherichia coli,15,12,12,5,5,3,FALSE
+s4_03,Overall,%,4,,Klebsiella pneumoniae,15,7,7,5,4,8,FALSE
+s4_03,Overall,n,4,,Klebsiella pneumoniae,15,12,12,5,5,3,FALSE
+s4_03,Sepsis+/BC+,%,4,,Klebsiella pneumoniae,15,10,10,5,3,5,FALSE
+s4_03,Sepsis+/BC+,n,4,,Klebsiella pneumoniae,15,12,12,5,5,3,FALSE
+s4_03,Sepsis-/BC+,%,4,,Klebsiella pneumoniae,15,12,12,5,5,3,FALSE
+s4_03,Sepsis-/BC+,n,4,,Klebsiella pneumoniae,15,12,12,5,5,3,FALSE
+s4_04,Overall,%,4,,Staphylococcus aureus,15,7,7,5,3,8,FALSE
+s4_04,Overall,n,4,,Staphylococcus aureus,15,12,12,5,5,3,FALSE
+s4_04,Sepsis+/BC+,%,4,,Staphylococcus aureus,15,10,10,5,4,5,FALSE
+s4_04,Sepsis+/BC+,n,4,,Staphylococcus aureus,15,12,12,5,5,3,FALSE
+s4_04,Sepsis-/BC+,%,4,,Staphylococcus aureus,15,12,12,5,5,3,FALSE
+s4_04,Sepsis-/BC+,n,4,,Staphylococcus aureus,15,12,12,5,5,3,FALSE
+s4_05,Overall,%,4,,Pseudomonas aeruginosa,15,10,10,5,3,5,FALSE
+s4_05,Overall,n,4,,Pseudomonas aeruginosa,15,10,10,5,3,5,FALSE
+s4_05,Sepsis+/BC+,%,4,,Pseudomonas aeruginosa,15,10,10,5,3,5,FALSE
+s4_05,Sepsis+/BC+,n,4,,Pseudomonas aeruginosa,15,10,10,5,3,5,FALSE
+s4_05,Sepsis-/BC+,%,4,,Pseudomonas aeruginosa,15,12,12,5,5,3,FALSE
+s4_05,Sepsis-/BC+,n,4,,Pseudomonas aeruginosa,15,12,12,5,5,3,FALSE
+s4_06,Overall,%,4,,Streptococcus pneumoniae,15,12,12,5,5,3,FALSE
+s4_06,Overall,n,4,,Streptococcus pneumoniae,15,12,12,5,5,3,FALSE
+s4_06,Sepsis+/BC+,%,4,,Streptococcus pneumoniae,15,12,12,5,5,3,FALSE
+s4_06,Sepsis+/BC+,n,4,,Streptococcus pneumoniae,15,12,12,5,5,3,FALSE
+s4_06,Sepsis-/BC+,%,4,,Streptococcus pneumoniae,15,12,12,5,5,3,FALSE
+s4_06,Sepsis-/BC+,n,4,,Streptococcus pneumoniae,15,12,12,5,5,3,FALSE
+s4_07,Overall,%,4,,Other Enterobacterales,15,12,12,5,5,3,FALSE
+s4_07,Overall,n,4,,Other Enterobacterales,15,10,10,5,3,5,FALSE
+s4_07,Sepsis+/BC+,%,4,,Other Enterobacterales,15,12,12,5,5,3,FALSE
+s4_07,Sepsis+/BC+,n,4,,Other Enterobacterales,15,10,10,5,3,5,FALSE
+s4_07,Sepsis-/BC+,%,4,,Other Enterobacterales,15,7,7,5,5,8,FALSE
+s4_07,Sepsis-/BC+,n,4,,Other Enterobacterales,15,12,12,5,5,3,FALSE
+s4_08,Overall,%,4,,Other bacteria,15,9,9,5,4,6,FALSE
+s4_08,Overall,n,4,,Other bacteria,15,7,7,5,4,8,FALSE
+s4_08,Sepsis+/BC+,%,4,,Other bacteria,15,9,9,5,4,6,FALSE
+s4_08,Sepsis+/BC+,n,4,,Other bacteria,15,7,7,5,4,8,FALSE
+s4_08,Sepsis-/BC+,%,4,,Other bacteria,15,7,7,5,5,8,FALSE
+s4_08,Sepsis-/BC+,n,4,,Other bacteria,15,7,7,5,5,8,FALSE
+s4_09,Overall,%,4,,Total isolates,15,15,15,5,5,0,FALSE
+s4_09,Overall,n,4,,Total isolates,15,9,9,5,3,6,FALSE
+s4_09,Sepsis+/BC+,%,4,,Total isolates,15,15,15,5,5,0,FALSE
+s4_09,Sepsis+/BC+,n,4,,Total isolates,15,9,9,5,3,6,FALSE
+s4_09,Sepsis-/BC+,%,4,,Total isolates,15,15,15,5,5,0,FALSE
+s4_09,Sepsis-/BC+,n,4,,Total isolates,15,9,9,5,5,6,FALSE
+s4_10,Overall,n,4,,Total patients with bacteraemia,15,9,9,5,3,6,FALSE
+s4_10,Sepsis+/BC+,n,4,,Total patients with bacteraemia,15,9,9,5,3,6,FALSE
+s4_10,Sepsis-/BC+,n,4,,Total patients with bacteraemia,15,9,9,5,5,6,FALSE
+s5_03,Overall,%,5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_03,Overall,n,5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_03,Sepsis+/BC+,%,5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_03,Sepsis+/BC+,n,5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_03,Sepsis-/BC+,%,5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_03,Sepsis-/BC+,n,5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_04,Overall,%,5,,Ciprofloxacin-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_04,Overall,n,5,,Ciprofloxacin-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_04,Sepsis+/BC+,%,5,,Ciprofloxacin-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_04,Sepsis+/BC+,n,5,,Ciprofloxacin-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_04,Sepsis-/BC+,%,5,,Ciprofloxacin-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_04,Sepsis-/BC+,n,5,,Ciprofloxacin-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_05,Overall,%,5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_05,Overall,n,5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_05,Sepsis+/BC+,%,5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_05,Sepsis+/BC+,n,5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_05,Sepsis-/BC+,%,5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_05,Sepsis-/BC+,n,5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_06,Overall,%,5,,Ceftazidime-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_06,Overall,n,5,,Ceftazidime-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_06,Sepsis+/BC+,%,5,,Ceftazidime-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_06,Sepsis+/BC+,n,5,,Ceftazidime-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_06,Sepsis-/BC+,%,5,,Ceftazidime-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_06,Sepsis-/BC+,n,5,,Ceftazidime-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_07,Overall,%,5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_07,Overall,n,5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_07,Sepsis+/BC+,%,5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_07,Sepsis+/BC+,n,5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_07,Sepsis-/BC+,%,5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_07,Sepsis-/BC+,n,5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_08,Overall,%,5,,Cefepime-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_08,Overall,n,5,,Cefepime-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_08,Sepsis+/BC+,%,5,,Cefepime-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_08,Sepsis+/BC+,n,5,,Cefepime-resistant Gram-negative bacillus,15,10,10,5,3,5,FALSE
+s5_08,Sepsis-/BC+,%,5,,Cefepime-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_08,Sepsis-/BC+,n,5,,Cefepime-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_09,Overall,%,5,,Meropenem-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_09,Overall,n,5,,Meropenem-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_09,Sepsis+/BC+,%,5,,Meropenem-resistant Gram-negative bacillus,15,9,9,5,3,6,FALSE
+s5_09,Sepsis+/BC+,n,5,,Meropenem-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_09,Sepsis-/BC+,%,5,,Meropenem-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_09,Sepsis-/BC+,n,5,,Meropenem-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_10,Overall,%,5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_10,Overall,n,5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_10,Sepsis+/BC+,%,5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_10,Sepsis+/BC+,n,5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_10,Sepsis-/BC+,%,5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_10,Sepsis-/BC+,n,5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_11,Overall,%,5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_11,Overall,n,5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_11,Sepsis+/BC+,%,5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,15,10,10,5,4,5,FALSE
+s5_11,Sepsis+/BC+,n,5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,15,11,11,5,4,4,FALSE
+s5_11,Sepsis-/BC+,%,5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,15,12,12,5,5,3,FALSE
+s5_11,Sepsis-/BC+,n,5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,15,15,15,5,5,0,FALSE
+s5_13,Overall,%,5,,Ampicillin- or penicillin-resistant Gram-positive coccus,15,10,10,5,4,5,FALSE
+s5_13,Overall,n,5,,Ampicillin- or penicillin-resistant Gram-positive coccus,15,10,10,5,3,5,FALSE
+s5_13,Sepsis+/BC+,%,5,,Ampicillin- or penicillin-resistant Gram-positive coccus,15,9,9,5,3,6,FALSE
+s5_13,Sepsis+/BC+,n,5,,Ampicillin- or penicillin-resistant Gram-positive coccus,15,10,10,5,3,5,FALSE
+s5_13,Sepsis-/BC+,%,5,,Ampicillin- or penicillin-resistant Gram-positive coccus,15,10,10,5,4,5,FALSE
+s5_13,Sepsis-/BC+,n,5,,Ampicillin- or penicillin-resistant Gram-positive coccus,15,11,11,5,4,4,FALSE
+s5_14,Overall,%,5,,Meticillin-resistant Gram-positive coccus,15,9,9,5,3,6,FALSE
+s5_14,Overall,n,5,,Meticillin-resistant Gram-positive coccus,15,11,11,5,4,4,FALSE
+s5_14,Sepsis+/BC+,%,5,,Meticillin-resistant Gram-positive coccus,15,9,9,5,3,6,FALSE
+s5_14,Sepsis+/BC+,n,5,,Meticillin-resistant Gram-positive coccus,15,11,11,5,4,4,FALSE
+s5_14,Sepsis-/BC+,%,5,,Meticillin-resistant Gram-positive coccus,15,10,10,5,4,5,FALSE
+s5_14,Sepsis-/BC+,n,5,,Meticillin-resistant Gram-positive coccus,15,11,11,5,4,4,FALSE
+s5_15,Overall,%,5,,Vancomycin-resistant Gram-positive coccus,15,10,10,5,4,5,FALSE
+s5_15,Overall,n,5,,Vancomycin-resistant Gram-positive coccus,15,11,11,5,4,4,FALSE
+s5_15,Sepsis+/BC+,%,5,,Vancomycin-resistant Gram-positive coccus,15,10,10,5,4,5,FALSE
+s5_15,Sepsis+/BC+,n,5,,Vancomycin-resistant Gram-positive coccus,15,11,11,5,4,4,FALSE
+s5_15,Sepsis-/BC+,%,5,,Vancomycin-resistant Gram-positive coccus,15,12,12,5,5,3,FALSE
+s5_15,Sepsis-/BC+,n,5,,Vancomycin-resistant Gram-positive coccus,15,15,15,5,5,0,FALSE
+s5_16,Overall,n,5,,Total MDRO isolates,15,9,9,5,3,6,FALSE
+s5_16,Sepsis+/BC+,n,5,,Total MDRO isolates,15,9,9,5,3,6,FALSE
+s5_16,Sepsis-/BC+,n,5,,Total MDRO isolates,15,11,11,5,5,4,FALSE
+s5_17,Overall,n,5,,Total isolates,15,9,9,5,3,6,FALSE
+s5_17,Sepsis+/BC+,n,5,,Total isolates,15,9,9,5,3,6,FALSE
+s5_17,Sepsis-/BC+,n,5,,Total isolates,15,9,9,5,5,6,FALSE
+s5_18,Overall,n,5,,Total patients with bacteraemia,15,9,9,5,3,6,FALSE
+s5_18,Sepsis+/BC+,n,5,,Total patients with bacteraemia,15,9,9,5,3,6,FALSE
+s5_18,Sepsis-/BC+,n,5,,Total patients with bacteraemia,15,9,9,5,5,6,FALSE

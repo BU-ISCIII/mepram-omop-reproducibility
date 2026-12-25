@@ -1,0 +1,7 @@
+raw,omop,N
+Sepsis+/BC+,Sepsis+/BC+,938
+Sepsis+/BC+,Sepsis+/BC-,7
+Sepsis+/BC-,Sepsis+/BC-,954
+Sepsis-/BC+,Sepsis-/BC+,880
+Sepsis-/BC+,Sepsis-/BC-,1
+Sepsis-/BC-,Sepsis-/BC-,1075

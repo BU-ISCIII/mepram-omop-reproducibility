@@ -1,0 +1,61 @@
+# CHANGES: revision of spec_start with inputs_rules/ETL_basic_rules.md
+
+Format: file | what changed | justification (ETL rule IDs; expert practice) | new confidence. R1-R8 are the sections of ASSUMPTIONS_REVISED.md.
+
+- cohort.sql | index = start of the 9203 visit (fallback observation period start + 365); sepsis = CONDITION in desc(132797) with the ED visit and status other than 32890 (OBSERVATION branch dropped); bc_positive = culture MEASUREMENT value 9191 linked by 1147049 to SPECIMEN 4001225 (link graph, LOINC lists and date/visit heuristics dropped) | P2, P3, S1, S2, P5, M1, M6; E8, E9, E7 | high
+- age.sql | item-4 branch removed (item 4 not loaded); same completed-years computation; new index CTE | P1, N1, P2; E7 | high
+- isolates.sql | rewritten on the M chain: isolate = positive blood-culture measurement (isolate_id = measurement_id); organism = observation linked by 1147138, one isolate per record even with several Maps to rows (ranked by aetiology); mdro = flag observation linked by 1147165 with 9191; phenotype->MDRO inference and same-organism dedup removed | M1, M2, M3, M6, V2, G3; E8, E9 | high
+- phenotypes.sql | same bc/org CTEs as isolates.sql; phenotype = susceptibility MEASUREMENT linked to the organism by 1147165 with value 45878594; test map as spec_start plus Penicillin V (3025125) for phenotype 1 | M4; E8 | medium
+- rows/s3_06.sql | age >= 66 in completed years only; 4010349 branch removed | P1; E7 | high
+- rows/s3_29.sql | CONDITION_OCCURRENCE of desc(37162916)+4178904 only; temperature fallback removed (item 36 = 0 is a normal finding, so the fallback counted No answers) | H5, H1; E5, E7 | medium
+- rows/s3_32.sql | same as s3_29 with desc(435371)+3661548 | H5, H1; E5, E7 | medium
+- rows/s3_34.sql | history template R3 (attribute desc(1340204), value desc(201820)); CONDITION and attribute branches removed | H2, H3, H4; E3, E4, E7 | high
+- rows/s3_35.sql | template R3, set as spec_start | H2, H3; E3, E4, E7 | medium
+- rows/s3_36.sql | template R3; set narrowed to desc(443392, 432851) minus haematological (438112 Neoplastic disease removed, it only adds benign or in-situ item-21 codes); Metastasis measurement branch removed | H2, H3 (item-20 exception), H4; E3, E7 | medium
+- rows/s3_37.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_38.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_39.sql | template R3, set as spec_start | H2, H3; E4, E7 | medium
+- rows/s3_40.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_41.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_42.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_43.sql | template R3, set as spec_start | H2, H3, H4; E4, E7 | high
+- rows/s3_44.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_45.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_46.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_47.sql | template R3, set as spec_start | H2, H3; E4, E7 | medium
+- rows/s3_48.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_49.sql | template R3, set as spec_start | H2, H3; E4, E7 | medium
+- rows/s3_50.sql | template R3, set as spec_start | H2, H3; E4, E7 | high
+- rows/s3_59.sql | admission value with attribute in desc(1340204) but not in desc(1340216 within 1 month, used by item 61); attribute branch and inpatient/ICU visit branch removed | H2, H3 (item-61 exception), P7, P2; E3, E11 | medium
+- rows/s3_60.sql | DRUG_EXPOSURE without visit, start <= index + 365; empirical-separation heuristic and history branch removed | D1, D2, P5, V3; E10, E11 | high
+- rows/s3_61.sql | CONDITION_OCCURRENCE without visit and without status 32890, excluding 4327875 with NULL source (empty syndrome); infection set and previous/ED classification removed | L1, P5, S1, G4; E11 | high
+- rows/s3_62.sql | admission value with attribute in desc(1340216 History of event within 1 month); date window, two-record rule and visit branch removed | H2, H3, P6, P7; E3, E11 | medium
+- rows/s3_63.sql | template R3 (H7 device: value = insertion procedure; set as spec_start covers CVC, IV, PICC, tunnelled in situ Maps to value) | H7, H2, H3, N1; E7 | high
+- rows/s3_64.sql | value = exactly 37204303 (Maps to value of 4265443 Device in situ); 4169265, 4060422, 4223622 and 37204304 removed (37204304 is prosthetic surgery) | H7, H2; E7 | high
+- rows/s3_65.sql | template R3, set as spec_start; PROCEDURE/DEVICE/CONDITION branches and source branch removed | H2, H3, N1, V1; E7 | low
+- rows/s3_66.sql | previous-infection CONDITION (no visit) dated before index, FACT_RELATIONSHIP 19-27 to its organism, MDRO flag by 1147165 = 9191; 3-hop graph and MDR-infection concepts removed | L1, M2, M3, P5; E8, E11 | high
+- rows/s3_67.sql | template R3 (H7), set as spec_start | H7, H2, H3, N1; E7 | high
+- rows/s3_68.sql | template R3; 37204304 Implantation procedure now accepted as value (no longer reserved for s3_64) | H2, H7, V1; E7 | medium
+- rows/s3_69.sql | colonisation organism = observation FR-linked 27-27 to a carrier observation and linked to its culture by 1147138, other than 4259632 | L2, M2; E8, E11 | high
+- rows/s3_70.sql | template R3, value exactly 4301351 | H2, H3, N1; E7 | medium
+- rows/s3_71.sql | template R3, desc(4138933); ICU visit branch removed | H2, H3, P2; E7 | medium
+- rows/s3_72.sql | carrier observation (FR 27-27 with an organism observation) dated index-365..index | L2, P6, M2; E8, E11 | high
+- rows/s3_73.sql | template R3 (H7); adds desc(4165384), Maps to value of 42709971 Biologic cardiac valve prosthesis in situ | H7, H2; E7 | high
+- rows/s3_74.sql | template R3, set as spec_start | H2, H3, N1; E7 | medium
+- rows/s3_75.sql | template R3, set as spec_start | H2, H3, N1; E7 | high
+- rows/s3_76.sql | template R3 (H7), set as spec_start | H7, H2, H3, N1; E7 | high
+- rows/s3_77.sql | template R3; adds desc(4003037 Creation of cerebrospinal fluid shunt) | H2, H3, N1; E7 | medium
+- rows/s3_79.sql | site rows = CONDITION with status 32890; spec_start map for sites 1-11 (+desc 4028069 in CNS); unmapped = Unknown; previous/ED classification removed; one site per person by priority | S1, P5, L1; E10, E6 | high
+- rows/s3_80.sql | as s3_79 (site 1) | S1 | high
+- rows/s3_81.sql | as s3_79 (site 12 = unmapped, or no site row) | S1 | medium
+- rows/s3_82.sql | as s3_79 (site 2) | S1 | medium
+- rows/s3_83.sql | as s3_79 (site 3) | S1 | high
+- rows/s3_84.sql | as s3_79 (site 6) | S1 | medium
+- rows/s3_85.sql | as s3_79 (site 8) | S1 | medium
+- rows/s3_86.sql | as s3_79 (site 9) | S1 | medium
+- rows/s3_87.sql | as s3_79 (site 5) | S1 | medium
+- rows/s3_88.sql | as s3_79 (site 10) | S1 | medium
+- rows/s3_89.sql | as s3_79 (site 7) | S1 | medium
+- rows/s3_90.sql | as s3_79 (site 11) | S1 | medium
+
+All other files of spec_start (charlson.sql, sofa.sql, rows/s3_07, s3_09 to s3_24, s3_26, s3_27, s3_28, s3_30, s3_31, s3_54 to s3_57, and ASSUMPTIONS.md, RATIONALE_1-3.md, VOCABULARY_LOG.md) are unchanged, with ASSUMPTIONS_REVISED.md prevailing where they differ.

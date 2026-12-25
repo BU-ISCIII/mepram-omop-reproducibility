@@ -1,0 +1,106 @@
+tool,detail,flag
+Read,<analyst_folder>\BRIEF.md,
+Read,<analyst_folder>\expert_practice.md,
+Bash,"cd ""<analyst_folder>"" && ls -la && ls -la inputs inputs_profile spec_start spec_start/* vocabulary 2>/dev/null | head -150",
+Read,<analyst_folder>\inputs_profile\README.md,
+Read,<analyst_folder>\inputs\rows.csv,
+Read,<analyst_folder>\inputs\table_shells.md,
+Read,<analyst_folder>\spec_start\ASSUMPTIONS.md,
+Read,<analyst_folder>\spec_start\RATIONALE_1.md,
+Read,<analyst_folder>\spec_start\RATIONALE_2.md,
+Read,<analyst_folder>\spec_start\RATIONALE_3.md,
+Read,<analyst_folder>\spec_start\VOCABULARY_LOG.md,
+Read,<analyst_folder>\inputs\S1_Table_data_dictionary.txt,
+Read,<analyst_folder>\inputs_profile\ext01_specimen.csv,
+Read,<analyst_folder>\inputs_profile\ext05_visit_linkage.csv,
+Read,<analyst_folder>\inputs_profile\ext02_event_links.csv,
+Read,<analyst_folder>\inputs_profile\ext03_fact_relationship.csv,
+Bash,"cd ""<analyst_folder>/inputs_profile"" && awk -F, 'NR>1{k=$1""|""$16""|""$4""|""$3; n[k]+=$6} END{for(k in n) print k, n[k]}' ext03_fact_relationship.csv | sort",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && echo ""== cond->obs causative agent by condition concept"" && awk -F, 'NR>1 && $3==44818768 && $1==19 {n[$2"" ""$12]+=$6} END{for(k in n) print n[k], k}' ext03_fact_relationship.csv | sort -rn && echo ""== obs->obs (carrier) by concept1"" && awk -F, 'NR>1 && $3==44818768 && $1==27 {n[$2"" ""$12]+=$6} END{for(k ",
+Read,<analyst_folder>\inputs_profile\ext04_episode_events.csv,
+Bash,"cd ""<analyst_folder>/inputs_profile"" && awk -F, 'NR>1{n[$1"" ""$2"" ""$3"" ""$4"" ""$5]+=$7} END{for(k in n) print n[k], k}' ext04_episode_events.csv | sort -rn; echo; awk -F, 'NR>1{print $5, $6, $25, $7, $8}' ext04_episode_events.csv | sort -k1,1 -k4,4rn | head -150",
+Read,<analyst_folder>\spec_start\cohort.sql,
+Read,<analyst_folder>\spec_start\isolates.sql,
+Read,<analyst_folder>\spec_start\phenotypes.sql,
+Bash,"cd ""<analyst_folder>/inputs_profile"" && head -1 achilles_results.csv && grep -E '^(0|1|2|3|4|5|10|101|105|108|109|111|113|117|200|201|202|203|204|206|209|210|211|212|220|221|225|226|113|116|119),' achilles_results.csv | head -80",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && awk -F, 'NR>1{n[$1]++; name[$1]=$2} END{for(k in n) print k, n[k], name[k]}' achilles_results.csv | sort -n",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^(108|109|113|119|200|201|221|225|226|1326|1900|414|415|416|425|625|825|1825|1826|1827|827|814|1811|1821),' achilles_results.csv",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && echo ""== 400 persons / 401 records by condition"" && grep -E '^40[01],' achilles_results.csv | awk -F, '{print $1, $10, $14, $15}' | sort -k1,1 -k3,3nr",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && echo ""== 800 persons by observation concept"" && grep -E '^800,' achilles_results.csv | awk -F, '{print $10, $14, $15}' | sort -k2,2nr && echo ""== 801 records"" && grep -E '^801,' achilles_results.csv | awk -F, '{print $10, $14, $15}' | sort -k2,2nr",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && echo ""== 822 obs by value"" && grep -E '^822,' achilles_results.csv | awk -F, '{print $10, $11, $14, ""|"", $15, ""|"", $16}' | sort -k1,1n -k3,3nr",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' 'BEGIN{n=split(""1242725 1244604 138996 139750 141232 194990 196044 196359 196360 197500 198985 199754 200051 200763 200962 201612 26052 320073 35225597 36769180 380055 4012113 4114221 4120445 4162253 4162860 4180039 4208341 4239314 4246127 4267417 4273629 4311499 436045 437233 439392 442",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && echo ""== 1800 persons / 1801 records by measurement"" && grep -E '^180[01],' achilles_results.csv | awk -F, '{print $1, $10, $14, $15}' | sort -k1,1 -k3,3nr && echo ""== 1822"" && grep -E '^1822,' achilles_results.csv | awk -F, '{print $10, $11, $14, $15, $16}' && echo ""== 823"" && grep -E '^823,' achilles_",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && head -1 achilles_results_dist.csv && awk -F, 'NR>1{print $1}' achilles_results_dist.csv | sort | uniq -c && grep -E '42538860|1616732|1616852|3020891' achilles_results_dist.csv",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^(600|601|725|826),' achilles_results.csv | awk -F, '{print $1, $10, $11, $14, $15}' | sort -k1,1n -k4,4nr | head -80; echo; grep -E '^(700),' achilles_results.csv | awk -F, '{print $1, $10, $14, $15}' | sort -k3,3nr",
+Bash,"cd ""<analyst_folder>/vocabulary"" && head -3 concept_ancestor_direct.tsv && cat README.txt && grep -c . concept_ancestor_direct.tsv",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""4012551 4077967 381316 4193176 4029043 4246127 4239314 320073 1340218 1340216 442793 4327875 4193988 4181583 4028265 4028070 4193182 4220328 4311853 4175297 4181811 3655135 4028062 81902 4028389"" -v R=""200219 4167250 4152353 4090433 4010657 4318379 4239322 442121 37016130 4316083 3",
+Bash,"cd ""<analyst_folder>/spec_start"" && for f in age.sql charlson.sql sofa.sql rows/s3_06.sql rows/s3_07.sql rows/s3_09.sql rows/s3_12.sql rows/s3_16.sql rows/s3_19.sql rows/s3_23.sql rows/s3_24.sql; do echo ""=== $f""; cat ""$f""; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_26.sql s3_27.sql s3_29.sql s3_31.sql s3_32.sql; do echo ""=== $f""; cat ""$f""; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_34.sql s3_35.sql s3_36.sql s3_43.sql s3_49.sql s3_54.sql; do echo ""=== $f""; cat ""$f""; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_59.sql s3_62.sql s3_63.sql s3_64.sql; do echo ""=== $f""; cat ""$f""; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_65.sql s3_68.sql s3_70.sql s3_71.sql; do echo ""=== $f""; cat ""$f""; echo; done; for f in s3_67.sql s3_73.sql s3_74.sql s3_75.sql s3_76.sql s3_77.sql; do echo ""=== $f""; head -12 ""$f""; echo; done",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -P '^1340204\t' concept_ancestor_direct.tsv | cut -f2 | while read c; do grep -P ""^$c\t"" concept.tsv | cut -f1-6; done; echo; grep -P '\t(8715|4138933|4004517|4301351|37204304)$' concept_ancestor_direct.tsv | head; echo; grep -P '^(8715|4138933|4004517|4301351|37204304|4322976)\t' concept.tsv | cut -f1",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' '$1==1340204{print $2}' concept_ancestor_direct.tsv > /dev/null; LC_ALL=C awk -F'\t' 'FNR==NR{ if($1==1340204) k[$2]=1; next} ($1 in k){print $1""\t""$2""\t""$3""\t""$4""\t""$6}' concept_ancestor_direct.tsv concept.tsv; echo ---; LC_ALL=C awk -F'\t' '$1==""8715""||$1==""4138933""||$1==""4004517""||$1=",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_60.sql s3_61.sql; do echo ""=== $f""; cat ""$f""; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_66.sql s3_69.sql s3_72.sql; do echo ""=== $f""; cat ""$f""; echo; done",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && echo ""organism obs by with_visit (ext05, excluding non-organism obs):"" && awk -F, 'NR>1 && $1==""observation"" && $2!=40481925 && $2!=4166732 && $2!=1340204 && $2!=4189457 && $2!=4083591 && $2!=4073471 && $2!=4163685 && $2!=37017134 && $2!=4168192 && $2!=1340218 && $2!=4010349 && $2!=4060186 && $2!=134021",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""4280828 37017134 4259632 4163685 436222 4012368 4337838 4049362 4065875 4297303 132797 196236"" -v R=""432250 4259632 132797 436222 381273 40481424 4182210 4316083 4318379 437663 4178904 37162916 435371 3661548 444070 317376 317002 437390 4306572 201820"" '
+NR>1{par[$2]=par[$2]"" ""$1}
+",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && cat s3_81.sql; echo; echo =====; diff s3_79.sql s3_88.sql; diff s3_79.sql s3_80.sql",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""437233 1244604 4114221 439392 36769180 35225597 4239314 320073 442793 200763 201612 4012113 4267417 194990 4246127 81250 138996"" -v R=""432571 317510 443392 438112 432851 194984 4291005 201820 4242843 433740 4157007 4153516 4147164 4212328 4079147 36769180"" '
+NR>1{par[$2]=par[$2]"" """,
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""4254213 4248426 4030716 4140691 4005794 4267438 4269070 4016448 4031192 4348164 4099188 4242438 4164566 4030558 4205585 4018795 4208525 4034125 4285455 4011683 4209452 4282778 4261232"" -v R=""4166716 4259632"" '
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ nr=split(R,ra,"" ""); for(i=1;i<=nr;i++) ",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_10 s3_11 s3_13 s3_14 s3_15 s3_17 s3_18 s3_20 s3_21 s3_22 s3_28 s3_30 s3_37 s3_38 s3_39 s3_40 s3_41 s3_42 s3_44 s3_45 s3_46 s3_47 s3_48 s3_50; do echo ""== $f: $(grep -o 'ancestor_concept_id in ([0-9, ]*)' $f.sql | head -3 | tr '\n' ' ') | $(grep -o 'union select [0-9]*' $f.sql | tr '\n' ' ')",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' '$1==""1147138""||$1==""1147729""||$1==""1147165""||$1==""1147762""||$1==""1147127""||$1==""1147663""||$1==""1147049""||$1==""1147822""||$1==""45878594""||$1==""4148441""||$1==""1472120""||$1==""9191""||$1==""9189""||$1==""432851""||$1==""443392""||$1==""4242843""{print $1""\t""$2""\t""$3""\t""$4""\t""$5""\t""$6""\t""$7""\t""$8}' co",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""8715 4138933 4301351 37204304 4004517 36715149 37204303 4120120 4145884 4188466 4214115 4227418 4324124"" -v R=""8715 4205408 4150408 4176269 4224134 4197818 4123930 4138933 4155973 4004517 4322976 40481840 1242869 4033677 4301351 4102679 4107114 4122288 4124377 4179206 4161814 40524",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' '$2==""1713332""||$2==""1759842""||$2==""1741122""{print}' concept_ancestor_direct.tsv | head -20; LC_ALL=C awk -F'\t' '$1==""21602823""||$1==""21602795""||$1==""21602826""{print $1""\t""$2""\t""$4""\t""$5}' concept.tsv",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^801,' achilles_results.csv | awk -F, '$10!=40481925 && $10!=4166732 && $10!=1340204 && $10!=4189457 && $10!=4083591 && $10!=4073471 && $10!=4163685 && $10!=37017134 && $10!=4168192 && $10!=1340218 && $10!=4010349 && $10!=4060186 && $10!=1340216 && $10!=436222 && $10!=4280828 && $10!=4012368 {s",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""81902 4028389 432250 4028062 3655135 4029043 4181811 4181583 4028265 4193176 4028070 4193182"" -v R=""4193176 72410 141663 4262590 4308690 4120327"" '
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ nr=split(R,ra,"" ""); for(i=1;i<=nr;i++) root[ra[i]]=1
+ nq=split(Q,qa,"" "")
+ for(i=1;i<=nq;i++){ q=qa[i]",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""4145884 4188466 36715149 37204303 4214115 4120120 4227418 4324124 37204304 4301351 4004517 8715 4138933"" -v R=""40481840 1242869 4033677 4102679 4107114 4122288 4169265 4060422 4223622 4124377 4179206 4161814 4052413 4070667 4035421 4145603 4257824 4063122 40480136 40482357 4155973""",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && diff s3_79.sql s3_81.sql; echo; cat s3_67.sql | tail -12; echo; grep -c '' s3_65.sql s3_70.sql s3_68.sql",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_59 s3_62 s3_65 s3_68 s3_70 s3_71; do echo ""=================== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_06 s3_29 s3_32 s3_35 s3_36 s3_43 s3_60; do echo ""=================== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && ls -la; head -3 ext05*.csv; grep -i 'drug' ext05*.csv | head -30",
+Bash,"cd ""<analyst_folder>/spec_start"" && cat rows/s3_88.sql; echo; echo ==========; cat rows/s3_66.sql",
+Read,<analyst_folder>\spec_start\isolates.sql,
+Read,<analyst_folder>\spec_start\phenotypes.sql,
+Read,<analyst_folder>\spec_start\cohort.sql,
+Bash,"cd ""<analyst_folder>/inputs_profile"" && head -2 ext04_episode_events.csv; awk -F, 'NR>1{print $0}' ext04_episode_events.csv | grep -E 'observation|condition' | cut -c1-200 | head -60",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && head -1 ext03_fact_relationship.csv; awk -F, 'NR>1' ext03_fact_relationship.csv | cut -d, -f1-12 | awk -F, '{k=$1"",""$2"",""$3; n[k]+=$0~/./; } END{}' ; awk -F, 'NR>1{print $1"",""$2"",""$3"",""$4"",""$5"",""$6"",""$7"",""$8"",""$9"",""$10}' ext03_fact_relationship.csv | head -40; echo; grep -E '^(21|27),.*measurement' ext0",shell command with a path outside the folder
+Bash,"cd ""<analyst_folder>/inputs_profile"" && echo ""E.coli FR causative-agent links:""; awk -F, 'NR>1 && $1==27 && $2==4011683 {s+=$6; print $3, $4, $5, $6} END{print ""sum"",s}' ext03_fact_relationship.csv; echo ""ext05 organism obs:""; grep -E '^observation,(4011683|4209452|4149419|37017134|4280828),' ext05_visit_linkage.csv | cut -d, -f1-7; echo ""ext",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && awk -F, 'NR>1 && $1==""observation"" && $4==1147138 && $6==3023368 {s+=$7; p+=$8; n++} END{print ""orgs->3023368 rows"",n,""records"",s,""persons(sum)"",p}' ext02_event_links.csv; awk -F, 'NR>1 && $1==""observation"" && $4==1147138 && $6==3009171 {print}' ext02_event_links.csv | cut -c1-120; awk -F, 'NR>1 && $1==",
+Bash,"cd ""<analyst_folder>"" && sed -n '1,3p' spec_start/rows/s3_61.sql; grep -n 'index_date\|visit_occurrence_id' spec_start/rows/s3_61.sql | head -20; grep -E '^(105|108|109|113|119|206|209|210|402|420|430|720|820|1820),' inputs_profile/achilles_results_dist.csv | cut -c1-260 | head -20",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""437663 4178904 4337838 435371 3661548 444070 4297303"" -v R=""37162916 4178904 435371 3661548"" '
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ nr=split(R,ra,"" ""); for(i=1;i<=nr;i++) root[ra[i]]=1
+ nq=split(Q,qa,"" "")
+ for(i=1;i<=nq;i++){ q=qa[i]; delete seen; delete st; sp=0; st[++sp]=q; seen[q]=1",
+Bash,"cd ""<analyst_folder>/vocabulary"" && LC_ALL=C awk -F'\t' -v Q=""4208341 4120445 320073 45768802 4180039 4273629 1242725 4239314 4242843"" -v R=""4242843 433740 4157007 4153516 439727 4267414"" '
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ nr=split(R,ra,"" ""); for(i=1;i<=nr;i++) root[ra[i]]=1
+ nq=split(Q,qa,"" "")
+ for(i=1;i<=nq;i++){ q=qa[i]; delete seen; delet",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^822,' achilles_results.csv | awk -F, '$10==1340204 && ($11==4239314||$11==4242843||$11==443392||$11==432851||$11==194984||$11==4246127||$11==37204304||$11==4301351) {print $10,$11,$14}'; grep -E '^822,' achilles_results.csv | awk -F, '($10==1340218||$10==1340216||$10==4166732) {print $10,$11,$",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^822,' achilles_results.csv | grep -E ',(4166732|1340218|1340216),(8715|4004517|4138933),' | cut -c1-40,100-260; grep -E '^80[01],' achilles_results.csv | grep -E ',(1340218|1340216|4166732),' | cut -c1-30,60-200",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^822,' achilles_results.csv | grep -E '"""",(1340204|40481925),[0-9]+,' | sed -E 's/^822,""[^""]*"",[^,]*,[^,]*,[^,]*,"""","""","""",//' | awk -F, '{print $6""\t""$1""\t""$2""\t""$8}' | sort -k1,1nr | head -90",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^822,' achilles_results.csv | sed -E 's/^822,""[^""]*"",[^,]*,[^,]*,[^,]*,"""","""","""",//' | awk -F, '$2==443392||$2==432851||$2==438112||$2==4147164||$2==4212328||$2==4079147 {print $6""\t""$1""\t""$2""\t""$7""\t""$8}'; grep -E '^80[01],' achilles_results.csv | sed -E 's/^80[01],""[^""]*"",[^,]*,[^,]*,"""","""","""",",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^(211|105|106|107|206|403|603|703|803|1803|907|1007|2103|1306|510|511|512),' achilles_results_dist.csv | cut -c1-230 | head -20; grep -E '^(109|110|111|112|113|116|117|409|410|413|509|609|709|809|1809|2109),' achilles_results.csv | cut -c1-200 | head -20",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^220,' achilles_results.csv | awk -F, '{print $9, $14}' | sort | head -5; grep -E '^(111|112),' achilles_results.csv | awk -F, '{print $1, $9, $14}' | sort -k2 | head -6; grep -E '^(402|420),' achilles_results.csv | awk -F, '{print $1, $9, $10, $14}' | sort -k2 | head -8; grep -E '^(702|802|180",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && for c in 4220328 81902 4193176; do echo ""402 $c: $(grep -E '^402,' achilles_results.csv | sed -E 's/^402,""[^""]*"",[^,]*,[^,]*,[^,]*,"""","""","""",//' | awk -F, -v c=$c '$1==c{print $2"":""$6}' | sort | head -4 | tr '\n' ' ')""; done; for c in 1340204 1340218 4166732 37017134 4011683 4280828; do echo ""802 $c: $(g",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_79 s3_80 s3_81 s3_82 s3_83 s3_84 s3_85 s3_86 s3_87 s3_88 s3_89 s3_90; do echo ""== $f""; head -1 $f.sql; tail -1 $f.sql; done; wc -c s3_79.sql s3_81.sql",
+Bash,"cd ""<analyst_folder>/inputs_profile"" && awk -F, 'NR>1 && $5==""drug_exposure""{print $6"",""$7"",""$8}' ext04_episode_events.csv | head -8; awk -F, 'NR>1 && $5==""drug_exposure""{s+=$7} END{print ""episode drug records"",s}' ext04_episode_events.csv; awk -F, 'NR>1 && $1==""drug_exposure""{if($4==""TRUE"")t+=$5; else f+=$5} END{print ""drug with visit"",t,""wi",
+Bash,"cd ""<analyst_folder>/spec_start"" && grep -nE '^(#|\*\*G|G[0-9]+|- G[0-9]+|\| G)' ASSUMPTIONS.md | cut -c1-160 | head -40; ls; grep -nE '^#|E7|E10|E11' ../expert_practice.md 2>/dev/null | cut -c1-200 | head -30; ls ..",
+Read,<analyst_folder>\expert_practice.md,
+Bash,"cd ""<analyst_folder>/inputs_profile"" && grep -E '^1800,' achilles_results.csv | grep -ic 'metast'; grep -E '^(800|1800|400|600),' achilles_results.csv | grep -E ',(8715|4205408|4150408|3019044|1002132|4138933|4010349),' | cut -c1-200; grep -E '^822,' achilles_results.csv | grep -E '"""",4010349,' | cut -c1-200",
+SubagentHandback,,

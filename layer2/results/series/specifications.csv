@@ -1,0 +1,52 @@
+id,cycle,level,analyst,label,figures_end_to_end,figures_source_groups,figures_total,p_end_to_end,p_source_groups,p_total,rows_reproduced,rows_reproduced_source_groups,rows_total,patients_same_group,patients,kappa,sepsis_errors,blood_culture_errors,criterion_met,files_with_error,engine_seconds
+white,0,White box,,White box (control),942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,28
+c1_black1,1,Black box,1,"Cycle 1, black box, analyst 1",667,836,942,62,87,101,22,85,105,3850,3855,0.9983,0,5,no,0,38
+c1_black2,1,Black box,2,"Cycle 1, black box, analyst 2",870,870,942,94,94,101,97,97,105,3855,3855,1,0,0,yes,0,14
+c1_black3,1,Black box,3,"Cycle 1, black box, analyst 3",763,763,942,75,75,101,78,78,105,3855,3855,1,0,0,no,0,20
+c1_vote,1,Vote,,"Cycle 1, vote (2 of 3)",907,907,942,96,96,101,100,100,105,3855,3855,1,0,0,yes,0,102
+c2_black1,2,Black box,1,"Cycle 2, black box, analyst 1",905,905,942,99,99,101,99,99,105,3855,3855,1,0,0,yes,0,52
+c2_black2,2,Black box,2,"Cycle 2, black box, analyst 2",899,899,942,97,97,101,100,100,105,3855,3855,1,0,0,yes,0,1414
+c2_black3,2,Black box,3,"Cycle 2, black box, analyst 3",662,848,942,59,89,101,21,86,105,3850,3855,0.9983,0,5,no,0,23
+c2_vote,2,Vote,,"Cycle 2, vote (2 of 3)",906,906,942,97,97,101,101,101,105,3855,3855,1,0,0,yes,0,1585
+c3_black1,3,Black box,1,"Cycle 3, black box, analyst 1",825,825,942,89,89,101,92,92,105,3855,3855,1,0,0,yes,0,12
+c3_black2,3,Black box,2,"Cycle 3, black box, analyst 2",596,773,942,47,73,101,9,70,105,3850,3855,0.9983,0,5,no,0,59
+c3_black3,3,Black box,3,"Cycle 3, black box, analyst 3",852,852,942,92,92,101,96,96,105,3855,3855,1,0,0,yes,0,21
+c3_vote,3,Vote,,"Cycle 3, vote (2 of 3)",842,842,942,90,90,101,94,94,105,3855,3855,1,0,0,yes,0,136
+c4_black1,4,Black box,1,"Cycle 4, black box, analyst 1",814,814,942,89,89,101,92,92,105,3855,3855,1,0,0,yes,0,46
+c4_black2,4,Black box,2,"Cycle 4, black box, analyst 2",574,763,942,45,75,101,9,75,105,3850,3855,0.9983,0,5,no,0,37
+c4_black3,4,Black box,3,"Cycle 4, black box, analyst 3",560,797,942,48,78,101,6,76,105,3847,3855,0.9972,0,8,no,0,14
+c4_vote,4,Vote,,"Cycle 4, vote (2 of 3)",752,814,942,64,81,101,37,77,105,3854,3855,0.9997,0,1,no,0,143
+c5_black1,5,Black box,1,"Cycle 5, black box, analyst 1",849,849,942,93,93,101,95,95,105,3855,3855,1,0,0,yes,0,28
+c5_black2,5,Black box,2,"Cycle 5, black box, analyst 2",681,681,942,66,66,101,70,70,105,3855,3855,1,0,0,no,0,137
+c5_black3,5,Black box,3,"Cycle 5, black box, analyst 3",572,790,942,47,74,101,6,71,105,3847,3855,0.9972,0,8,no,0,20
+c5_vote,5,Vote,,"Cycle 5, vote (2 of 3)",856,856,942,80,80,101,78,78,105,3855,3855,1,0,0,yes,0,284
+c1_grey1_1,1,Grey box 1,1,"Cycle 1, grey box 1 (+ ETL rules), analyst 1",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,36
+c1_grey1_2,1,Grey box 1,2,"Cycle 1, grey box 1 (+ ETL rules), analyst 2",922,922,942,100,100,101,103,103,105,3855,3855,1,0,0,not applicable,0,31
+c1_grey2_1,1,Grey box 2,1,"Cycle 1, grey box 2 (+ Achilles profile), analyst 1",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,18
+c1_grey2_2,1,Grey box 2,2,"Cycle 1, grey box 2 (+ Achilles profile), analyst 2",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,12
+c1_grey3_1,1,Grey box 3,1,"Cycle 1, grey box 3 (+ rules and profile), analyst 1",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,28
+c1_grey3_2,1,Grey box 3,2,"Cycle 1, grey box 3 (+ rules and profile), analyst 2",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,3
+c2_grey1_1,2,Grey box 1,1,"Cycle 2, grey box 1 (+ ETL rules), analyst 1",932,932,942,100,100,101,104,104,105,3855,3855,1,0,0,not applicable,0,20
+c2_grey1_2,2,Grey box 1,2,"Cycle 2, grey box 1 (+ ETL rules), analyst 2",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,783
+c2_grey2_1,2,Grey box 2,1,"Cycle 2, grey box 2 (+ Achilles profile), analyst 1",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,47
+c2_grey2_2,2,Grey box 2,2,"Cycle 2, grey box 2 (+ Achilles profile), analyst 2",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,1056
+c2_grey3_1,2,Grey box 3,1,"Cycle 2, grey box 3 (+ rules and profile), analyst 1",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,18
+c2_grey3_2,2,Grey box 3,2,"Cycle 2, grey box 3 (+ rules and profile), analyst 2",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,993
+c3_grey1_1,3,Grey box 1,1,"Cycle 3, grey box 1 (+ ETL rules), analyst 1",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,16
+c3_grey1_2,3,Grey box 1,2,"Cycle 3, grey box 1 (+ ETL rules), analyst 2",922,922,942,100,100,101,103,103,105,3855,3855,1,0,0,not applicable,0,15
+c3_grey2_1,3,Grey box 2,1,"Cycle 3, grey box 2 (+ Achilles profile), analyst 1",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,7
+c3_grey2_2,3,Grey box 2,2,"Cycle 3, grey box 2 (+ Achilles profile), analyst 2",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,7
+c3_grey3_1,3,Grey box 3,1,"Cycle 3, grey box 3 (+ rules and profile), analyst 1",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,9
+c3_grey3_2,3,Grey box 3,2,"Cycle 3, grey box 3 (+ rules and profile), analyst 2",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,4
+c4_grey1_1,4,Grey box 1,1,"Cycle 4, grey box 1 (+ ETL rules), analyst 1",914,914,942,99,99,101,102,102,105,3855,3855,1,0,0,not applicable,0,15
+c4_grey1_2,4,Grey box 1,2,"Cycle 4, grey box 1 (+ ETL rules), analyst 2",932,932,942,100,100,101,104,104,105,3855,3855,1,0,0,not applicable,0,2
+c4_grey2_1,4,Grey box 2,1,"Cycle 4, grey box 2 (+ Achilles profile), analyst 1",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,38
+c4_grey2_2,4,Grey box 2,2,"Cycle 4, grey box 2 (+ Achilles profile), analyst 2",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,6
+c4_grey3_1,4,Grey box 3,1,"Cycle 4, grey box 3 (+ rules and profile), analyst 1",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,13
+c4_grey3_2,4,Grey box 3,2,"Cycle 4, grey box 3 (+ rules and profile), analyst 2",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,17
+c5_grey1_1,5,Grey box 1,1,"Cycle 5, grey box 1 (+ ETL rules), analyst 1",912,912,942,99,99,101,102,102,105,3855,3855,1,0,0,not applicable,0,2
+c5_grey1_2,5,Grey box 1,2,"Cycle 5, grey box 1 (+ ETL rules), analyst 2",922,922,942,99,99,101,103,103,105,3855,3855,1,0,0,not applicable,0,2
+c5_grey2_1,5,Grey box 2,1,"Cycle 5, grey box 2 (+ Achilles profile), analyst 1",936,936,942,100,100,101,103,103,105,3855,3855,1,0,0,not applicable,0,12
+c5_grey2_2,5,Grey box 2,2,"Cycle 5, grey box 2 (+ Achilles profile), analyst 2",939,939,942,101,101,101,104,104,105,3855,3855,1,0,0,not applicable,0,6
+c5_grey3_1,5,Grey box 3,1,"Cycle 5, grey box 3 (+ rules and profile), analyst 1",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,4
+c5_grey3_2,5,Grey box 3,2,"Cycle 5, grey box 3 (+ rules and profile), analyst 2",942,942,942,101,101,101,105,105,105,3855,3855,1,0,0,not applicable,0,2

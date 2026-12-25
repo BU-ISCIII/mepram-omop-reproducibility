@@ -1,0 +1,9 @@
+5bb64797b4c31efdac2d63eb8ddc2457 *README.txt
+42851b4a8242893bfa09a5db9b86490d *concept.tsv
+6606a26680f8f0553681c0fcedb321a7 *concept_ancestor_direct.tsv
+9c71573f2cacc98e9731cefff2f5fe93 *concept_class.tsv
+b3f62e8ace438b356a3a344f24042f2a *concept_relationship.tsv
+210bfbf9c933c96cddb1bc584f8d9306 *concept_synonym.tsv
+03f5968a80daef69d101c6c548b1b1ff *domain.tsv
+930fc900700c23ef70e2e32e854a3737 *relationship.tsv
+e4ee8c4795f8faa8c631f1fea4ed9745 *vocabulary.tsv

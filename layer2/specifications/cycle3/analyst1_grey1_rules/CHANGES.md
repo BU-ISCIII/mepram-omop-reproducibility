@@ -1,0 +1,88 @@
+# Changes to spec_start after ETL_basic_rules.md
+
+Format: file: what changed. Justification (ETL rules; expert practice). New confidence.
+
+- cohort.sql: index_date is now the visit_start_date of the single 9203 visit (fallback observation_period_start_date + 365). sepsis is a CONDITION_OCCURRENCE in 132797 + descendants (septic shock subtree still excluded) with the ED visit and no site status; the OBSERVATION branch and the negation filter are removed. bc_positive is a culture MEASUREMENT linked by event field 1147049 to a SPECIMEN 4001225 with value 9191, with no date or visit limit; the link graph and culture-test lists are removed. Justification: P2, P3, P5, S1, S2, H1, M1, M6, BRIEF section 3; E7, E8, E9, E10. Confidence: high.
+- age.sql: the recorded-age branch is removed. Age is the completed years from the PERSON birth fields to the index date (9203 visit). Justification: P1, N1, P2; E7, E11. Confidence: high.
+- charlson.sql: MEASUREMENT only, concepts 42538860 (first) and 715970; the OBSERVATION branch and the distance-to-index ordering are removed. Justification: H6, P6; E7. Confidence: high.
+- sofa.sql: MEASUREMENT only, 1616852/36684937 before 1616328; the OBSERVATION branch and the source-concept fallback (37156961, 37394663) are removed. Justification: H6, V1; E7. Confidence: medium.
+- isolates.sql: rewritten on the microbiology chain. Isolate = culture MEASUREMENT (event field 1147049) whose SPECIMEN is 4001225, value 9191, any date. The organism is the OBSERVATION with event field 1147138 pointing to the culture (source concept when the concept is 0; 4259632 when there is no organism; with several Maps to targets, a named species is chosen first). mdro = an OBSERVATION with event field 1147165 pointing to the organism with value 9191. The old link graph, organism-in-value logic and visit/date limits are removed. Justification: M1, M2, M3, M5, M6, V1, V2, BRIEF section 3; E2, E8, E9. Confidence: high.
+- phenotypes.sql: rewritten. Phenotype = MEASUREMENT with event field 1147165 pointing to the organism observation of an isolate, value 45878594, exact method-less LOINC "[Susceptibility]" test mapped to codes 1 to 12; the SNOMED, panel and value-string alternatives are removed. Justification: M4, M2, M1, M6; E7, E8. Confidence: medium.
+- rows/s3_06.sql: the recorded-age branch is removed; age >= 66 completed years from birth date to index date. Justification: P1 (states this equivalence), N1. Confidence: high.
+- rows/s3_09.sql: both branches now require the ED visit, and the condition branch excludes site rows; the negation filter is removed; the concept set is unchanged. Justification: P5, P6, L1 (previous infections have no visit), S1, H1, H3; E5, E10. Confidence: medium.
+- rows/s3_10.sql: ED visit and no site status required; negation filter removed. Justification: P5, S1, H1, H3; E10. Confidence: high.
+- rows/s3_11.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: high.
+- rows/s3_12.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: medium.
+- rows/s3_13.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: high.
+- rows/s3_14.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: high.
+- rows/s3_15.sql: same change as s3_10 (the ED visit also removes infectious diarrhoea from the previous-infection form). Justification: P5, L1, S1, H1, H3; E10. Confidence: high.
+- rows/s3_16.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: medium.
+- rows/s3_17.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: high.
+- rows/s3_18.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: high.
+- rows/s3_19.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: medium.
+- rows/s3_20.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: high.
+- rows/s3_21.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: high.
+- rows/s3_22.sql: same change as s3_10; the OBSERVATION branch is kept (Observation-domain concepts). Justification: P5, H1, H3; E10. Confidence: high.
+- rows/s3_23.sql: same change as s3_10. Justification: P5, S1, H1, H3; E10. Confidence: medium.
+- rows/s3_24.sql: same change as s3_10; the source-concept branch is kept (4149860 Tenesmus has no Maps to). Justification: P5, S1, H1, H3, V1; E2, E10. Confidence: medium.
+- rows/s3_26.sql: CONDITION_OCCURRENCE only, with the ED visit and no site status; the OBSERVATION branch and negation filter are removed (absent = normal finding, not a descendant). Justification: H5, H3, P5, S1; E7. Confidence: high.
+- rows/s3_27.sql: same change as s3_26 (absent hypoxaemia = 4189457 row, never matched). Justification: H5, H3, P5, S1; E5, E7. Confidence: high.
+- rows/s3_28.sql: same change as s3_26. Justification: H5, H3, P5, S1; E7. Confidence: high.
+- rows/s3_29.sql: the primary set is unchanged, looked up in CONDITION_OCCURRENCE with the ED visit (plus MEASUREMENT for the Measurement-domain 4141062). The fallback (437663 on the index date) now also requires the ED visit. The LOINC-answer and OBSERVATION branches are removed. Justification: H5, H1, P5, P6, S1; E7, E11. Confidence: medium.
+- rows/s3_30.sql: same change as s3_26. Justification: H5, H3, P5, S1; E7. Confidence: high.
+- rows/s3_31.sql: OBSERVATION of 436222 + descendants with the ED visit, plus a CONDITION branch in case the concept chosen is in the Condition domain; negation filter removed (absent = 4189457 row). Justification: H1, H3, P5; E5, E7. Confidence: high.
+- rows/s3_32.sql: same change as s3_26; the LOINC-answer branches are removed. Justification: H5, H3, P5, S1; E7. Confidence: high.
+- rows/s3_34.sql: History-of pattern only (1340204 + descendants in observation_concept_id, condition in value_as_concept_id). The CONDITION_OCCURRENCE branch, the Observation-concept branch, the negation filter and the non-standard 4214956/4160039 are removed. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_35.sql: same change as s3_34; set unchanged. Justification: H2, H3, V1; E4, E7. Confidence: medium.
+- rows/s3_36.sql: same change as s3_34. The set becomes 443392 Malignant neoplastic disease + descendants, minus haematological subtrees (4189640, 4147164, 432571, 317510), plus 438112 itself; this drops the benign item-21 D codes of the old 438112 set. Justification: H2, H3 (item 20 "No" negates malignant neoplasms in general), H4, V2; E4, E7. Confidence: medium.
+- rows/s3_37.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_38.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_39.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: medium.
+- rows/s3_40.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_41.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_42.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_43.sql: same change as s3_34. The set now excludes 443392 + descendants (item 21 C22 maps to 4246127, which sits under 194984). Persons with an explicit 40481925 "No" row whose value is in the set are excluded. Justification: H2, H3, V2; E4, E5. Confidence: medium.
+- rows/s3_44.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_45.sql: same change as s3_34. Persons with an explicit 40481925 row whose value is in the set (item 22 No) are excluded, so item-21 lymphoma codes do not count. Justification: H2, H3, V2; E4, E5. Confidence: high.
+- rows/s3_46.sql: same change as s3_45 for leukaemia (item 23). Justification: H2, H3, V2; E4, E5. Confidence: high.
+- rows/s3_47.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: medium.
+- rows/s3_48.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_49.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_50.sql: same change as s3_34. Justification: H2, H3, V1; E4, E7. Confidence: high.
+- rows/s3_54.sql: MEASUREMENT only (1616732, 506600); the OBSERVATION and source-concept branches are removed. Justification: H6, V1; E7. Confidence: high.
+- rows/s3_55.sql: same change as s3_54. Justification: H6, V1; E7. Confidence: high.
+- rows/s3_56.sql: same change as s3_54. Justification: H6, V1; E7. Confidence: high.
+- rows/s3_57.sql: same change as s3_54. Justification: H6, V1; E7. Confidence: high.
+- rows/s3_59.sql: History-of only: observation_concept_id in (1340218, 1340204), value in 8715 Hospital admission / 4205408 Inpatient stay / 9201 Inpatient Visit + descendants. The 3019044 branch, the dated-admission branch, 4214956 and the negation filter are removed. Justification: P7, H2, H3, V1; E4, E7. Confidence: medium.
+- rows/s3_60.sql: DRUG_EXPOSURE with visit NULL and start date <= index + 365, with no concept filter (concept 0 allowed); the History-of branch is removed. Justification: D1, D2, V3, V1, P5, G3; E11. Confidence: high.
+- rows/s3_61.sql: CONDITION_OCCURRENCE with visit NULL and no site status, excluding the empty-syndrome placeholder (4327875 with source value NULL); no concept or date filter. The History-of and EPISODE branches are removed (P4 dates the episode the day before admission when an ED culture is dated that day). Justification: L1, P4, P5, S1, G3, G4; E11, E7. Confidence: high.
+- rows/s3_62.sql: History-of only: observation_concept_id in 1340216 + descendants (1340216, 1340223, 1340221, 1340217), value in the s3_59 admission set; the dated branch is removed. Justification: P7, H2, H3; E4, E7. Confidence: medium.
+- rows/s3_63.sql: observation_concept_id = 1340204 with value in 4214115 Catheterization of vein + descendants or 4052413 Central venous cannula insertion + descendants (Maps to value of the "Intravenous catheter in situ" and "Central venous catheter in situ" findings); the DEVICE_EXPOSURE and device-value branches are removed. Justification: H7, H2, N1, V1; E4, E7. Confidence: high.
+- rows/s3_64.sql: observation_concept_id = 1340204 with value exactly 37204303 Insertion procedure (Maps to value of "Device in situ"); the DEVICE_EXPOSURE branch is removed. Justification: H7, N1; E7. Confidence: medium.
+- rows/s3_65.sql: History-of only (1340216 + descendants or 1340204), value in 4155973 + descendants, 4004517 + descendants, or 4322976 itself; the PROCEDURE_OCCURRENCE branch is removed. Justification: H2, H3, P5, P6; E4, E7. Confidence: medium.
+- rows/s3_66.sql: previous-infection CONDITION_OCCURRENCE (visit NULL, no site status, date before index) linked by FACT_RELATIONSHIP 19 to 27 with 44818768 to its organism OBSERVATION, which has an MDRO OBSERVATION (event field 1147165) with value 9191; the link graph is removed. Justification: L1, M2, M3, M5, P5; E8. Confidence: high.
+- rows/s3_67.sql: observation_concept_id = 1340204 with value in 36715149 Introduction of urinary catheter + descendants or 4023112 suprapubic catheter + descendants; DEVICE_EXPOSURE removed. Justification: H7, H2, N1; E4, E7. Confidence: high.
+- rows/s3_68.sql: observation_concept_id exactly 1340218, value in 37204304 Implantation procedure, 40481840 Arthroplasty or 4287998 Fitting of prosthesis + descendants. 1340204, 4214956 and the PROCEDURE_OCCURRENCE branch are removed, so the H7 heart-valve device rows are not counted. Justification: H2, H7, P6, V1; E4, E7. Confidence: medium.
+- rows/s3_69.sql: organism OBSERVATION (event field 1147138, visit NULL) linked in either direction by FACT_RELATIONSHIP 27-27 (44818768/44818866) to a carrier observation, with an organism other than 4259632; no date filter. Justification: L2, M2, M5, G3; E8, E11. Confidence: high.
+- rows/s3_70.sql: observation_concept_id exactly 1340218, value in 4301351 Surgical procedure + descendants minus the implantation, arthroplasty, prosthesis-fitting, ambulatory, outpatient, catheterization and heart-valve-replacement subtrees; 1340204 and the PROCEDURE_OCCURRENCE branch are removed. Justification: H2, H7 (avoids VP-shunt and device rows), P6; E4, E7. Confidence: medium.
+- rows/s3_71.sql: History-of only (1340218, 1340204), value in 4138933 Admission to intensive care unit + descendants or 32037 Intensive Care; the dated branch, 4214956 and the negation filter are removed. Justification: H2, H3, P7; E4, E7. Confidence: medium.
+- rows/s3_72.sql: colonisation organism OBSERVATION (same chain as s3_69, any organism including 4259632) dated from index - 365 to index; the MDRO item is not used. Justification: L2, M2, M5, P6; E8, E11. Confidence: high.
+- rows/s3_73.sql: observation_concept_id = 1340204 with value in 4145884 Prosthetic replacement of heart valve or 4165384 Implantation of heart valve prosthesis + descendants; DEVICE_EXPOSURE removed. Justification: H7, H2, N1; E4, E7. Confidence: high.
+- rows/s3_74.sql: History-of only (1340204 + descendants) with value in 40480136 + descendants, 4019967, or 4120120 Hemodialysis + descendants. The Observation-concept, PROCEDURE_OCCURRENCE and LOINC-answer branches, 4214956/4160039 and the negation filter are removed. Justification: H2, H3, V1; E4, E7. Confidence: medium.
+- rows/s3_75.sql: same change as s3_74 with 40482357 or 4324124 Peritoneal dialysis + descendants. Justification: H2, H3, V1; E4, E7. Confidence: medium.
+- rows/s3_76.sql: observation_concept_id = 1340204 with value in 4227418 Insertion of nasogastric tube + descendants; DEVICE_EXPOSURE removed. Justification: H7, H2, N1; E4, E7. Confidence: high.
+- rows/s3_77.sql: History-of only (1340204 + descendants), value in 4287375 (includes 4188466 VP shunt procedure), 4107114 or 40492327 + descendants; DEVICE_EXPOSURE removed. Justification: H2, N1, V1 (Maps to value of the VP-shunt-in-situ findings); E4, E7. Confidence: medium.
+- rows/s3_79.sql: site rows are found by condition_status_concept_id = 32890 instead of the visit/date window; the concept set is unchanged. Justification: S1, P6; E10, E7. Confidence: high.
+- rows/s3_80.sql: same change as s3_79. Justification: S1; E10. Confidence: high.
+- rows/s3_81.sql: status-32890 rows. 432250 is removed from the explicit Unknown set (it may be the item concept added by H4 to other sites); the set is now 4327875, 44790687, 432545. The fallback (persons whose site row is in none of the 11 other sets, used only when no explicit Unknown row exists) uses the revised s3_88 and s3_90 sets. Justification: S1, H4; E10, E6. Confidence: medium.
+- rows/s3_82.sql: same change as s3_79; 4075295 Postnatal infection added to the exclusions to match s3_90. Justification: S1; E10. Confidence: medium.
+- rows/s3_83.sql: same change as s3_79. Justification: S1; E10. Confidence: high.
+- rows/s3_84.sql: same change as s3_79. Justification: S1; E10. Confidence: high.
+- rows/s3_85.sql: same change as s3_79. Justification: S1; E10. Confidence: high.
+- rows/s3_86.sql: same change as s3_79. Justification: S1; E10. Confidence: high.
+- rows/s3_87.sql: same change as s3_79. Justification: S1; E10. Confidence: high.
+- rows/s3_88.sql: same change as s3_79. The set is widened to 4193176 Musculoskeletal infective disorder + descendants (covers 4180167 Infectious disorder of joint), minus the skin/soft-tissue, genital/obstetric and catheter subtrees. Justification: S1; E1, E10. Confidence: medium.
+- rows/s3_89.sql: same change as s3_79. Justification: S1; E10. Confidence: high.
+- rows/s3_90.sql: same change as s3_79; 4075295 Postnatal infection + descendants added (Maps to target of "Puerperal infection", covers the obstetric part). Justification: S1, V1; E1, E10. Confidence: medium.
+
+All other files of spec_start (rows/s3_07.sql, ASSUMPTIONS.md, RATIONALE_1.md, RATIONALE_2.md, VOCABULARY_LOG.md) are unchanged; ASSUMPTIONS_REVISED.md lists the global decisions that the rules changed.

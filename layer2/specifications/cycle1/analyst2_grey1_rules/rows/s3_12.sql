@@ -1,0 +1,17 @@
+with cs as (
+  select descendant_concept_id as concept_id from @cdm.concept_ancestor
+  where ancestor_concept_id = 200219
+  except
+  select descendant_concept_id from @cdm.concept_ancestor
+  where ancestor_concept_id in (4167250, 201690, 4152353, 4090433, 4010657)
+)
+select co.person_id
+from @cdm.condition_occurrence co
+where co.condition_concept_id in (select concept_id from cs)
+  and co.visit_occurrence_id is not null
+  and co.condition_status_concept_id is null
+union
+select o.person_id
+from @cdm.observation o
+where o.observation_concept_id in (select concept_id from cs)
+  and o.visit_occurrence_id is not null

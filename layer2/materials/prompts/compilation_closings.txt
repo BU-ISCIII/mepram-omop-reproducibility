@@ -1,0 +1,10 @@
+# Two possible closings for compilation_message.txt ({CLOSING}); {TABLE} lists, per file: file, compiles (yes/no),
+# output columns and types (or the PostgreSQL error), and whether they match the interface of the brief.
+
+[failures]
+Please send corrected versions of the failing files only, in the same block format, and end with
+=== DELIVERY COMPLETE ===. Do not change files that compile.
+
+[all compile]
+All files compile with the interface of the brief. Your delivery is complete and frozen; thank you. You will not be
+told anything about its results.

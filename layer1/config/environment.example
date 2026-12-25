@@ -1,0 +1,12 @@
+# Environment variables read by run_all.R. Set them in the shell session, or copy
+# this file to .Renviron in this folder of the package (git ignores it) and fill it in.
+# Leave out the variables of a source to skip that source.
+MEPRAM_RAW_CSV=
+OMOP_HOST=localhost
+OMOP_PORT=5432
+OMOP_DB=
+OMOP_SCHEMA=cdm
+OMOP_USER=
+# Better typed in the session than stored in a file.
+OMOP_PASSWORD=
+MEPRAM_OUTPUT=

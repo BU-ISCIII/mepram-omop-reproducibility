@@ -1,0 +1,106 @@
+row_id,table,section,label,kind,implemented_in,reference_definition
+s3_04,S3,Sociodemographic data,Patients,patients,cohort.sql,"All study patients, classified into the four clinical groups (see BRIEF.md, section 3: Sepsis = item 46 Yes; BC+ = at least one blood culture record with item 95 Yes)."
+s3_05,S3,Sociodemographic data,Age [median (IQR)],median_iqr,age.sql,Age on admission to the ED in years (item 4).
+s3_06,S3,Sociodemographic data,Over 65,binary,rows/s3_06.sql,Older than 65 (66 or more in completed years) on admission to the ED (item 8 Yes).
+s3_07,S3,Sociodemographic data,Men,binary,rows/s3_07.sql,Sex = Male (item 5 = 0).
+s3_09,S3,Symptoms,Fever,binary,rows/s3_09.sql,At least one record of the repeatable symptom item (33) with value 1 Fever.
+s3_10,S3,Symptoms,Shortness of breath,binary,rows/s3_10.sql,At least one record of the repeatable symptom item (33) with value 3 Shortness of breath.
+s3_11,S3,Symptoms,Cough,binary,rows/s3_11.sql,At least one record of the repeatable symptom item (33) with value 2 Cough.
+s3_12,S3,Symptoms,Abdominal pain,binary,rows/s3_12.sql,At least one record of the repeatable symptom item (33) with value 11 Abdominal pain.
+s3_13,S3,Symptoms,Vomiting,binary,rows/s3_13.sql,At least one record of the repeatable symptom item (33) with value 10 Vomiting.
+s3_14,S3,Symptoms,Dysuria,binary,rows/s3_14.sql,At least one record of the repeatable symptom item (33) with value 5 Dysuria.
+s3_15,S3,Symptoms,Diarrhoea,binary,rows/s3_15.sql,At least one record of the repeatable symptom item (33) with value 12 Diarrhoea.
+s3_16,S3,Symptoms,Pain in the renal fossa,binary,rows/s3_16.sql,At least one record of the repeatable symptom item (33) with value 8 Pain in the renal fossa.
+s3_17,S3,Symptoms,Joint pain,binary,rows/s3_17.sql,At least one record of the repeatable symptom item (33) with value 16 Joint pain.
+s3_18,S3,Symptoms,Nausea,binary,rows/s3_18.sql,At least one record of the repeatable symptom item (33) with value 9 Nausea.
+s3_19,S3,Symptoms,Skin lesions,binary,rows/s3_19.sql,At least one record of the repeatable symptom item (33) with value 13 Skin lesions.
+s3_20,S3,Symptoms,Cephalalgia,binary,rows/s3_20.sql,At least one record of the repeatable symptom item (33) with value 15 Cephalalgia.
+s3_21,S3,Symptoms,Rib pain,binary,rows/s3_21.sql,At least one record of the repeatable symptom item (33) with value 4 Rib pain.
+s3_22,S3,Symptoms,Pollakiuria,binary,rows/s3_22.sql,At least one record of the repeatable symptom item (33) with value 6 Pollakiuria.
+s3_23,S3,Symptoms,Mucous membranes lesions,binary,rows/s3_23.sql,At least one record of the repeatable symptom item (33) with value 14 Mucous membranes lesions.
+s3_24,S3,Symptoms,Tenesmus,binary,rows/s3_24.sql,At least one record of the repeatable symptom item (33) with value 7 Tenesmus.
+s3_26,S3,Signs,Tachycardia,binary,rows/s3_26.sql,Tachycardia at ED evaluation (item 38 Yes).
+s3_27,S3,Signs,Hypoxaemia,binary,rows/s3_27.sql,Hypoxaemia at ED evaluation (item 44 Yes).
+s3_28,S3,Signs,Hypotension,binary,rows/s3_28.sql,Hypotension at ED evaluation (item 42 Yes).
+s3_29,S3,Signs,Fever,binary,rows/s3_29.sql,"Hyperthermia (> 38 ºC) at ED evaluation (item 36 = 2). Note: this is the sign row 'Fever', distinct from the symptom row 'Fever'."
+s3_30,S3,Signs,Tachypnoea,binary,rows/s3_30.sql,Tachypnoea at ED evaluation (item 40 Yes).
+s3_31,S3,Signs,Altered mental status,binary,rows/s3_31.sql,Altered mental status at ED evaluation (item 59 Yes).
+s3_32,S3,Signs,Hypothermia,binary,rows/s3_32.sql,Hypothermia (< 36 ºC) at ED evaluation (item 36 = 1).
+s3_34,S3,Comorbidities,Diabetes,binary,rows/s3_34.sql,"Diabetes (item 27 = 1, without target organ damage, or 2, with target organ damage)."
+s3_35,S3,Comorbidities,Immunosuppression,binary,rows/s3_35.sql,Immunosuppression (item 29 Yes).
+s3_36,S3,Comorbidities,Neoplasia,binary,rows/s3_36.sql,"Solid neoplasm (item 20 = 2, non-metastatic, or 3, metastatic)."
+s3_37,S3,Comorbidities,Chronic kidney disease,binary,rows/s3_37.sql,Chronic kidney disease (item 19 Yes).
+s3_38,S3,Comorbidities,Congestive heart failure,binary,rows/s3_38.sql,Congestive heart failure (item 11 Yes).
+s3_39,S3,Comorbidities,Chronic lung disease,binary,rows/s3_39.sql,Chronic lung disease (item 15 Yes).
+s3_40,S3,Comorbidities,Cerebrovascular disease,binary,rows/s3_40.sql,Cerebrovascular disease (item 13 Yes).
+s3_41,S3,Comorbidities,Peripheral vascular disease,binary,rows/s3_41.sql,Peripheral vascular disease (item 12 Yes).
+s3_42,S3,Comorbidities,Dementia,binary,rows/s3_42.sql,Dementia (item 14 Yes).
+s3_43,S3,Comorbidities,Liver disease,binary,rows/s3_43.sql,"Liver disease (item 25 = 1, mild, or 2, moderate or severe)."
+s3_44,S3,Comorbidities,Myocardial infarction,binary,rows/s3_44.sql,Myocardial infarction (item 10 Infarction Yes).
+s3_45,S3,Comorbidities,Lymphoma,binary,rows/s3_45.sql,Lymphoma (item 22 Yes).
+s3_46,S3,Comorbidities,Leukaemia,binary,rows/s3_46.sql,Leukaemia (item 23 Yes).
+s3_47,S3,Comorbidities,Collagenopathy,binary,rows/s3_47.sql,Collagenopathy (item 17 Yes).
+s3_48,S3,Comorbidities,Peptic ulcer,binary,rows/s3_48.sql,Peptic ulcer (item 16 Yes).
+s3_49,S3,Comorbidities,AIDS,binary,rows/s3_49.sql,AIDS (item 24 Yes).
+s3_50,S3,Comorbidities,Hemiplegia,binary,rows/s3_50.sql,Hemiplegia (item 18 Yes).
+s3_51,S3,Comorbidities,Charlson index [mean (SD)],mean_sd,charlson.sql,"Charlson comorbidity index (item 28), mean and SD over all patients (the item is filled in for every patient)."
+s3_53,S3,Severity,SOFA [mean (SD)],mean_sd,sofa.sql,"SOFA score (item 48), mean and SD over the patients with a value (patients without a value are excluded)."
+s3_54,S3,Severity,qSOFA 0,binary,rows/s3_54.sql,qSOFA (item 58) = 0.
+s3_55,S3,Severity,qSOFA 1,binary,rows/s3_55.sql,qSOFA (item 58) = 1.
+s3_56,S3,Severity,qSOFA 2,binary,rows/s3_56.sql,qSOFA (item 58) = 2.
+s3_57,S3,Severity,qSOFA 3,binary,rows/s3_57.sql,qSOFA (item 58) = 3.
+s3_59,S3,Previous risk factors for MDRO,Hospital admission < last 12 months,binary,rows/s3_59.sql,Hospital admission in the last 12 months (item 60 Yes).
+s3_60,S3,Previous risk factors for MDRO,Antibiotics < last 3 months,binary,rows/s3_60.sql,"At least one record of the repeatable form 'Previous antibiotic treatment < last 3 months' with the antibiotic (item 89) filled in. Records whose administration date (item 88) is more than 365 days after the ED admission date are not counted; there is no other date restriction (in particular, the 3-month window is not re-checked against the dates)."
+s3_61,S3,Previous risk factors for MDRO,Infection < last 12 months,binary,rows/s3_61.sql,"At least one record of the repeatable form 'Previous infection/s < last 12 months' with the infectious syndrome (item 75) filled in. No date restriction is applied."
+s3_62,S3,Previous risk factors for MDRO,Hospital admission < last month,binary,rows/s3_62.sql,Hospital admission in the last month (item 61 Yes).
+s3_63,S3,Previous risk factors for MDRO,Venous catheter,binary,rows/s3_63.sql,Venous catheter (item 68 Yes).
+s3_64,S3,Previous risk factors for MDRO,Other indwelling devices,binary,rows/s3_64.sql,Other indwelling devices (item 73 Yes).
+s3_65,S3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,binary,rows/s3_65.sql,Ambulatory invasive procedures in the last month (item 65 Yes).
+s3_66,S3,Previous risk factors for MDRO,MDRO infection < last 12 months,binary,rows/s3_66.sql,"At least one record of the repeatable form 'Previous infection/s < last 12 months' with MDRO (item 79) = Yes and a previous infection date (item 74) strictly before the ED admission date (at least one day before)."
+s3_67,S3,Previous risk factors for MDRO,Urinary catheter,binary,rows/s3_67.sql,Urinary catheter (item 69 Yes).
+s3_68,S3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,binary,rows/s3_68.sql,Prosthetic surgery in the last 12 months (item 64 Yes).
+s3_69,S3,Previous risk factors for MDRO,Colonisation < last 12 months,binary,rows/s3_69.sql,"At least one record of the repeatable form 'Previous colonisation/s < last 12 months' with the colonising microorganism (item 85) filled in. No date restriction is applied."
+s3_70,S3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,binary,rows/s3_70.sql,Non-prosthetic surgery in the last 12 months (item 63 Yes).
+s3_71,S3,Previous risk factors for MDRO,ICU admission < last 12 months,binary,rows/s3_71.sql,ICU admission in the last 12 months (item 62 Yes).
+s3_72,S3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,binary,rows/s3_72.sql,"At least one record of the repeatable form 'Previous colonisation/s < last 12 months' whose colonisation date (item 81) is 0 to 365 days before the ED admission date (both limits included). The MDRO item (86) is NOT used by this row, despite its label."
+s3_73,S3,Previous risk factors for MDRO,Prosthetic cardiac valve,binary,rows/s3_73.sql,Prosthetic cardiac valve (item 72 Yes).
+s3_74,S3,Previous risk factors for MDRO,Permanent haemodialysis,binary,rows/s3_74.sql,Permanent haemodialysis (item 66 Yes).
+s3_75,S3,Previous risk factors for MDRO,Peritoneal dialysis,binary,rows/s3_75.sql,Peritoneal dialysis (item 67 Yes).
+s3_76,S3,Previous risk factors for MDRO,Nasogastric tube,binary,rows/s3_76.sql,Nasogastric tube (item 70 Yes).
+s3_77,S3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,binary,rows/s3_77.sql,Ventriculoperitoneal shunt (item 71 Yes).
+s3_79,S3,Site of infection,Urinary,binary,rows/s3_79.sql,Site of infection of the ED episode (item 45) = 4 Urinary. Each patient has one site of infection.
+s3_80,S3,Site of infection,Pulmonary,binary,rows/s3_80.sql,Site of infection of the ED episode (item 45) = 1 Pulmonary.
+s3_81,S3,Site of infection,Unknown,binary,rows/s3_81.sql,Site of infection of the ED episode (item 45) = 12 Unknown.
+s3_82,S3,Site of infection,Intra-abdominal,binary,rows/s3_82.sql,Site of infection of the ED episode (item 45) = 2 Intra-abdominal.
+s3_83,S3,Site of infection,Biliary,binary,rows/s3_83.sql,Site of infection of the ED episode (item 45) = 3 Biliary.
+s3_84,S3,Site of infection,Skin and soft tissue,binary,rows/s3_84.sql,Site of infection of the ED episode (item 45) = 6 Skin and soft tissue.
+s3_85,S3,Site of infection,Venous catheter,binary,rows/s3_85.sql,Site of infection of the ED episode (item 45) = 8 Venous catheter.
+s3_86,S3,Site of infection,"Ear, nose and throath",binary,rows/s3_86.sql,"Site of infection of the ED episode (item 45) = 9 ENT (ear, nose and throat)."
+s3_87,S3,Site of infection,Cardiovascular,binary,rows/s3_87.sql,Site of infection of the ED episode (item 45) = 5 Cardiovascular.
+s3_88,S3,Site of infection,Osteoarticular,binary,rows/s3_88.sql,Site of infection of the ED episode (item 45) = 10 Osteoarticular.
+s3_89,S3,Site of infection,Central Nervous System,binary,rows/s3_89.sql,Site of infection of the ED episode (item 45) = 7 Central Nervous System.
+s3_90,S3,Site of infection,Obstetrics-gynaecological,binary,rows/s3_90.sql,Site of infection of the ED episode (item 45) = 11 Obstetrics-gynaecological.
+s4_02,S4,Aetiology,Escherichia coli,aetiology,isolates.sql,Isolates (see BRIEF.md section 3) whose organism is SNOMED CT 112283007 Escherichia coli.
+s4_03,S4,Aetiology,Klebsiella pneumoniae,aetiology,isolates.sql,Isolates whose organism is SNOMED CT 56415008 Klebsiella pneumoniae.
+s4_04,S4,Aetiology,Staphylococcus aureus,aetiology,isolates.sql,Isolates whose organism is SNOMED CT 3092008 Staphylococcus aureus.
+s4_05,S4,Aetiology,Pseudomonas aeruginosa,aetiology,isolates.sql,Isolates whose organism is SNOMED CT 52499004 Pseudomonas aeruginosa.
+s4_06,S4,Aetiology,Streptococcus pneumoniae,aetiology,isolates.sql,Isolates whose organism is SNOMED CT 9861002 Streptococcus pneumoniae.
+s4_07,S4,Aetiology,Other Enterobacterales,aetiology,isolates.sql,"Isolates whose organism is a descendant of SNOMED CT 417937002 Enterobacterales, other than E. coli and K. pneumoniae."
+s4_08,S4,Aetiology,Other bacteria,aetiology,isolates.sql,"All remaining isolates (any organism that is none of the five named species and not Other Enterobacterales, whatever its kingdom). The seven aetiology rows partition the isolates."
+s4_09,S4,Aetiology,Total isolates,total_isolates,isolates.sql,All isolates of the column.
+s4_10,S4,Aetiology,Total patients with bacteraemia,total_patients,isolates.sql,Distinct patients with at least one isolate.
+s5_03,S5,Resistance phenotypes,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 4 marked (item 99); percentage over the MDRO isolates of the column.
+s5_04,S5,Resistance phenotypes,Ciprofloxacin-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 9 marked (item 99).
+s5_05,S5,Resistance phenotypes,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 6 marked (item 99).
+s5_06,S5,Resistance phenotypes,Ceftazidime-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 8 marked (item 99).
+s5_07,S5,Resistance phenotypes,Piperacillin/tazobactam-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 5 marked (item 99).
+s5_08,S5,Resistance phenotypes,Cefepime-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 7 marked (item 99).
+s5_09,S5,Resistance phenotypes,Meropenem-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 10 marked (item 99).
+s5_10,S5,Resistance phenotypes,Ceftolozane/tazobactam-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 11 marked (item 99).
+s5_11,S5,Resistance phenotypes,Ceftazidime/avibactam-resistant Gram-negative bacillus,phenotype,phenotypes.sql,Isolates with resistance phenotype 12 marked (item 99).
+s5_13,S5,Resistance phenotypes,Ampicillin- or penicillin-resistant Gram-positive coccus,phenotype,phenotypes.sql,Isolates with resistance phenotype 1 marked (item 99).
+s5_14,S5,Resistance phenotypes,Meticillin-resistant Gram-positive coccus,phenotype,phenotypes.sql,Isolates with resistance phenotype 2 marked (item 99).
+s5_15,S5,Resistance phenotypes,Vancomycin-resistant Gram-positive coccus,phenotype,phenotypes.sql,Isolates with resistance phenotype 3 marked (item 99).
+s5_16,S5,Resistance phenotypes,Total MDRO isolates,total_mdro,isolates.sql,Isolates whose organism was multidrug-resistant (item 98 Yes).
+s5_17,S5,Resistance phenotypes,Total isolates,total_isolates,isolates.sql,All isolates of the column.
+s5_18,S5,Resistance phenotypes,Total patients with bacteraemia,total_patients,isolates.sql,Distinct patients with at least one isolate.

@@ -1,0 +1,1044 @@
+appendix,section,row,column,statistic,printed,value_raw,shown_raw,value_omop,shown_omop,value_raw_exact,value_omop_exact
+3,Sociodemographic data,Patients,Overall,n,3855,3855,3855,3855,3855,TRUE,TRUE
+3,Sociodemographic data,Patients,Overall,%,100,100,100,100,100,TRUE,TRUE
+3,Sociodemographic data,Patients,Sepsis+/BC+,n,945,945,945,945,945,TRUE,TRUE
+3,Sociodemographic data,Patients,Sepsis+/BC+,%,24.5,24.5136186770428,24.5,24.5136186770428,24.5,TRUE,TRUE
+3,Sociodemographic data,Patients,Sepsis+/BC-,n,954,954,954,954,954,TRUE,TRUE
+3,Sociodemographic data,Patients,Sepsis+/BC-,%,24.7,24.7470817120623,24.7,24.7470817120623,24.7,TRUE,TRUE
+3,Sociodemographic data,Patients,Sepsis-/BC+,n,881,881,881,881,881,TRUE,TRUE
+3,Sociodemographic data,Patients,Sepsis-/BC+,%,22.9,22.8534370946822,22.9,22.8534370946822,22.9,TRUE,TRUE
+3,Sociodemographic data,Patients,Sepsis-/BC-,n,1075,1075,1075,1075,1075,TRUE,TRUE
+3,Sociodemographic data,Patients,Sepsis-/BC-,%,27.9,27.8858625162127,27.9,27.8858625162127,27.9,TRUE,TRUE
+3,Sociodemographic data,Patients,P-value,p,0.00014,0.000139525135239021,0.00014,0.000139525135239021,0.00014,TRUE,TRUE
+3,Sociodemographic data,Age [median (IQR)],Overall,median,72,72,72,72,72,TRUE,TRUE
+3,Sociodemographic data,Age [median (IQR)],Overall,IQR,59-82,,59-82,,59-82,FALSE,FALSE
+3,Sociodemographic data,Age [median (IQR)],Sepsis+/BC+,median,75,75,75,75,75,TRUE,TRUE
+3,Sociodemographic data,Age [median (IQR)],Sepsis+/BC+,IQR,64-84,,64-84,,64-84,FALSE,FALSE
+3,Sociodemographic data,Age [median (IQR)],Sepsis+/BC-,median,74,74,74,74,74,TRUE,TRUE
+3,Sociodemographic data,Age [median (IQR)],Sepsis+/BC-,IQR,62-83,,62-83,,62-83,FALSE,FALSE
+3,Sociodemographic data,Age [median (IQR)],Sepsis-/BC+,median,73,73,73,73,73,TRUE,TRUE
+3,Sociodemographic data,Age [median (IQR)],Sepsis-/BC+,IQR,60-82,,60-82,,60-82,FALSE,FALSE
+3,Sociodemographic data,Age [median (IQR)],Sepsis-/BC-,median,67,67,67,67,67,TRUE,TRUE
+3,Sociodemographic data,Age [median (IQR)],Sepsis-/BC-,IQR,52-78,,52-78,,52-78,FALSE,FALSE
+3,Sociodemographic data,Age [median (IQR)],P-value,p,<0.0001,2.15736125973759e-30,<0.0001,2.14864447303429e-30,<0.0001,TRUE,TRUE
+3,Sociodemographic data,Over 65,Overall,n,2457,2457,2457,2457,2457,TRUE,TRUE
+3,Sociodemographic data,Over 65,Overall,%,63.7,63.7354085603113,63.7,63.7354085603113,63.7,TRUE,TRUE
+3,Sociodemographic data,Over 65,Sepsis+/BC+,n,685,685,685,685,685,TRUE,TRUE
+3,Sociodemographic data,Over 65,Sepsis+/BC+,%,72.5,72.4867724867725,72.5,72.4867724867725,72.5,TRUE,TRUE
+3,Sociodemographic data,Over 65,Sepsis+/BC-,n,655,655,655,655,655,TRUE,TRUE
+3,Sociodemographic data,Over 65,Sepsis+/BC-,%,68.7,68.6582809224319,68.7,68.6582809224319,68.7,TRUE,TRUE
+3,Sociodemographic data,Over 65,Sepsis-/BC+,n,559,559,559,559,559,TRUE,TRUE
+3,Sociodemographic data,Over 65,Sepsis-/BC+,%,63.5,63.4506242905789,63.5,63.4506242905789,63.5,TRUE,TRUE
+3,Sociodemographic data,Over 65,Sepsis-/BC-,n,558,558,558,558,558,TRUE,TRUE
+3,Sociodemographic data,Over 65,Sepsis-/BC-,%,51.9,51.9069767441861,51.9,51.9069767441861,51.9,TRUE,TRUE
+3,Sociodemographic data,Over 65,P-value,p,<0.0001,6.46926416835736e-23,<0.0001,6.46926416835736e-23,<0.0001,TRUE,TRUE
+3,Sociodemographic data,Men,Overall,n,2198,2198,2198,2198,2198,TRUE,TRUE
+3,Sociodemographic data,Men,Overall,%,57.0,57.0168612191959,57.0,57.0168612191959,57.0,TRUE,TRUE
+3,Sociodemographic data,Men,Sepsis+/BC+,n,563,563,563,563,563,TRUE,TRUE
+3,Sociodemographic data,Men,Sepsis+/BC+,%,59.6,59.5767195767196,59.6,59.5767195767196,59.6,TRUE,TRUE
+3,Sociodemographic data,Men,Sepsis+/BC-,n,607,607,607,607,607,TRUE,TRUE
+3,Sociodemographic data,Men,Sepsis+/BC-,%,63.6,63.6268343815514,63.6,63.6268343815514,63.6,TRUE,TRUE
+3,Sociodemographic data,Men,Sepsis-/BC+,n,451,451,451,451,451,TRUE,TRUE
+3,Sociodemographic data,Men,Sepsis-/BC+,%,51.2,51.1918274687855,51.2,51.1918274687855,51.2,TRUE,TRUE
+3,Sociodemographic data,Men,Sepsis-/BC-,n,577,577,577,577,577,TRUE,TRUE
+3,Sociodemographic data,Men,Sepsis-/BC-,%,53.7,53.6744186046512,53.7,53.6744186046512,53.7,TRUE,TRUE
+3,Sociodemographic data,Men,P-value,p,<0.0001,5.50358167843583e-08,<0.0001,5.50358167843583e-08,<0.0001,TRUE,TRUE
+3,Symptoms,Fever,Overall,n,2718,2718,2718,2718,2718,TRUE,TRUE
+3,Symptoms,Fever,Overall,%,70.5,70.5058365758755,70.5,70.5058365758755,70.5,TRUE,TRUE
+3,Symptoms,Fever,Sepsis+/BC+,n,658,658,658,658,658,TRUE,TRUE
+3,Symptoms,Fever,Sepsis+/BC+,%,69.6,69.6296296296296,69.6,69.6296296296296,69.6,TRUE,TRUE
+3,Symptoms,Fever,Sepsis+/BC-,n,602,602,602,602,602,TRUE,TRUE
+3,Symptoms,Fever,Sepsis+/BC-,%,63.1,63.1027253668763,63.1,63.1027253668763,63.1,TRUE,TRUE
+3,Symptoms,Fever,Sepsis-/BC+,n,655,655,655,655,655,TRUE,TRUE
+3,Symptoms,Fever,Sepsis-/BC+,%,74.3,74.3473325766175,74.3,74.3473325766175,74.3,TRUE,TRUE
+3,Symptoms,Fever,Sepsis-/BC-,n,803,803,803,803,803,TRUE,TRUE
+3,Symptoms,Fever,Sepsis-/BC-,%,74.7,74.6976744186047,74.7,74.6976744186047,74.7,TRUE,TRUE
+3,Symptoms,Fever,P-value,p,<0.0001,7.11453206951433e-09,<0.0001,7.11453206951433e-09,<0.0001,TRUE,TRUE
+3,Symptoms,Shortness of breath,Overall,n,966,966,966,966,966,TRUE,TRUE
+3,Symptoms,Shortness of breath,Overall,%,25.1,25.0583657587549,25.1,25.0583657587549,25.1,TRUE,TRUE
+3,Symptoms,Shortness of breath,Sepsis+/BC+,n,228,228,228,228,228,TRUE,TRUE
+3,Symptoms,Shortness of breath,Sepsis+/BC+,%,24.1,24.1269841269841,24.1,24.1269841269841,24.1,TRUE,TRUE
+3,Symptoms,Shortness of breath,Sepsis+/BC-,n,341,341,341,341,341,TRUE,TRUE
+3,Symptoms,Shortness of breath,Sepsis+/BC-,%,35.7,35.7442348008386,35.7,35.7442348008386,35.7,TRUE,TRUE
+3,Symptoms,Shortness of breath,Sepsis-/BC+,n,124,124,124,124,124,TRUE,TRUE
+3,Symptoms,Shortness of breath,Sepsis-/BC+,%,14.1,14.0749148694665,14.1,14.0749148694665,14.1,TRUE,TRUE
+3,Symptoms,Shortness of breath,Sepsis-/BC-,n,273,273,273,273,273,TRUE,TRUE
+3,Symptoms,Shortness of breath,Sepsis-/BC-,%,25.4,25.3953488372093,25.4,25.3953488372093,25.4,TRUE,TRUE
+3,Symptoms,Shortness of breath,P-value,p,<0.0001,8.7391456438219e-25,<0.0001,8.7391456438219e-25,<0.0001,TRUE,TRUE
+3,Symptoms,Cough,Overall,n,904,904,904,904,904,TRUE,TRUE
+3,Symptoms,Cough,Overall,%,23.5,23.4500648508431,23.5,23.4500648508431,23.5,TRUE,TRUE
+3,Symptoms,Cough,Sepsis+/BC+,n,139,139,139,139,139,TRUE,TRUE
+3,Symptoms,Cough,Sepsis+/BC+,%,14.7,14.7089947089947,14.7,14.7089947089947,14.7,TRUE,TRUE
+3,Symptoms,Cough,Sepsis+/BC-,n,266,266,266,266,266,TRUE,TRUE
+3,Symptoms,Cough,Sepsis+/BC-,%,27.9,27.8825995807128,27.9,27.8825995807128,27.9,TRUE,TRUE
+3,Symptoms,Cough,Sepsis-/BC+,n,143,143,143,143,143,TRUE,TRUE
+3,Symptoms,Cough,Sepsis-/BC+,%,16.2,16.2315550510783,16.2,16.2315550510783,16.2,TRUE,TRUE
+3,Symptoms,Cough,Sepsis-/BC-,n,356,356,356,356,356,TRUE,TRUE
+3,Symptoms,Cough,Sepsis-/BC-,%,33.1,33.1162790697674,33.1,33.1162790697674,33.1,TRUE,TRUE
+3,Symptoms,Cough,P-value,p,<0.0001,1.8229357185877e-28,<0.0001,1.8229357185877e-28,<0.0001,TRUE,TRUE
+3,Symptoms,Abdominal pain,Overall,n,632,632,632,632,632,TRUE,TRUE
+3,Symptoms,Abdominal pain,Overall,%,16.4,16.3942931258106,16.4,16.3942931258106,16.4,TRUE,TRUE
+3,Symptoms,Abdominal pain,Sepsis+/BC+,n,182,182,182,182,182,TRUE,TRUE
+3,Symptoms,Abdominal pain,Sepsis+/BC+,%,19.3,19.2592592592593,19.3,19.2592592592593,19.3,TRUE,TRUE
+3,Symptoms,Abdominal pain,Sepsis+/BC-,n,114,114,114,114,114,TRUE,TRUE
+3,Symptoms,Abdominal pain,Sepsis+/BC-,%,11.9,11.9496855345912,11.9,11.9496855345912,11.9,TRUE,TRUE
+3,Symptoms,Abdominal pain,Sepsis-/BC+,n,196,196,196,196,196,TRUE,TRUE
+3,Symptoms,Abdominal pain,Sepsis-/BC+,%,22.2,22.2474460839955,22.2,22.2474460839955,22.2,TRUE,TRUE
+3,Symptoms,Abdominal pain,Sepsis-/BC-,n,140,140,140,140,140,TRUE,TRUE
+3,Symptoms,Abdominal pain,Sepsis-/BC-,%,13.0,13.0232558139535,13.0,13.0232558139535,13.0,TRUE,TRUE
+3,Symptoms,Abdominal pain,P-value,p,<0.0001,6.75667462126002e-11,<0.0001,6.75667462126002e-11,<0.0001,TRUE,TRUE
+3,Symptoms,Vomiting,Overall,n,605,605,605,605,605,TRUE,TRUE
+3,Symptoms,Vomiting,Overall,%,15.7,15.6939040207523,15.7,15.6939040207523,15.7,TRUE,TRUE
+3,Symptoms,Vomiting,Sepsis+/BC+,n,187,187,187,187,187,TRUE,TRUE
+3,Symptoms,Vomiting,Sepsis+/BC+,%,19.8,19.7883597883598,19.8,19.7883597883598,19.8,TRUE,TRUE
+3,Symptoms,Vomiting,Sepsis+/BC-,n,123,123,123,123,123,TRUE,TRUE
+3,Symptoms,Vomiting,Sepsis+/BC-,%,12.9,12.8930817610063,12.9,12.8930817610063,12.9,TRUE,TRUE
+3,Symptoms,Vomiting,Sepsis-/BC+,n,175,175,175,175,175,TRUE,TRUE
+3,Symptoms,Vomiting,Sepsis-/BC+,%,19.9,19.8637911464245,19.9,19.8637911464245,19.9,TRUE,TRUE
+3,Symptoms,Vomiting,Sepsis-/BC-,n,120,120,120,120,120,TRUE,TRUE
+3,Symptoms,Vomiting,Sepsis-/BC-,%,11.2,11.1627906976744,11.2,11.1627906976744,11.2,TRUE,TRUE
+3,Symptoms,Vomiting,P-value,p,<0.0001,5.9870689612169e-10,<0.0001,5.9870689612169e-10,<0.0001,TRUE,TRUE
+3,Symptoms,Dysuria,Overall,n,397,397,397,397,397,TRUE,TRUE
+3,Symptoms,Dysuria,Overall,%,10.3,10.2983138780804,10.3,10.2983138780804,10.3,TRUE,TRUE
+3,Symptoms,Dysuria,Sepsis+/BC+,n,87,87,87,87,87,TRUE,TRUE
+3,Symptoms,Dysuria,Sepsis+/BC+,%,9.2,9.20634920634921,9.2,9.20634920634921,9.2,TRUE,TRUE
+3,Symptoms,Dysuria,Sepsis+/BC-,n,85,85,85,85,85,TRUE,TRUE
+3,Symptoms,Dysuria,Sepsis+/BC-,%,8.9,8.90985324947589,8.9,8.90985324947589,8.9,TRUE,TRUE
+3,Symptoms,Dysuria,Sepsis-/BC+,n,126,126,126,126,126,TRUE,TRUE
+3,Symptoms,Dysuria,Sepsis-/BC+,%,14.3,14.3019296254257,14.3,14.3019296254257,14.3,TRUE,TRUE
+3,Symptoms,Dysuria,Sepsis-/BC-,n,99,99,99,99,99,TRUE,TRUE
+3,Symptoms,Dysuria,Sepsis-/BC-,%,9.2,9.2093023255814,9.2,9.2093023255814,9.2,TRUE,TRUE
+3,Symptoms,Dysuria,P-value,p,0.00018,0.000179961362092557,0.00018,0.000179961362092557,0.00018,TRUE,TRUE
+3,Symptoms,Diarrhoea,Overall,n,411,411,411,411,411,TRUE,TRUE
+3,Symptoms,Diarrhoea,Overall,%,10.7,10.6614785992218,10.7,10.6614785992218,10.7,TRUE,TRUE
+3,Symptoms,Diarrhoea,Sepsis+/BC+,n,123,123,123,123,123,TRUE,TRUE
+3,Symptoms,Diarrhoea,Sepsis+/BC+,%,13.0,13.015873015873,13.0,13.015873015873,13.0,TRUE,TRUE
+3,Symptoms,Diarrhoea,Sepsis+/BC-,n,116,116,116,116,116,TRUE,TRUE
+3,Symptoms,Diarrhoea,Sepsis+/BC-,%,12.2,12.1593291404612,12.2,12.1593291404612,12.2,TRUE,TRUE
+3,Symptoms,Diarrhoea,Sepsis-/BC+,n,77,77,77,77,77,TRUE,TRUE
+3,Symptoms,Diarrhoea,Sepsis-/BC+,%,8.7,8.74006810442679,8.7,8.74006810442679,8.7,TRUE,TRUE
+3,Symptoms,Diarrhoea,Sepsis-/BC-,n,95,95,95,95,95,TRUE,TRUE
+3,Symptoms,Diarrhoea,Sepsis-/BC-,%,8.8,8.83720930232558,8.8,8.83720930232558,8.8,TRUE,TRUE
+3,Symptoms,Diarrhoea,P-value,p,0.0019,0.00188846287949042,0.0019,0.00188846287949042,0.0019,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Overall,n,235,235,235,235,235,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Overall,%,6.1,6.09597924773022,6.1,6.09597924773022,6.1,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Sepsis+/BC+,n,53,53,53,53,53,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Sepsis+/BC+,%,5.6,5.60846560846561,5.6,5.60846560846561,5.6,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Sepsis+/BC-,n,32,32,32,32,32,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Sepsis+/BC-,%,3.4,3.35429769392034,3.4,3.35429769392034,3.4,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Sepsis-/BC+,n,85,85,85,85,85,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Sepsis-/BC+,%,9.6,9.64812712826334,9.6,9.64812712826334,9.6,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Sepsis-/BC-,n,65,65,65,65,65,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,Sepsis-/BC-,%,6.0,6.04651162790698,6.0,6.04651162790698,6.0,TRUE,TRUE
+3,Symptoms,Pain in the renal fossa,P-value,p,<0.0001,4.43019387393991e-07,<0.0001,4.43019387393991e-07,<0.0001,TRUE,TRUE
+3,Symptoms,Joint pain,Overall,n,158,158,158,158,158,TRUE,TRUE
+3,Symptoms,Joint pain,Overall,%,4.1,4.09857328145266,4.1,4.09857328145266,4.1,TRUE,TRUE
+3,Symptoms,Joint pain,Sepsis+/BC+,n,29,29,29,29,29,TRUE,TRUE
+3,Symptoms,Joint pain,Sepsis+/BC+,%,3.1,3.06878306878307,3.1,3.06878306878307,3.1,TRUE,TRUE
+3,Symptoms,Joint pain,Sepsis+/BC-,n,30,30,30,30,30,TRUE,TRUE
+3,Symptoms,Joint pain,Sepsis+/BC-,%,3.1,3.14465408805031,3.1,3.14465408805031,3.1,TRUE,TRUE
+3,Symptoms,Joint pain,Sepsis-/BC+,n,50,50,50,50,50,TRUE,TRUE
+3,Symptoms,Joint pain,Sepsis-/BC+,%,5.7,5.67536889897843,5.7,5.67536889897843,5.7,TRUE,TRUE
+3,Symptoms,Joint pain,Sepsis-/BC-,n,49,49,49,49,49,TRUE,TRUE
+3,Symptoms,Joint pain,Sepsis-/BC-,%,4.6,4.55813953488372,4.6,4.55813953488372,4.6,TRUE,TRUE
+3,Symptoms,Joint pain,P-value,p,0.012,0.0122308062376457,0.012,0.0122308062376457,0.012,TRUE,TRUE
+3,Symptoms,Nausea,Overall,n,376,376,376,376,376,TRUE,TRUE
+3,Symptoms,Nausea,Overall,%,9.8,9.75356679636835,9.8,9.75356679636835,9.8,TRUE,TRUE
+3,Symptoms,Nausea,Sepsis+/BC+,n,98,98,98,98,98,TRUE,TRUE
+3,Symptoms,Nausea,Sepsis+/BC+,%,10.4,10.3703703703704,10.4,10.3703703703704,10.4,TRUE,TRUE
+3,Symptoms,Nausea,Sepsis+/BC-,n,61,61,61,61,61,TRUE,TRUE
+3,Symptoms,Nausea,Sepsis+/BC-,%,6.4,6.39412997903564,6.4,6.39412997903564,6.4,TRUE,TRUE
+3,Symptoms,Nausea,Sepsis-/BC+,n,134,134,134,134,134,TRUE,TRUE
+3,Symptoms,Nausea,Sepsis-/BC+,%,15.2,15.2099886492622,15.2,15.2099886492622,15.2,TRUE,TRUE
+3,Symptoms,Nausea,Sepsis-/BC-,n,83,83,83,83,83,TRUE,TRUE
+3,Symptoms,Nausea,Sepsis-/BC-,%,7.7,7.72093023255814,7.7,7.72093023255814,7.7,TRUE,TRUE
+3,Symptoms,Nausea,P-value,p,<0.0001,2.74094054726758e-10,<0.0001,2.74094054726758e-10,<0.0001,TRUE,TRUE
+3,Symptoms,Skin lesions,Overall,n,125,125,125,125,125,TRUE,TRUE
+3,Symptoms,Skin lesions,Overall,%,3.2,3.24254215304799,3.2,3.24254215304799,3.2,TRUE,TRUE
+3,Symptoms,Skin lesions,Sepsis+/BC+,n,17,17,17,17,17,TRUE,TRUE
+3,Symptoms,Skin lesions,Sepsis+/BC+,%,1.8,1.7989417989418,1.8,1.7989417989418,1.8,TRUE,TRUE
+3,Symptoms,Skin lesions,Sepsis+/BC-,n,35,35,35,35,35,TRUE,TRUE
+3,Symptoms,Skin lesions,Sepsis+/BC-,%,3.7,3.66876310272537,3.7,3.66876310272537,3.7,TRUE,TRUE
+3,Symptoms,Skin lesions,Sepsis-/BC+,n,30,30,30,30,30,TRUE,TRUE
+3,Symptoms,Skin lesions,Sepsis-/BC+,%,3.4,3.40522133938706,3.4,3.40522133938706,3.4,TRUE,TRUE
+3,Symptoms,Skin lesions,Sepsis-/BC-,n,43,43,43,43,43,TRUE,TRUE
+3,Symptoms,Skin lesions,Sepsis-/BC-,%,4.0,4,4.0,4,4.0,TRUE,TRUE
+3,Symptoms,Skin lesions,P-value,p,0.031,0.0310753911472295,0.031,0.0310753911472295,0.031,TRUE,TRUE
+3,Symptoms,Cephalalgia,Overall,n,177,177,177,177,177,TRUE,TRUE
+3,Symptoms,Cephalalgia,Overall,%,4.6,4.59143968871595,4.6,4.59143968871595,4.6,TRUE,TRUE
+3,Symptoms,Cephalalgia,Sepsis+/BC+,n,39,39,39,39,39,TRUE,TRUE
+3,Symptoms,Cephalalgia,Sepsis+/BC+,%,4.1,4.12698412698413,4.1,4.12698412698413,4.1,TRUE,TRUE
+3,Symptoms,Cephalalgia,Sepsis+/BC-,n,31,31,31,31,31,TRUE,TRUE
+3,Symptoms,Cephalalgia,Sepsis+/BC-,%,3.2,3.24947589098533,3.2,3.24947589098533,3.2,TRUE,TRUE
+3,Symptoms,Cephalalgia,Sepsis-/BC+,n,37,37,37,37,37,TRUE,TRUE
+3,Symptoms,Cephalalgia,Sepsis-/BC+,%,4.2,4.19977298524404,4.2,4.19977298524404,4.2,TRUE,TRUE
+3,Symptoms,Cephalalgia,Sepsis-/BC-,n,70,70,70,70,70,TRUE,TRUE
+3,Symptoms,Cephalalgia,Sepsis-/BC-,%,6.5,6.51162790697674,6.5,6.51162790697674,6.5,TRUE,TRUE
+3,Symptoms,Cephalalgia,P-value,p,0.0033,0.00327531952614445,0.0033,0.00327531952614445,0.0033,TRUE,TRUE
+3,Symptoms,Rib pain,Overall,n,195,195,195,195,195,TRUE,TRUE
+3,Symptoms,Rib pain,Overall,%,5.1,5.05836575875486,5.1,5.05836575875486,5.1,TRUE,TRUE
+3,Symptoms,Rib pain,Sepsis+/BC+,n,40,40,40,40,40,TRUE,TRUE
+3,Symptoms,Rib pain,Sepsis+/BC+,%,4.2,4.23280423280423,4.2,4.23280423280423,4.2,TRUE,TRUE
+3,Symptoms,Rib pain,Sepsis+/BC-,n,47,47,47,47,47,TRUE,TRUE
+3,Symptoms,Rib pain,Sepsis+/BC-,%,4.9,4.92662473794549,4.9,4.92662473794549,4.9,TRUE,TRUE
+3,Symptoms,Rib pain,Sepsis-/BC+,n,43,43,43,43,43,TRUE,TRUE
+3,Symptoms,Rib pain,Sepsis-/BC+,%,4.9,4.88081725312145,4.9,4.88081725312145,4.9,TRUE,TRUE
+3,Symptoms,Rib pain,Sepsis-/BC-,n,65,65,65,65,65,TRUE,TRUE
+3,Symptoms,Rib pain,Sepsis-/BC-,%,6.0,6.04651162790698,6.0,6.04651162790698,6.0,TRUE,TRUE
+3,Symptoms,Rib pain,P-value,p,0.31,0.305643256823604,0.31,0.305643256823604,0.31,TRUE,TRUE
+3,Symptoms,Pollakiuria,Overall,n,178,178,178,178,178,TRUE,TRUE
+3,Symptoms,Pollakiuria,Overall,%,4.6,4.61738002594034,4.6,4.61738002594034,4.6,TRUE,TRUE
+3,Symptoms,Pollakiuria,Sepsis+/BC+,n,37,37,37,37,37,TRUE,TRUE
+3,Symptoms,Pollakiuria,Sepsis+/BC+,%,3.9,3.91534391534392,3.9,3.91534391534392,3.9,TRUE,TRUE
+3,Symptoms,Pollakiuria,Sepsis+/BC-,n,32,32,32,32,32,TRUE,TRUE
+3,Symptoms,Pollakiuria,Sepsis+/BC-,%,3.4,3.35429769392034,3.4,3.35429769392034,3.4,TRUE,TRUE
+3,Symptoms,Pollakiuria,Sepsis-/BC+,n,66,66,66,66,66,TRUE,TRUE
+3,Symptoms,Pollakiuria,Sepsis-/BC+,%,7.5,7.49148694665153,7.5,7.49148694665153,7.5,TRUE,TRUE
+3,Symptoms,Pollakiuria,Sepsis-/BC-,n,43,43,43,43,43,TRUE,TRUE
+3,Symptoms,Pollakiuria,Sepsis-/BC-,%,4.0,4,4.0,4,4.0,TRUE,TRUE
+3,Symptoms,Pollakiuria,P-value,p,<0.0001,6.62477946457288e-05,<0.0001,6.62477946457288e-05,<0.0001,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Overall,n,24,24,24,24,24,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Overall,%,0.6,0.622568093385214,0.6,0.622568093385214,0.6,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Sepsis+/BC+,n,9,9,9,9,9,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Sepsis+/BC+,%,1.0,0.952380952380952,1.0,0.952380952380952,1.0,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Sepsis+/BC-,n,3,3,3,3,3,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Sepsis+/BC-,%,0.3,0.314465408805031,0.3,0.314465408805031,0.3,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Sepsis-/BC+,n,4,4,4,4,4,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Sepsis-/BC+,%,0.5,0.454029511918275,0.5,0.454029511918275,0.5,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Sepsis-/BC-,n,8,8,8,8,8,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,Sepsis-/BC-,%,0.7,0.744186046511628,0.7,0.744186046511628,0.7,TRUE,TRUE
+3,Symptoms,Mucous membranes lesions,P-value,p,0.29,0.285437829115653,0.29,0.285437829115653,0.29,TRUE,TRUE
+3,Symptoms,Tenesmus,Overall,n,65,65,65,65,65,TRUE,TRUE
+3,Symptoms,Tenesmus,Overall,%,1.7,1.68612191958495,1.7,1.68612191958495,1.7,TRUE,TRUE
+3,Symptoms,Tenesmus,Sepsis+/BC+,n,11,11,11,11,11,TRUE,TRUE
+3,Symptoms,Tenesmus,Sepsis+/BC+,%,1.2,1.16402116402116,1.2,1.16402116402116,1.2,TRUE,TRUE
+3,Symptoms,Tenesmus,Sepsis+/BC-,n,14,14,14,14,14,TRUE,TRUE
+3,Symptoms,Tenesmus,Sepsis+/BC-,%,1.5,1.46750524109015,1.5,1.46750524109015,1.5,TRUE,TRUE
+3,Symptoms,Tenesmus,Sepsis-/BC+,n,19,19,19,19,19,TRUE,TRUE
+3,Symptoms,Tenesmus,Sepsis-/BC+,%,2.2,2.1566401816118,2.2,2.1566401816118,2.2,TRUE,TRUE
+3,Symptoms,Tenesmus,Sepsis-/BC-,n,21,21,21,21,21,TRUE,TRUE
+3,Symptoms,Tenesmus,Sepsis-/BC-,%,2.0,1.95348837209302,2.0,1.95348837209302,2.0,TRUE,TRUE
+3,Symptoms,Tenesmus,P-value,p,0.32,0.324783856645721,0.32,0.324783856645721,0.32,TRUE,TRUE
+3,Signs,Tachycardia,Overall,n,2366,2366,2366,2366,2366,TRUE,TRUE
+3,Signs,Tachycardia,Overall,%,61.4,61.3748378728924,61.4,61.3748378728924,61.4,TRUE,TRUE
+3,Signs,Tachycardia,Sepsis+/BC+,n,624,624,624,624,624,TRUE,TRUE
+3,Signs,Tachycardia,Sepsis+/BC+,%,66.0,66.0317460317461,66.0,66.0317460317461,66.0,TRUE,TRUE
+3,Signs,Tachycardia,Sepsis+/BC-,n,614,614,614,614,614,TRUE,TRUE
+3,Signs,Tachycardia,Sepsis+/BC-,%,64.4,64.3605870020964,64.4,64.3605870020964,64.4,TRUE,TRUE
+3,Signs,Tachycardia,Sepsis-/BC+,n,506,506,506,506,506,TRUE,TRUE
+3,Signs,Tachycardia,Sepsis-/BC+,%,57.4,57.4347332576618,57.4,57.4347332576618,57.4,TRUE,TRUE
+3,Signs,Tachycardia,Sepsis-/BC-,n,622,622,622,622,622,TRUE,TRUE
+3,Signs,Tachycardia,Sepsis-/BC-,%,57.9,57.8604651162791,57.9,57.8604651162791,57.9,TRUE,TRUE
+3,Signs,Tachycardia,P-value,p,<0.0001,3.02356252799957e-05,<0.0001,3.02356252799957e-05,<0.0001,TRUE,TRUE
+3,Signs,Hypoxaemia,Overall,n,1438,1438,1438,1438,1438,TRUE,TRUE
+3,Signs,Hypoxaemia,Overall,%,37.3,37.3022049286641,37.3,37.3022049286641,37.3,TRUE,TRUE
+3,Signs,Hypoxaemia,Sepsis+/BC+,n,445,445,445,445,445,TRUE,TRUE
+3,Signs,Hypoxaemia,Sepsis+/BC+,%,47.1,47.0899470899471,47.1,47.0899470899471,47.1,TRUE,TRUE
+3,Signs,Hypoxaemia,Sepsis+/BC-,n,482,482,482,482,482,TRUE,TRUE
+3,Signs,Hypoxaemia,Sepsis+/BC-,%,50.5,50.5241090146751,50.5,50.5241090146751,50.5,TRUE,TRUE
+3,Signs,Hypoxaemia,Sepsis-/BC+,n,214,214,214,214,214,TRUE,TRUE
+3,Signs,Hypoxaemia,Sepsis-/BC+,%,24.3,24.2905788876277,24.3,24.2905788876277,24.3,TRUE,TRUE
+3,Signs,Hypoxaemia,Sepsis-/BC-,n,297,297,297,297,297,TRUE,TRUE
+3,Signs,Hypoxaemia,Sepsis-/BC-,%,27.6,27.6279069767442,27.6,27.6279069767442,27.6,TRUE,TRUE
+3,Signs,Hypoxaemia,P-value,p,<0.0001,9.80909334911764e-47,<0.0001,9.80909334911764e-47,<0.0001,TRUE,TRUE
+3,Signs,Hypotension,Overall,n,1242,1242,1242,1242,1242,TRUE,TRUE
+3,Signs,Hypotension,Overall,%,32.2,32.2178988326848,32.2,32.2178988326848,32.2,TRUE,TRUE
+3,Signs,Hypotension,Sepsis+/BC+,n,531,531,531,531,531,TRUE,TRUE
+3,Signs,Hypotension,Sepsis+/BC+,%,56.2,56.1904761904762,56.2,56.1904761904762,56.2,TRUE,TRUE
+3,Signs,Hypotension,Sepsis+/BC-,n,523,523,523,523,523,TRUE,TRUE
+3,Signs,Hypotension,Sepsis+/BC-,%,54.8,54.8218029350105,54.8,54.8218029350105,54.8,TRUE,TRUE
+3,Signs,Hypotension,Sepsis-/BC+,n,84,84,84,84,84,TRUE,TRUE
+3,Signs,Hypotension,Sepsis-/BC+,%,9.5,9.53461975028377,9.5,9.53461975028377,9.5,TRUE,TRUE
+3,Signs,Hypotension,Sepsis-/BC-,n,104,104,104,104,104,TRUE,TRUE
+3,Signs,Hypotension,Sepsis-/BC-,%,9.7,9.67441860465116,9.7,9.67441860465116,9.7,TRUE,TRUE
+3,Signs,Hypotension,P-value,p,<0.0001,3.30110716124917e-201,<0.0001,3.30110716124917e-201,<0.0001,TRUE,TRUE
+3,Signs,Fever,Overall,n,1168,1168,1168,1168,1168,TRUE,TRUE
+3,Signs,Fever,Overall,%,30.3,30.2983138780804,30.3,30.2983138780804,30.3,TRUE,TRUE
+3,Signs,Fever,Sepsis+/BC+,n,331,331,331,331,331,TRUE,TRUE
+3,Signs,Fever,Sepsis+/BC+,%,35.0,35.026455026455,35.0,35.026455026455,35.0,TRUE,TRUE
+3,Signs,Fever,Sepsis+/BC-,n,287,287,287,287,287,TRUE,TRUE
+3,Signs,Fever,Sepsis+/BC-,%,30.1,30.083857442348,30.1,30.083857442348,30.1,TRUE,TRUE
+3,Signs,Fever,Sepsis-/BC+,n,297,297,297,297,297,TRUE,TRUE
+3,Signs,Fever,Sepsis-/BC+,%,33.7,33.7116912599319,33.7,33.7116912599319,33.7,TRUE,TRUE
+3,Signs,Fever,Sepsis-/BC-,n,253,253,253,253,253,TRUE,TRUE
+3,Signs,Fever,Sepsis-/BC-,%,23.5,23.5348837209302,23.5,23.5348837209302,23.5,TRUE,TRUE
+3,Signs,Fever,P-value,p,<0.0001,2.60165204994979e-08,<0.0001,2.60165204994979e-08,<0.0001,TRUE,TRUE
+3,Signs,Tachypnoea,Overall,n,1107,1107,1107,1107,1107,TRUE,TRUE
+3,Signs,Tachypnoea,Overall,%,28.7,28.715953307393,28.7,28.715953307393,28.7,TRUE,TRUE
+3,Signs,Tachypnoea,Sepsis+/BC+,n,404,404,404,404,404,TRUE,TRUE
+3,Signs,Tachypnoea,Sepsis+/BC+,%,42.8,42.7513227513228,42.8,42.7513227513228,42.8,TRUE,TRUE
+3,Signs,Tachypnoea,Sepsis+/BC-,n,446,446,446,446,446,TRUE,TRUE
+3,Signs,Tachypnoea,Sepsis+/BC-,%,46.8,46.7505241090147,46.8,46.7505241090147,46.8,TRUE,TRUE
+3,Signs,Tachypnoea,Sepsis-/BC+,n,97,97,97,97,97,TRUE,TRUE
+3,Signs,Tachypnoea,Sepsis-/BC+,%,11.0,11.0102156640182,11.0,11.0102156640182,11.0,TRUE,TRUE
+3,Signs,Tachypnoea,Sepsis-/BC-,n,160,160,160,160,160,TRUE,TRUE
+3,Signs,Tachypnoea,Sepsis-/BC-,%,14.9,14.8837209302326,14.9,14.8837209302326,14.9,TRUE,TRUE
+3,Signs,Tachypnoea,P-value,p,<0.0001,2.89878918494111e-103,<0.0001,2.89878918494111e-103,<0.0001,TRUE,TRUE
+3,Signs,Altered mental status,Overall,n,697,697,697,697,697,TRUE,TRUE
+3,Signs,Altered mental status,Overall,%,18.1,18.0804150453956,18.1,18.0804150453956,18.1,TRUE,TRUE
+3,Signs,Altered mental status,Sepsis+/BC+,n,298,298,298,298,298,TRUE,TRUE
+3,Signs,Altered mental status,Sepsis+/BC+,%,31.5,31.5343915343915,31.5,31.5343915343915,31.5,TRUE,TRUE
+3,Signs,Altered mental status,Sepsis+/BC-,n,287,287,287,287,287,TRUE,TRUE
+3,Signs,Altered mental status,Sepsis+/BC-,%,30.1,30.083857442348,30.1,30.083857442348,30.1,TRUE,TRUE
+3,Signs,Altered mental status,Sepsis-/BC+,n,52,52,52,52,52,TRUE,TRUE
+3,Signs,Altered mental status,Sepsis-/BC+,%,5.9,5.90238365493757,5.9,5.90238365493757,5.9,TRUE,TRUE
+3,Signs,Altered mental status,Sepsis-/BC-,n,60,60,60,60,60,TRUE,TRUE
+3,Signs,Altered mental status,Sepsis-/BC-,%,5.6,5.58139534883721,5.6,5.58139534883721,5.6,TRUE,TRUE
+3,Signs,Altered mental status,P-value,p,<0.0001,1.59375877280837e-88,<0.0001,1.59375877280837e-88,<0.0001,TRUE,TRUE
+3,Signs,Hypothermia,Overall,n,248,248,248,248,248,TRUE,TRUE
+3,Signs,Hypothermia,Overall,%,6.4,6.43320363164721,6.4,6.43320363164721,6.4,TRUE,TRUE
+3,Signs,Hypothermia,Sepsis+/BC+,n,59,59,59,59,59,TRUE,TRUE
+3,Signs,Hypothermia,Sepsis+/BC+,%,6.2,6.24338624338624,6.2,6.24338624338624,6.2,TRUE,TRUE
+3,Signs,Hypothermia,Sepsis+/BC-,n,85,85,85,85,85,TRUE,TRUE
+3,Signs,Hypothermia,Sepsis+/BC-,%,8.9,8.90985324947589,8.9,8.90985324947589,8.9,TRUE,TRUE
+3,Signs,Hypothermia,Sepsis-/BC+,n,36,36,36,36,36,TRUE,TRUE
+3,Signs,Hypothermia,Sepsis-/BC+,%,4.1,4.08626560726447,4.1,4.08626560726447,4.1,TRUE,TRUE
+3,Signs,Hypothermia,Sepsis-/BC-,n,68,68,68,68,68,TRUE,TRUE
+3,Signs,Hypothermia,Sepsis-/BC-,%,6.3,6.32558139534884,6.3,6.32558139534884,6.3,TRUE,TRUE
+3,Signs,Hypothermia,P-value,p,0.0005,0.000469990020315599,0.0005,0.000469990020315599,0.0005,TRUE,TRUE
+3,Comorbidities,Diabetes,Overall,n,1041,1041,1041,1041,1041,TRUE,TRUE
+3,Comorbidities,Diabetes,Overall,%,27.0,27.0038910505837,27.0,27.0038910505837,27.0,TRUE,TRUE
+3,Comorbidities,Diabetes,Sepsis+/BC+,n,332,332,332,332,332,TRUE,TRUE
+3,Comorbidities,Diabetes,Sepsis+/BC+,%,35.1,35.1322751322751,35.1,35.1322751322751,35.1,TRUE,TRUE
+3,Comorbidities,Diabetes,Sepsis+/BC-,n,278,278,278,278,278,TRUE,TRUE
+3,Comorbidities,Diabetes,Sepsis+/BC-,%,29.1,29.1404612159329,29.1,29.1404612159329,29.1,TRUE,TRUE
+3,Comorbidities,Diabetes,Sepsis-/BC+,n,233,233,233,233,233,TRUE,TRUE
+3,Comorbidities,Diabetes,Sepsis-/BC+,%,26.4,26.4472190692395,26.4,26.4472190692395,26.4,TRUE,TRUE
+3,Comorbidities,Diabetes,Sepsis-/BC-,n,198,198,198,198,198,TRUE,TRUE
+3,Comorbidities,Diabetes,Sepsis-/BC-,%,18.4,18.4186046511628,18.4,18.4186046511628,18.4,TRUE,TRUE
+3,Comorbidities,Diabetes,P-value,p,<0.0001,5.32576169644144e-16,<0.0001,5.32576169644144e-16,<0.0001,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Overall,n,948,948,948,948,948,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Overall,%,24.6,24.591439688716,24.6,24.591439688716,24.6,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Sepsis+/BC+,n,226,226,226,226,226,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Sepsis+/BC+,%,23.9,23.9153439153439,23.9,23.9153439153439,23.9,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Sepsis+/BC-,n,218,218,218,218,218,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Sepsis+/BC-,%,22.9,22.8511530398323,22.9,22.8511530398323,22.9,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Sepsis-/BC+,n,192,192,192,192,192,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Sepsis-/BC+,%,21.8,21.7934165720772,21.8,21.7934165720772,21.8,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Sepsis-/BC-,n,312,312,312,312,312,TRUE,TRUE
+3,Comorbidities,Immunosuppression,Sepsis-/BC-,%,29.0,29.0232558139535,29.0,29.0232558139535,29.0,TRUE,TRUE
+3,Comorbidities,Immunosuppression,P-value,p,0.0007,0.000742305422714522,0.0007,0.000742305422714522,0.0007,TRUE,TRUE
+3,Comorbidities,Neoplasia,Overall,n,872,872,872,872,872,TRUE,TRUE
+3,Comorbidities,Neoplasia,Overall,%,22.6,22.6199740596628,22.6,22.6199740596628,22.6,TRUE,TRUE
+3,Comorbidities,Neoplasia,Sepsis+/BC+,n,251,251,251,251,251,TRUE,TRUE
+3,Comorbidities,Neoplasia,Sepsis+/BC+,%,26.6,26.5608465608466,26.6,26.5608465608466,26.6,TRUE,TRUE
+3,Comorbidities,Neoplasia,Sepsis+/BC-,n,206,206,206,206,206,TRUE,TRUE
+3,Comorbidities,Neoplasia,Sepsis+/BC-,%,21.6,21.5932914046122,21.6,21.5932914046122,21.6,TRUE,TRUE
+3,Comorbidities,Neoplasia,Sepsis-/BC+,n,221,221,221,221,221,TRUE,TRUE
+3,Comorbidities,Neoplasia,Sepsis-/BC+,%,25.1,25.0851305334847,25.1,25.0851305334847,25.1,TRUE,TRUE
+3,Comorbidities,Neoplasia,Sepsis-/BC-,n,194,194,194,194,194,TRUE,TRUE
+3,Comorbidities,Neoplasia,Sepsis-/BC-,%,18.0,18.046511627907,18.0,18.046511627907,18.0,TRUE,TRUE
+3,Comorbidities,Neoplasia,P-value,p,<0.0001,1.64819520715579e-05,<0.0001,1.64819520715579e-05,<0.0001,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Overall,n,780,780,780,780,780,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Overall,%,20.2,20.2334630350195,20.2,20.2334630350195,20.2,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Sepsis+/BC+,n,203,203,203,203,203,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Sepsis+/BC+,%,21.5,21.4814814814815,21.5,21.4814814814815,21.5,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Sepsis+/BC-,n,232,232,232,232,232,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Sepsis+/BC-,%,24.3,24.3186582809224,24.3,24.3186582809224,24.3,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Sepsis-/BC+,n,163,163,163,163,163,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Sepsis-/BC+,%,18.5,18.5017026106697,18.5,18.5017026106697,18.5,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Sepsis-/BC-,n,182,182,182,182,182,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,Sepsis-/BC-,%,16.9,16.9302325581395,16.9,16.9302325581395,16.9,TRUE,TRUE
+3,Comorbidities,Chronic kidney disease,P-value,p,0.0002,0.000197605835053241,0.0002,0.000197605835053241,0.0002,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Overall,n,666,666,666,666,666,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Overall,%,17.3,17.2762645914397,17.3,17.2762645914397,17.3,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Sepsis+/BC+,n,218,218,218,218,218,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Sepsis+/BC+,%,23.1,23.0687830687831,23.1,23.0687830687831,23.1,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Sepsis+/BC-,n,199,199,199,199,199,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Sepsis+/BC-,%,20.9,20.8595387840671,20.9,20.8595387840671,20.9,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Sepsis-/BC+,n,125,125,125,125,125,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Sepsis-/BC+,%,14.2,14.1884222474461,14.2,14.1884222474461,14.2,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Sepsis-/BC-,n,124,124,124,124,124,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,Sepsis-/BC-,%,11.5,11.5348837209302,11.5,11.5348837209302,11.5,TRUE,TRUE
+3,Comorbidities,Congestive heart failure,P-value,p,<0.0001,2.90878954560109e-13,<0.0001,2.90878954560109e-13,<0.0001,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Overall,n,634,634,634,634,634,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Overall,%,16.4,16.4461738002594,16.4,16.4461738002594,16.4,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Sepsis+/BC+,n,143,143,143,143,143,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Sepsis+/BC+,%,15.1,15.1322751322751,15.1,15.1322751322751,15.1,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Sepsis+/BC-,n,224,224,224,224,224,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Sepsis+/BC-,%,23.5,23.4800838574424,23.5,23.4800838574424,23.5,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Sepsis-/BC+,n,117,117,117,117,117,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Sepsis-/BC+,%,13.3,13.2803632236095,13.3,13.2803632236095,13.3,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Sepsis-/BC-,n,150,150,150,150,150,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,Sepsis-/BC-,%,14.0,13.953488372093,14.0,13.953488372093,14.0,TRUE,TRUE
+3,Comorbidities,Chronic lung disease,P-value,p,<0.0001,3.7914616914907e-10,<0.0001,3.7914616914907e-10,<0.0001,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Overall,n,414,414,414,414,414,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Overall,%,10.7,10.7392996108949,10.7,10.7392996108949,10.7,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Sepsis+/BC+,n,120,120,120,120,120,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Sepsis+/BC+,%,12.7,12.6984126984127,12.7,12.6984126984127,12.7,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Sepsis+/BC-,n,130,130,130,130,130,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Sepsis+/BC-,%,13.6,13.6268343815514,13.6,13.6268343815514,13.6,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Sepsis-/BC+,n,84,84,84,84,84,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Sepsis-/BC+,%,9.5,9.53461975028377,9.5,9.53461975028377,9.5,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Sepsis-/BC-,n,80,80,80,80,80,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,Sepsis-/BC-,%,7.4,7.44186046511628,7.4,7.44186046511628,7.4,TRUE,TRUE
+3,Comorbidities,Cerebrovascular disease,P-value,p,<0.0001,1.15166314087145e-05,<0.0001,1.15166314087145e-05,<0.0001,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Overall,n,409,409,409,409,409,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Overall,%,10.6,10.609597924773,10.6,10.609597924773,10.6,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Sepsis+/BC+,n,138,138,138,138,138,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Sepsis+/BC+,%,14.6,14.6031746031746,14.6,14.6031746031746,14.6,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Sepsis+/BC-,n,106,106,106,106,106,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Sepsis+/BC-,%,11.1,11.1111111111111,11.1,11.1111111111111,11.1,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Sepsis-/BC+,n,93,93,93,93,93,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Sepsis-/BC+,%,10.6,10.5561861520999,10.6,10.5561861520999,10.6,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Sepsis-/BC-,n,72,72,72,72,72,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,Sepsis-/BC-,%,6.7,6.69767441860465,6.7,6.69767441860465,6.7,TRUE,TRUE
+3,Comorbidities,Peripheral vascular disease,P-value,p,<0.0001,2.53450901059743e-07,<0.0001,2.53450901059743e-07,<0.0001,TRUE,TRUE
+3,Comorbidities,Dementia,Overall,n,362,362,362,362,362,TRUE,TRUE
+3,Comorbidities,Dementia,Overall,%,9.4,9.39040207522698,9.4,9.39040207522698,9.4,TRUE,TRUE
+3,Comorbidities,Dementia,Sepsis+/BC+,n,99,99,99,99,99,TRUE,TRUE
+3,Comorbidities,Dementia,Sepsis+/BC+,%,10.5,10.4761904761905,10.5,10.4761904761905,10.5,TRUE,TRUE
+3,Comorbidities,Dementia,Sepsis+/BC-,n,130,130,130,130,130,TRUE,TRUE
+3,Comorbidities,Dementia,Sepsis+/BC-,%,13.6,13.6268343815514,13.6,13.6268343815514,13.6,TRUE,TRUE
+3,Comorbidities,Dementia,Sepsis-/BC+,n,59,59,59,59,59,TRUE,TRUE
+3,Comorbidities,Dementia,Sepsis-/BC+,%,6.7,6.69693530079455,6.7,6.69693530079455,6.7,TRUE,TRUE
+3,Comorbidities,Dementia,Sepsis-/BC-,n,74,74,74,74,74,TRUE,TRUE
+3,Comorbidities,Dementia,Sepsis-/BC-,%,6.9,6.88372093023256,6.9,6.88372093023256,6.9,TRUE,TRUE
+3,Comorbidities,Dementia,P-value,p,<0.0001,4.87198031938159e-08,<0.0001,4.87198031938159e-08,<0.0001,TRUE,TRUE
+3,Comorbidities,Liver disease,Overall,n,269,269,269,269,269,TRUE,TRUE
+3,Comorbidities,Liver disease,Overall,%,7.0,6.97795071335927,7.0,6.97795071335927,7.0,TRUE,TRUE
+3,Comorbidities,Liver disease,Sepsis+/BC+,n,78,78,78,78,78,TRUE,TRUE
+3,Comorbidities,Liver disease,Sepsis+/BC+,%,8.3,8.25396825396826,8.3,8.25396825396826,8.3,TRUE,TRUE
+3,Comorbidities,Liver disease,Sepsis+/BC-,n,69,69,69,69,69,TRUE,TRUE
+3,Comorbidities,Liver disease,Sepsis+/BC-,%,7.2,7.23270440251572,7.2,7.23270440251572,7.2,TRUE,TRUE
+3,Comorbidities,Liver disease,Sepsis-/BC+,n,66,66,66,66,66,TRUE,TRUE
+3,Comorbidities,Liver disease,Sepsis-/BC+,%,7.5,7.49148694665153,7.5,7.49148694665153,7.5,TRUE,TRUE
+3,Comorbidities,Liver disease,Sepsis-/BC-,n,56,56,56,56,56,TRUE,TRUE
+3,Comorbidities,Liver disease,Sepsis-/BC-,%,5.2,5.2093023255814,5.2,5.2093023255814,5.2,TRUE,TRUE
+3,Comorbidities,Liver disease,P-value,p,0.046,0.0459220283712775,0.046,0.0459220283712775,0.046,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Overall,n,259,259,259,259,259,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Overall,%,6.7,6.71854734111544,6.7,6.71854734111544,6.7,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Sepsis+/BC+,n,75,75,75,75,75,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Sepsis+/BC+,%,7.9,7.93650793650794,7.9,7.93650793650794,7.9,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Sepsis+/BC-,n,67,67,67,67,67,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Sepsis+/BC-,%,7.0,7.0230607966457,7.0,7.0230607966457,7.0,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Sepsis-/BC+,n,60,60,60,60,60,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Sepsis-/BC+,%,6.8,6.81044267877412,6.8,6.81044267877412,6.8,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Sepsis-/BC-,n,57,57,57,57,57,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,Sepsis-/BC-,%,5.3,5.30232558139535,5.3,5.30232558139535,5.3,TRUE,TRUE
+3,Comorbidities,Myocardial infarction,P-value,p,0.120,0.120172207712054,0.120,0.120172207712054,0.120,TRUE,TRUE
+3,Comorbidities,Lymphoma,Overall,n,209,209,209,209,209,TRUE,TRUE
+3,Comorbidities,Lymphoma,Overall,%,5.4,5.42153047989624,5.4,5.42153047989624,5.4,TRUE,TRUE
+3,Comorbidities,Lymphoma,Sepsis+/BC+,n,34,34,34,34,34,TRUE,TRUE
+3,Comorbidities,Lymphoma,Sepsis+/BC+,%,3.6,3.5978835978836,3.6,3.5978835978836,3.6,TRUE,TRUE
+3,Comorbidities,Lymphoma,Sepsis+/BC-,n,59,59,59,59,59,TRUE,TRUE
+3,Comorbidities,Lymphoma,Sepsis+/BC-,%,6.2,6.18448637316562,6.2,6.18448637316562,6.2,TRUE,TRUE
+3,Comorbidities,Lymphoma,Sepsis-/BC+,n,24,24,24,24,24,TRUE,TRUE
+3,Comorbidities,Lymphoma,Sepsis-/BC+,%,2.7,2.72417707150965,2.7,2.72417707150965,2.7,TRUE,TRUE
+3,Comorbidities,Lymphoma,Sepsis-/BC-,n,92,92,92,92,92,TRUE,TRUE
+3,Comorbidities,Lymphoma,Sepsis-/BC-,%,8.6,8.55813953488372,8.6,8.55813953488372,8.6,TRUE,TRUE
+3,Comorbidities,Lymphoma,P-value,p,<0.0001,9.03036083064137e-09,<0.0001,9.03036083064137e-09,<0.0001,TRUE,TRUE
+3,Comorbidities,Leukaemia,Overall,n,133,133,133,133,133,TRUE,TRUE
+3,Comorbidities,Leukaemia,Overall,%,3.5,3.45006485084306,3.5,3.45006485084306,3.5,TRUE,TRUE
+3,Comorbidities,Leukaemia,Sepsis+/BC+,n,41,41,41,41,41,TRUE,TRUE
+3,Comorbidities,Leukaemia,Sepsis+/BC+,%,4.3,4.33862433862434,4.3,4.33862433862434,4.3,TRUE,TRUE
+3,Comorbidities,Leukaemia,Sepsis+/BC-,n,39,39,39,39,39,TRUE,TRUE
+3,Comorbidities,Leukaemia,Sepsis+/BC-,%,4.1,4.08805031446541,4.1,4.08805031446541,4.1,TRUE,TRUE
+3,Comorbidities,Leukaemia,Sepsis-/BC+,n,21,21,21,21,21,TRUE,TRUE
+3,Comorbidities,Leukaemia,Sepsis-/BC+,%,2.4,2.38365493757094,2.4,2.38365493757094,2.4,TRUE,TRUE
+3,Comorbidities,Leukaemia,Sepsis-/BC-,n,32,32,32,32,32,TRUE,TRUE
+3,Comorbidities,Leukaemia,Sepsis-/BC-,%,3.0,2.97674418604651,3.0,2.97674418604651,3.0,TRUE,TRUE
+3,Comorbidities,Leukaemia,P-value,p,0.068,0.0676758893716527,0.068,0.0676758893716527,0.068,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Overall,n,109,109,109,109,109,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Overall,%,2.8,2.82749675745785,2.8,2.82749675745785,2.8,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Sepsis+/BC+,n,13,13,13,13,13,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Sepsis+/BC+,%,1.4,1.37566137566138,1.4,1.37566137566138,1.4,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Sepsis+/BC-,n,34,34,34,34,34,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Sepsis+/BC-,%,3.6,3.56394129979036,3.6,3.56394129979036,3.6,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Sepsis-/BC+,n,29,29,29,29,29,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Sepsis-/BC+,%,3.3,3.29171396140749,3.3,3.29171396140749,3.3,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Sepsis-/BC-,n,33,33,33,33,33,TRUE,TRUE
+3,Comorbidities,Collagenopathy,Sepsis-/BC-,%,3.1,3.06976744186047,3.1,3.06976744186047,3.1,TRUE,TRUE
+3,Comorbidities,Collagenopathy,P-value,p,0.018,0.0181168026653731,0.018,0.0181168026653731,0.018,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Overall,n,58,58,58,58,58,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Overall,%,1.5,1.50453955901427,1.5,1.50453955901427,1.5,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Sepsis+/BC+,n,19,19,19,19,19,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Sepsis+/BC+,%,2.0,2.01058201058201,2.0,2.01058201058201,2.0,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Sepsis+/BC-,n,18,18,18,18,18,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Sepsis+/BC-,%,1.9,1.88679245283019,1.9,1.88679245283019,1.9,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Sepsis-/BC+,n,14,14,14,14,14,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Sepsis-/BC+,%,1.6,1.58910329171396,1.6,1.58910329171396,1.6,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Sepsis-/BC-,n,7,7,7,7,7,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,Sepsis-/BC-,%,0.7,0.651162790697675,0.7,0.651162790697675,0.7,TRUE,TRUE
+3,Comorbidities,Peptic ulcer,P-value,p,0.048,0.0481449660180652,0.048,0.0481449660180652,0.048,TRUE,TRUE
+3,Comorbidities,AIDS,Overall,n,40,40,40,40,40,TRUE,TRUE
+3,Comorbidities,AIDS,Overall,%,1.0,1.03761348897536,1.0,1.03761348897536,1.0,TRUE,TRUE
+3,Comorbidities,AIDS,Sepsis+/BC+,n,10,10,10,10,10,TRUE,TRUE
+3,Comorbidities,AIDS,Sepsis+/BC+,%,1.1,1.05820105820106,1.1,1.05820105820106,1.1,TRUE,TRUE
+3,Comorbidities,AIDS,Sepsis+/BC-,n,11,11,11,11,11,TRUE,TRUE
+3,Comorbidities,AIDS,Sepsis+/BC-,%,1.2,1.15303983228512,1.2,1.15303983228512,1.2,TRUE,TRUE
+3,Comorbidities,AIDS,Sepsis-/BC+,n,9,9,9,9,9,TRUE,TRUE
+3,Comorbidities,AIDS,Sepsis-/BC+,%,1.0,1.02156640181612,1.0,1.02156640181612,1.0,TRUE,TRUE
+3,Comorbidities,AIDS,Sepsis-/BC-,n,10,10,10,10,10,TRUE,TRUE
+3,Comorbidities,AIDS,Sepsis-/BC-,%,0.9,0.930232558139535,0.9,0.930232558139535,0.9,TRUE,TRUE
+3,Comorbidities,AIDS,P-value,p,0.97,0.969033965033512,0.97,0.969033965033512,0.97,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Overall,n,36,36,36,36,36,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Overall,%,0.9,0.933852140077821,0.9,0.933852140077821,0.9,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Sepsis+/BC+,n,12,12,12,12,12,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Sepsis+/BC+,%,1.3,1.26984126984127,1.3,1.26984126984127,1.3,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Sepsis+/BC-,n,13,13,13,13,13,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Sepsis+/BC-,%,1.4,1.36268343815514,1.4,1.36268343815514,1.4,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Sepsis-/BC+,n,5,5,5,5,5,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Sepsis-/BC+,%,0.6,0.567536889897843,0.6,0.567536889897843,0.6,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Sepsis-/BC-,n,6,6,6,6,6,TRUE,TRUE
+3,Comorbidities,Hemiplegia,Sepsis-/BC-,%,0.6,0.558139534883721,0.6,0.558139534883721,0.6,TRUE,TRUE
+3,Comorbidities,Hemiplegia,P-value,p,0.11,0.113196666660581,0.11,0.113196666660581,0.11,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Overall,mean,2.64,2.63553826199741,2.64,2.63553826199741,2.64,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Overall,SD,2.37,2.36952911017602,2.37,2.36952911017602,2.37,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Sepsis+/BC+,mean,3.05,3.04973544973545,3.05,3.04973544973545,3.05,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Sepsis+/BC+,SD,2.38,2.37854606678185,2.38,2.37854606678185,2.38,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Sepsis+/BC-,mean,2.97,2.96960167714885,2.97,2.96960167714885,2.97,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Sepsis+/BC-,SD,2.43,2.42843388459177,2.43,2.42843388459177,2.43,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Sepsis-/BC+,mean,2.52,2.51532349602724,2.52,2.51532349602724,2.52,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Sepsis-/BC+,SD,2.38,2.38223613744515,2.38,2.38223613744515,2.38,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Sepsis-/BC-,mean,2.07,2.07348837209302,2.07,2.07348837209302,2.07,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],Sepsis-/BC-,SD,2.17,2.17125164895633,2.17,2.17125164895633,2.17,TRUE,TRUE
+3,Comorbidities,Charlson index [mean (SD)],P-value,p,<0.0001,1.20464901050086e-28,<0.0001,1.20464901050086e-28,<0.0001,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Overall,mean,3.03,3.0316742081448,3.03,3.0316742081448,3.03,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Overall,SD,2.55,2.54750506676238,2.55,2.54750506676238,2.55,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Sepsis+/BC+,mean,4.77,4.77379480840544,4.77,4.77379480840544,4.77,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Sepsis+/BC+,SD,2.57,2.5687585248198,2.57,2.5687585248198,2.57,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Sepsis+/BC-,mean,4.14,4.14028776978417,4.14,4.14028776978417,4.14,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Sepsis+/BC-,SD,2.24,2.241319477969,2.24,2.241319477969,2.24,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Sepsis-/BC+,mean,1.46,1.46489859594384,1.46,1.46489859594384,1.46,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Sepsis-/BC+,SD,1.45,1.45100192669192,1.45,1.45100192669192,1.45,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Sepsis-/BC-,mean,1.39,1.39012345679012,1.39,1.39012345679012,1.39,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],Sepsis-/BC-,SD,1.56,1.56155962561281,1.56,1.56155962561281,1.56,TRUE,TRUE
+3,Severity,SOFA [mean (SD)],P-value,p,<0.0001,4.86887752064768e-292,<0.0001,4.86887752064768e-292,<0.0001,TRUE,TRUE
+3,Severity,qSOFA 0,Overall,n,1704,1704,1704,1704,1704,TRUE,TRUE
+3,Severity,qSOFA 0,Overall,%,44.2,44.2023346303502,44.2,44.2023346303502,44.2,TRUE,TRUE
+3,Severity,qSOFA 0,Sepsis+/BC+,n,133,133,133,133,133,TRUE,TRUE
+3,Severity,qSOFA 0,Sepsis+/BC+,%,14.1,14.0740740740741,14.1,14.0740740740741,14.1,TRUE,TRUE
+3,Severity,qSOFA 0,Sepsis+/BC-,n,141,141,141,141,141,TRUE,TRUE
+3,Severity,qSOFA 0,Sepsis+/BC-,%,14.8,14.7798742138365,14.8,14.7798742138365,14.8,TRUE,TRUE
+3,Severity,qSOFA 0,Sepsis-/BC+,n,667,667,667,667,667,TRUE,TRUE
+3,Severity,qSOFA 0,Sepsis-/BC+,%,75.7,75.7094211123723,75.7,75.7094211123723,75.7,TRUE,TRUE
+3,Severity,qSOFA 0,Sepsis-/BC-,n,763,763,763,763,763,TRUE,TRUE
+3,Severity,qSOFA 0,Sepsis-/BC-,%,71.0,70.9767441860465,71.0,70.9767441860465,71.0,TRUE,TRUE
+3,Severity,qSOFA 0,P-value,p,<0.0001,2.43688448934649e-292,<0.0001,2.43688448934649e-292,<0.0001,TRUE,TRUE
+3,Severity,qSOFA 1,Overall,n,1393,1393,1393,1393,1393,TRUE,TRUE
+3,Severity,qSOFA 1,Overall,%,36.1,36.1348897535668,36.1,36.1348897535668,36.1,TRUE,TRUE
+3,Severity,qSOFA 1,Sepsis+/BC+,n,456,456,456,456,456,TRUE,TRUE
+3,Severity,qSOFA 1,Sepsis+/BC+,%,48.3,48.2539682539683,48.3,48.2539682539683,48.3,TRUE,TRUE
+3,Severity,qSOFA 1,Sepsis+/BC-,n,442,442,442,442,442,TRUE,TRUE
+3,Severity,qSOFA 1,Sepsis+/BC-,%,46.3,46.3312368972746,46.3,46.3312368972746,46.3,TRUE,TRUE
+3,Severity,qSOFA 1,Sepsis-/BC+,n,196,196,196,196,196,TRUE,TRUE
+3,Severity,qSOFA 1,Sepsis-/BC+,%,22.2,22.2474460839955,22.2,22.2474460839955,22.2,TRUE,TRUE
+3,Severity,qSOFA 1,Sepsis-/BC-,n,299,299,299,299,299,TRUE,TRUE
+3,Severity,qSOFA 1,Sepsis-/BC-,%,27.8,27.8139534883721,27.8,27.8139534883721,27.8,TRUE,TRUE
+3,Severity,qSOFA 1,P-value,p,<0.0001,4.79267878470911e-45,<0.0001,4.79267878470911e-45,<0.0001,TRUE,TRUE
+3,Severity,qSOFA 2,Overall,n,620,620,620,620,620,TRUE,TRUE
+3,Severity,qSOFA 2,Overall,%,16.1,16.083009079118,16.1,16.083009079118,16.1,TRUE,TRUE
+3,Severity,qSOFA 2,Sepsis+/BC+,n,291,291,291,291,291,TRUE,TRUE
+3,Severity,qSOFA 2,Sepsis+/BC+,%,30.8,30.7936507936508,30.8,30.7936507936508,30.8,TRUE,TRUE
+3,Severity,qSOFA 2,Sepsis+/BC-,n,299,299,299,299,299,TRUE,TRUE
+3,Severity,qSOFA 2,Sepsis+/BC-,%,31.3,31.3417190775681,31.3,31.3417190775681,31.3,TRUE,TRUE
+3,Severity,qSOFA 2,Sepsis-/BC+,n,17,17,17,17,17,TRUE,TRUE
+3,Severity,qSOFA 2,Sepsis-/BC+,%,1.9,1.92962542565267,1.9,1.92962542565267,1.9,TRUE,TRUE
+3,Severity,qSOFA 2,Sepsis-/BC-,n,13,13,13,13,13,TRUE,TRUE
+3,Severity,qSOFA 2,Sepsis-/BC-,%,1.2,1.2093023255814,1.2,1.2093023255814,1.2,TRUE,TRUE
+3,Severity,qSOFA 2,P-value,p,<0.0001,1.00464362451623e-134,<0.0001,1.00464362451623e-134,<0.0001,TRUE,TRUE
+3,Severity,qSOFA 3,Overall,n,138,138,138,138,138,TRUE,TRUE
+3,Severity,qSOFA 3,Overall,%,3.6,3.57976653696498,3.6,3.57976653696498,3.6,TRUE,TRUE
+3,Severity,qSOFA 3,Sepsis+/BC+,n,65,65,65,65,65,TRUE,TRUE
+3,Severity,qSOFA 3,Sepsis+/BC+,%,6.9,6.87830687830688,6.9,6.87830687830688,6.9,TRUE,TRUE
+3,Severity,qSOFA 3,Sepsis+/BC-,n,72,72,72,72,72,TRUE,TRUE
+3,Severity,qSOFA 3,Sepsis+/BC-,%,7.5,7.54716981132076,7.5,7.54716981132076,7.5,TRUE,TRUE
+3,Severity,qSOFA 3,Sepsis-/BC+,n,1,1,1,1,1,TRUE,TRUE
+3,Severity,qSOFA 3,Sepsis-/BC+,%,0.1,0.113507377979569,0.1,0.113507377979569,0.1,TRUE,TRUE
+3,Severity,qSOFA 3,Sepsis-/BC-,n,0,0,0,0,0,TRUE,TRUE
+3,Severity,qSOFA 3,Sepsis-/BC-,%,0.0,0,0.0,0,0.0,TRUE,TRUE
+3,Severity,qSOFA 3,P-value,p,<0.0001,5.52681291363691e-31,<0.0001,5.52681291363691e-31,<0.0001,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Overall,n,1926,1926,1926,1926,1926,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Overall,%,50.0,49.9610894941634,50.0,49.9610894941634,50.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Sepsis+/BC+,n,525,525,525,525,525,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Sepsis+/BC+,%,55.6,55.5555555555556,55.6,55.5555555555556,55.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Sepsis+/BC-,n,473,473,473,473,473,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Sepsis+/BC-,%,49.6,49.58071278826,49.6,49.58071278826,49.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Sepsis-/BC+,n,440,440,440,440,440,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Sepsis-/BC+,%,49.9,49.9432463110102,49.9,49.9432463110102,49.9,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Sepsis-/BC-,n,488,488,488,488,488,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,Sepsis-/BC-,%,45.4,45.3953488372093,45.4,45.3953488372093,45.4,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last 12 months,P-value,p,0.0001,0.000113115790271232,0.0001,0.000113115790271232,0.0001,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Overall,n,1429,1429,1429,1429,1429,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Overall,%,37.1,37.0687418936446,37.1,37.0687418936446,37.1,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Sepsis+/BC+,n,376,376,376,376,376,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Sepsis+/BC+,%,39.8,39.7883597883598,39.8,39.7883597883598,39.8,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Sepsis+/BC-,n,334,334,334,334,334,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Sepsis+/BC-,%,35.0,35.0104821802935,35.0,35.0104821802935,35.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Sepsis-/BC+,n,340,340,340,340,340,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Sepsis-/BC+,%,38.6,38.5925085130534,38.6,38.5925085130534,38.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Sepsis-/BC-,n,379,379,379,379,379,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,Sepsis-/BC-,%,35.3,35.2558139534884,35.3,35.2558139534884,35.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Antibiotics < last 3 months,P-value,p,0.07,0.0681639967155476,0.07,0.0681639967155476,0.07,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Overall,n,1199,1199,1199,1199,1199,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Overall,%,31.1,31.1024643320363,31.1,31.1024643320363,31.1,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Sepsis+/BC+,n,333,333,333,333,333,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Sepsis+/BC+,%,35.2,35.2380952380952,35.2,35.2380952380952,35.2,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Sepsis+/BC-,n,289,289,289,289,289,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Sepsis+/BC-,%,30.3,30.293501048218,30.3,30.293501048218,30.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Sepsis-/BC+,n,270,270,270,270,270,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Sepsis-/BC+,%,30.6,30.6469920544835,30.6,30.6469920544835,30.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Sepsis-/BC-,n,307,307,307,307,307,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,Sepsis-/BC-,%,28.6,28.5581395348837,28.6,28.5581395348837,28.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Infection < last 12 months,P-value,p,0.011,0.0108577530485613,0.011,0.0108577530485613,0.011,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Overall,n,869,869,869,869,869,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Overall,%,22.5,22.5421530479896,22.5,22.5421530479896,22.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Sepsis+/BC+,n,241,241,241,241,241,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Sepsis+/BC+,%,25.5,25.5026455026455,25.5,25.5026455026455,25.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Sepsis+/BC-,n,212,212,212,212,212,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Sepsis+/BC-,%,22.2,22.2222222222222,22.2,22.2222222222222,22.2,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Sepsis-/BC+,n,201,201,201,201,201,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Sepsis-/BC+,%,22.8,22.8149829738933,22.8,22.8149829738933,22.8,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Sepsis-/BC-,n,215,215,215,215,215,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,Sepsis-/BC-,%,20.0,20,20.0,20,20.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Hospital admission < last month,P-value,p,0.032,0.031843276125227,0.032,0.031843276125227,0.032,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Overall,n,515,515,515,515,515,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Overall,%,13.4,13.3592736705577,13.4,13.3592736705577,13.4,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Sepsis+/BC+,n,112,112,112,112,112,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Sepsis+/BC+,%,11.9,11.8518518518519,11.9,11.8518518518519,11.9,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Sepsis+/BC-,n,101,101,101,101,101,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Sepsis+/BC-,%,10.6,10.5870020964361,10.6,10.5870020964361,10.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Sepsis-/BC+,n,121,121,121,121,121,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Sepsis-/BC+,%,13.7,13.7343927355278,13.7,13.7343927355278,13.7,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Sepsis-/BC-,n,181,181,181,181,181,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,Sepsis-/BC-,%,16.8,16.8372093023256,16.8,16.8372093023256,16.8,TRUE,TRUE
+3,Previous risk factors for MDRO,Venous catheter,P-value,p,0.00021,0.000212274358006659,0.00021,0.000212274358006659,0.00021,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Overall,n,509,509,509,509,509,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Overall,%,13.2,13.2036316472114,13.2,13.2036316472114,13.2,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Sepsis+/BC+,n,157,157,157,157,157,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Sepsis+/BC+,%,16.6,16.6137566137566,16.6,16.6137566137566,16.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Sepsis+/BC-,n,108,108,108,108,108,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Sepsis+/BC-,%,11.3,11.3207547169811,11.3,11.3207547169811,11.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Sepsis-/BC+,n,142,142,142,142,142,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Sepsis-/BC+,%,16.1,16.1180476730988,16.1,16.1180476730988,16.1,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Sepsis-/BC-,n,102,102,102,102,102,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,Sepsis-/BC-,%,9.5,9.48837209302326,9.5,9.48837209302326,9.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Other indwelling devices,P-value,p,<0.0001,5.18916007190037e-07,<0.0001,5.18916007190037e-07,<0.0001,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Overall,n,502,502,502,502,502,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Overall,%,13.0,13.0220492866407,13.0,13.0220492866407,13.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Sepsis+/BC+,n,138,138,138,138,138,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Sepsis+/BC+,%,14.6,14.6031746031746,14.6,14.6031746031746,14.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Sepsis+/BC-,n,114,114,114,114,114,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Sepsis+/BC-,%,11.9,11.9496855345912,11.9,11.9496855345912,11.9,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Sepsis-/BC+,n,102,102,102,102,102,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Sepsis-/BC+,%,11.6,11.577752553916,11.6,11.577752553916,11.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Sepsis-/BC-,n,148,148,148,148,148,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,Sepsis-/BC-,%,13.8,13.7674418604651,13.8,13.7674418604651,13.8,TRUE,TRUE
+3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,P-value,p,0.16,0.157433343157383,0.16,0.157433343157383,0.16,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Overall,n,529,529,529,529,529,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Overall,%,13.7,13.7224383916991,13.7,13.7224383916991,13.7,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Sepsis+/BC+,n,157,157,157,157,157,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Sepsis+/BC+,%,16.6,16.6137566137566,16.6,16.6137566137566,16.6,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Sepsis+/BC-,n,113,113,113,113,113,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Sepsis+/BC-,%,11.8,11.8448637316562,11.8,11.8448637316562,11.8,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Sepsis-/BC+,n,127,127,127,127,127,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Sepsis-/BC+,%,14.4,14.4154370034052,14.4,14.4154370034052,14.4,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Sepsis-/BC-,n,132,132,132,132,132,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,Sepsis-/BC-,%,12.3,12.2790697674419,12.3,12.2790697674419,12.3,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO infection < last 12 months,P-value,p,0.0082,0.00824379262987509,0.0082,0.00824379262987509,0.0082,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Overall,n,328,328,328,328,328,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Overall,%,8.5,8.50843060959793,8.5,8.50843060959793,8.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Sepsis+/BC+,n,111,111,111,111,111,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Sepsis+/BC+,%,11.7,11.7460317460317,11.7,11.7460317460317,11.7,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Sepsis+/BC-,n,76,76,76,76,76,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Sepsis+/BC-,%,8.0,7.9664570230608,8.0,7.9664570230608,8.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Sepsis-/BC+,n,73,73,73,73,73,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Sepsis-/BC+,%,8.3,8.28603859250851,8.3,8.28603859250851,8.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Sepsis-/BC-,n,68,68,68,68,68,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,Sepsis-/BC-,%,6.3,6.32558139534884,6.3,6.32558139534884,6.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Urinary catheter,P-value,p,0.0002,0.000193938582326629,0.0002,0.000193938582326629,0.0002,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Overall,n,278,278,278,278,278,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Overall,%,7.2,7.21141374837873,7.2,7.21141374837873,7.2,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Sepsis+/BC+,n,75,75,75,75,75,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Sepsis+/BC+,%,7.9,7.93650793650794,7.9,7.93650793650794,7.9,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Sepsis+/BC-,n,55,55,55,55,55,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Sepsis+/BC-,%,5.8,5.76519916142558,5.8,5.76519916142558,5.8,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Sepsis-/BC+,n,84,84,84,84,84,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Sepsis-/BC+,%,9.5,9.53461975028377,9.5,9.53461975028377,9.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Sepsis-/BC-,n,64,64,64,64,64,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,Sepsis-/BC-,%,6.0,5.95348837209302,6.0,5.95348837209302,6.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,P-value,p,0.004,0.00389599638462337,0.004,0.00389599638462337,0.004,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Overall,n,227,227,227,227,227,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Overall,%,5.9,5.88845654993515,5.9,5.88845654993515,5.9,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Sepsis+/BC+,n,69,69,69,69,69,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Sepsis+/BC+,%,7.3,7.3015873015873,7.3,7.3015873015873,7.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Sepsis+/BC-,n,60,60,60,60,60,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Sepsis+/BC-,%,6.3,6.28930817610063,6.3,6.28930817610063,6.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Sepsis-/BC+,n,40,40,40,40,40,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Sepsis-/BC+,%,4.5,4.54029511918275,4.5,4.54029511918275,4.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Sepsis-/BC-,n,58,58,58,58,58,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,Sepsis-/BC-,%,5.4,5.3953488372093,5.4,5.3953488372093,5.4,TRUE,TRUE
+3,Previous risk factors for MDRO,Colonisation < last 12 months,P-value,p,0.07,0.0705392095591952,0.07,0.0705392095591952,0.07,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Overall,n,196,196,196,196,196,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Overall,%,5.1,5.08430609597925,5.1,5.08430609597925,5.1,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Sepsis+/BC+,n,57,57,57,57,57,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Sepsis+/BC+,%,6.0,6.03174603174603,6.0,6.03174603174603,6.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Sepsis+/BC-,n,41,41,41,41,41,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Sepsis+/BC-,%,4.3,4.29769392033543,4.3,4.29769392033543,4.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Sepsis-/BC+,n,47,47,47,47,47,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Sepsis-/BC+,%,5.3,5.33484676503973,5.3,5.33484676503973,5.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Sepsis-/BC-,n,51,51,51,51,51,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,Sepsis-/BC-,%,4.7,4.74418604651163,4.7,4.74418604651163,4.7,TRUE,TRUE
+3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,P-value,p,0.34,0.340295846061847,0.34,0.340295846061847,0.34,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Overall,n,181,181,181,181,181,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Overall,%,4.7,4.69520103761349,4.7,4.69520103761349,4.7,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Sepsis+/BC+,n,55,55,55,55,55,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Sepsis+/BC+,%,5.8,5.82010582010582,5.8,5.82010582010582,5.8,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Sepsis+/BC-,n,45,45,45,45,45,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Sepsis+/BC-,%,4.7,4.71698113207547,4.7,4.71698113207547,4.7,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Sepsis-/BC+,n,33,33,33,33,33,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Sepsis-/BC+,%,3.7,3.74574347332577,3.7,3.74574347332577,3.7,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Sepsis-/BC-,n,48,48,48,48,48,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,Sepsis-/BC-,%,4.5,4.46511627906977,4.5,4.46511627906977,4.5,TRUE,TRUE
+3,Previous risk factors for MDRO,ICU admission < last 12 months,P-value,p,0.21,0.205664139568375,0.21,0.205664139568375,0.21,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Overall,n,227,227,227,227,227,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Overall,%,5.9,5.88845654993515,5.9,5.88845654993515,5.9,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Sepsis+/BC+,n,69,69,69,69,69,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Sepsis+/BC+,%,7.3,7.3015873015873,7.3,7.3015873015873,7.3,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Sepsis+/BC-,n,60,60,60,60,60,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Sepsis+/BC-,%,6.3,6.28930817610063,6.3,6.28930817610063,6.3,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Sepsis-/BC+,n,40,40,40,40,40,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Sepsis-/BC+,%,4.5,4.54029511918275,4.5,4.54029511918275,4.5,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Sepsis-/BC-,n,58,58,58,58,58,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,Sepsis-/BC-,%,5.4,5.3953488372093,5.4,5.3953488372093,5.4,TRUE,TRUE
+3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,P-value,p,0.071,0.0705392095591952,0.071,0.0705392095591952,0.071,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Overall,n,106,106,106,106,106,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Overall,%,2.7,2.7496757457847,2.7,2.7496757457847,2.7,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Sepsis+/BC+,n,35,35,35,35,35,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Sepsis+/BC+,%,3.7,3.7037037037037,3.7,3.7037037037037,3.7,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Sepsis+/BC-,n,24,24,24,24,24,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Sepsis+/BC-,%,2.5,2.51572327044025,2.5,2.51572327044025,2.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Sepsis-/BC+,n,24,24,24,24,24,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Sepsis-/BC+,%,2.7,2.72417707150965,2.7,2.72417707150965,2.7,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Sepsis-/BC-,n,23,23,23,23,23,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,Sepsis-/BC-,%,2.1,2.13953488372093,2.1,2.13953488372093,2.1,TRUE,TRUE
+3,Previous risk factors for MDRO,Prosthetic cardiac valve,P-value,p,0.18,0.178472228156477,0.18,0.178472228156477,0.18,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Overall,n,98,98,98,98,98,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Overall,%,2.5,2.54215304798962,2.5,2.54215304798962,2.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Sepsis+/BC+,n,22,22,22,22,22,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Sepsis+/BC+,%,2.3,2.32804232804233,2.3,2.32804232804233,2.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Sepsis+/BC-,n,29,29,29,29,29,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Sepsis+/BC-,%,3.0,3.0398322851153,3.0,3.0398322851153,3.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Sepsis-/BC+,n,19,19,19,19,19,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Sepsis-/BC+,%,2.2,2.1566401816118,2.2,2.1566401816118,2.2,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Sepsis-/BC-,n,28,28,28,28,28,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,Sepsis-/BC-,%,2.6,2.6046511627907,2.6,2.6046511627907,2.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Permanent haemodialysis,P-value,p,0.64,0.6427220393596,0.64,0.6427220393596,0.64,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Overall,n,19,19,19,19,19,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Overall,%,0.5,0.492866407263294,0.5,0.492866407263294,0.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Sepsis+/BC+,n,6,6,6,6,6,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Sepsis+/BC+,%,0.6,0.634920634920635,0.6,0.634920634920635,0.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Sepsis+/BC-,n,3,3,3,3,3,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Sepsis+/BC-,%,0.3,0.314465408805031,0.3,0.314465408805031,0.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Sepsis-/BC+,n,5,5,5,5,5,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Sepsis-/BC+,%,0.6,0.567536889897843,0.6,0.567536889897843,0.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Sepsis-/BC-,n,5,5,5,5,5,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,Sepsis-/BC-,%,0.5,0.465116279069768,0.5,0.465116279069768,0.5,TRUE,TRUE
+3,Previous risk factors for MDRO,Peritoneal dialysis,P-value,p,0.77,0.771051392105962,0.77,0.771051392105962,0.77,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Overall,n,11,11,11,11,11,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Overall,%,0.3,0.285343709468223,0.3,0.285343709468223,0.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Sepsis+/BC+,n,6,6,6,6,6,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Sepsis+/BC+,%,0.6,0.634920634920635,0.6,0.634920634920635,0.6,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Sepsis+/BC-,n,3,3,3,3,3,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Sepsis+/BC-,%,0.3,0.314465408805031,0.3,0.314465408805031,0.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Sepsis-/BC+,n,0,0,0,0,0,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Sepsis-/BC+,%,0.0,0,0.0,0,0.0,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Sepsis-/BC-,n,2,2,2,2,2,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,Sepsis-/BC-,%,0.2,0.186046511627907,0.2,0.186046511627907,0.2,TRUE,TRUE
+3,Previous risk factors for MDRO,Nasogastric tube,P-value,p,0.07,0.0725135393470148,0.07,0.0725135393470148,0.07,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Overall,n,13,13,13,13,13,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Overall,%,0.3,0.337224383916991,0.3,0.337224383916991,0.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Sepsis+/BC+,n,2,2,2,2,2,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Sepsis+/BC+,%,0.2,0.211640211640212,0.2,0.211640211640212,0.2,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Sepsis+/BC-,n,3,3,3,3,3,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Sepsis+/BC-,%,0.3,0.314465408805031,0.3,0.314465408805031,0.3,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Sepsis-/BC+,n,6,6,6,6,6,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Sepsis-/BC+,%,0.7,0.681044267877412,0.7,0.681044267877412,0.7,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Sepsis-/BC-,n,2,2,2,2,2,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,Sepsis-/BC-,%,0.2,0.186046511627907,0.2,0.186046511627907,0.2,TRUE,TRUE
+3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,P-value,p,0.23,0.232004553643375,0.23,0.232004553643375,0.23,TRUE,TRUE
+3,Site of infection,Urinary,Overall,n,1282,1282,1282,1282,1282,TRUE,TRUE
+3,Site of infection,Urinary,Overall,%,33.3,33.2555123216602,33.3,33.2555123216602,33.3,TRUE,TRUE
+3,Site of infection,Urinary,Sepsis+/BC+,n,412,412,412,412,412,TRUE,TRUE
+3,Site of infection,Urinary,Sepsis+/BC+,%,43.6,43.5978835978836,43.6,43.5978835978836,43.6,TRUE,TRUE
+3,Site of infection,Urinary,Sepsis+/BC-,n,249,249,249,249,249,TRUE,TRUE
+3,Site of infection,Urinary,Sepsis+/BC-,%,26.1,26.1006289308176,26.1,26.1006289308176,26.1,TRUE,TRUE
+3,Site of infection,Urinary,Sepsis-/BC+,n,377,377,377,377,377,TRUE,TRUE
+3,Site of infection,Urinary,Sepsis-/BC+,%,42.8,42.7922814982974,42.8,42.7922814982974,42.8,TRUE,TRUE
+3,Site of infection,Urinary,Sepsis-/BC-,n,244,244,244,244,244,TRUE,TRUE
+3,Site of infection,Urinary,Sepsis-/BC-,%,22.7,22.6976744186047,22.7,22.6976744186047,22.7,TRUE,TRUE
+3,Site of infection,Urinary,P-value,p,<0.0001,5.95735923291339e-34,<0.0001,5.95735923291339e-34,<0.0001,TRUE,TRUE
+3,Site of infection,Pulmonary,Overall,n,1148,1148,1148,1148,1148,TRUE,TRUE
+3,Site of infection,Pulmonary,Overall,%,29.8,29.7795071335927,29.8,29.7795071335927,29.8,TRUE,TRUE
+3,Site of infection,Pulmonary,Sepsis+/BC+,n,162,162,162,162,162,TRUE,TRUE
+3,Site of infection,Pulmonary,Sepsis+/BC+,%,17.1,17.1428571428571,17.1,17.1428571428571,17.1,TRUE,TRUE
+3,Site of infection,Pulmonary,Sepsis+/BC-,n,415,415,415,415,415,TRUE,TRUE
+3,Site of infection,Pulmonary,Sepsis+/BC-,%,43.5,43.5010482180294,43.5,43.5010482180294,43.5,TRUE,TRUE
+3,Site of infection,Pulmonary,Sepsis-/BC+,n,121,121,121,121,121,TRUE,TRUE
+3,Site of infection,Pulmonary,Sepsis-/BC+,%,13.7,13.7343927355278,13.7,13.7343927355278,13.7,TRUE,TRUE
+3,Site of infection,Pulmonary,Sepsis-/BC-,n,450,450,450,450,450,TRUE,TRUE
+3,Site of infection,Pulmonary,Sepsis-/BC-,%,41.9,41.8604651162791,41.9,41.8604651162791,41.9,TRUE,TRUE
+3,Site of infection,Pulmonary,P-value,p,<0.0001,1.0072681847929e-73,<0.0001,1.0072681847929e-73,<0.0001,TRUE,TRUE
+3,Site of infection,Unknown,Overall,n,436,436,436,436,436,TRUE,TRUE
+3,Site of infection,Unknown,Overall,%,11.3,11.3099870298314,11.3,11.3099870298314,11.3,TRUE,TRUE
+3,Site of infection,Unknown,Sepsis+/BC+,n,91,91,91,91,91,TRUE,TRUE
+3,Site of infection,Unknown,Sepsis+/BC+,%,9.6,9.62962962962963,9.6,9.62962962962963,9.6,TRUE,TRUE
+3,Site of infection,Unknown,Sepsis+/BC-,n,83,83,83,83,83,TRUE,TRUE
+3,Site of infection,Unknown,Sepsis+/BC-,%,8.7,8.70020964360587,8.7,8.70020964360587,8.7,TRUE,TRUE
+3,Site of infection,Unknown,Sepsis-/BC+,n,102,102,102,102,102,TRUE,TRUE
+3,Site of infection,Unknown,Sepsis-/BC+,%,11.6,11.577752553916,11.6,11.577752553916,11.6,TRUE,TRUE
+3,Site of infection,Unknown,Sepsis-/BC-,n,160,160,160,160,160,TRUE,TRUE
+3,Site of infection,Unknown,Sepsis-/BC-,%,14.9,14.8837209302326,14.9,14.8837209302326,14.9,TRUE,TRUE
+3,Site of infection,Unknown,P-value,p,<0.0001,4.26132431076572e-05,<0.0001,4.26132431076572e-05,<0.0001,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Overall,n,406,406,406,406,406,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Overall,%,10.5,10.5317769130999,10.5,10.5317769130999,10.5,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Sepsis+/BC+,n,122,122,122,122,122,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Sepsis+/BC+,%,12.9,12.9100529100529,12.9,12.9100529100529,12.9,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Sepsis+/BC-,n,110,110,110,110,110,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Sepsis+/BC-,%,11.5,11.5303983228512,11.5,11.5303983228512,11.5,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Sepsis-/BC+,n,83,83,83,83,83,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Sepsis-/BC+,%,9.4,9.4211123723042,9.4,9.4211123723042,9.4,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Sepsis-/BC-,n,91,91,91,91,91,TRUE,TRUE
+3,Site of infection,Intra-abdominal,Sepsis-/BC-,%,8.5,8.46511627906977,8.5,8.46511627906977,8.5,TRUE,TRUE
+3,Site of infection,Intra-abdominal,P-value,p,0.0053,0.00531140766827326,0.0053,0.00531140766827326,0.0053,TRUE,TRUE
+3,Site of infection,Biliary,Overall,n,190,190,190,190,190,TRUE,TRUE
+3,Site of infection,Biliary,Overall,%,4.9,4.92866407263294,4.9,4.92866407263294,4.9,TRUE,TRUE
+3,Site of infection,Biliary,Sepsis+/BC+,n,68,68,68,68,68,TRUE,TRUE
+3,Site of infection,Biliary,Sepsis+/BC+,%,7.2,7.1957671957672,7.2,7.1957671957672,7.2,TRUE,TRUE
+3,Site of infection,Biliary,Sepsis+/BC-,n,19,19,19,19,19,TRUE,TRUE
+3,Site of infection,Biliary,Sepsis+/BC-,%,2.0,1.9916142557652,2.0,1.9916142557652,2.0,TRUE,TRUE
+3,Site of infection,Biliary,Sepsis-/BC+,n,82,82,82,82,82,TRUE,TRUE
+3,Site of infection,Biliary,Sepsis-/BC+,%,9.3,9.30760499432463,9.3,9.30760499432463,9.3,TRUE,TRUE
+3,Site of infection,Biliary,Sepsis-/BC-,n,21,21,21,21,21,TRUE,TRUE
+3,Site of infection,Biliary,Sepsis-/BC-,%,2.0,1.95348837209302,2.0,1.95348837209302,2.0,TRUE,TRUE
+3,Site of infection,Biliary,P-value,p,<0.0001,3.68909809775758e-18,<0.0001,3.68909809775758e-18,<0.0001,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Overall,n,175,175,175,175,175,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Overall,%,4.5,4.53955901426719,4.5,4.53955901426719,4.5,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Sepsis+/BC+,n,33,33,33,33,33,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Sepsis+/BC+,%,3.5,3.49206349206349,3.5,3.49206349206349,3.5,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Sepsis+/BC-,n,48,48,48,48,48,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Sepsis+/BC-,%,5.0,5.0314465408805,5.0,5.0314465408805,5.0,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Sepsis-/BC+,n,37,37,37,37,37,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Sepsis-/BC+,%,4.2,4.19977298524404,4.2,4.19977298524404,4.2,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Sepsis-/BC-,n,57,57,57,57,57,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,Sepsis-/BC-,%,5.3,5.30232558139535,5.3,5.30232558139535,5.3,TRUE,TRUE
+3,Site of infection,Skin and soft tissue,P-value,p,0.20,0.203248542343824,0.20,0.203248542343824,0.20,TRUE,TRUE
+3,Site of infection,Venous catheter,Overall,n,70,70,70,70,70,TRUE,TRUE
+3,Site of infection,Venous catheter,Overall,%,1.8,1.81582360570687,1.8,1.81582360570687,1.8,TRUE,TRUE
+3,Site of infection,Venous catheter,Sepsis+/BC+,n,27,27,27,27,27,TRUE,TRUE
+3,Site of infection,Venous catheter,Sepsis+/BC+,%,2.9,2.85714285714286,2.9,2.85714285714286,2.9,TRUE,TRUE
+3,Site of infection,Venous catheter,Sepsis+/BC-,n,5,5,5,5,5,TRUE,TRUE
+3,Site of infection,Venous catheter,Sepsis+/BC-,%,0.5,0.524109014675052,0.5,0.524109014675052,0.5,TRUE,TRUE
+3,Site of infection,Venous catheter,Sepsis-/BC+,n,36,36,36,36,36,TRUE,TRUE
+3,Site of infection,Venous catheter,Sepsis-/BC+,%,4.1,4.08626560726447,4.1,4.08626560726447,4.1,TRUE,TRUE
+3,Site of infection,Venous catheter,Sepsis-/BC-,n,2,2,2,2,2,TRUE,TRUE
+3,Site of infection,Venous catheter,Sepsis-/BC-,%,0.2,0.186046511627907,0.2,0.186046511627907,0.2,TRUE,TRUE
+3,Site of infection,Venous catheter,P-value,p,<0.0001,3.87424860401369e-12,<0.0001,3.87424860401369e-12,<0.0001,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Overall,n,41,41,41,41,41,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Overall,%,1.1,1.06355382619974,1.1,1.06355382619974,1.1,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Sepsis+/BC+,n,5,5,5,5,5,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Sepsis+/BC+,%,0.5,0.529100529100529,0.5,0.529100529100529,0.5,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Sepsis+/BC-,n,8,8,8,8,8,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Sepsis+/BC-,%,0.8,0.838574423480084,0.8,0.838574423480084,0.8,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Sepsis-/BC+,n,3,3,3,3,3,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Sepsis-/BC+,%,0.3,0.340522133938706,0.3,0.340522133938706,0.3,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Sepsis-/BC-,n,25,25,25,25,25,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",Sepsis-/BC-,%,2.3,2.32558139534884,2.3,2.32558139534884,2.3,TRUE,TRUE
+3,Site of infection,"Ear, nose and throath",P-value,p,<0.0001,2.92341930043481e-05,<0.0001,2.92341930043481e-05,<0.0001,TRUE,TRUE
+3,Site of infection,Cardiovascular,Overall,n,38,38,38,38,38,TRUE,TRUE
+3,Site of infection,Cardiovascular,Overall,%,1.0,0.985732814526589,1.0,0.985732814526589,1.0,TRUE,TRUE
+3,Site of infection,Cardiovascular,Sepsis+/BC+,n,12,12,12,12,12,TRUE,TRUE
+3,Site of infection,Cardiovascular,Sepsis+/BC+,%,1.3,1.26984126984127,1.3,1.26984126984127,1.3,TRUE,TRUE
+3,Site of infection,Cardiovascular,Sepsis+/BC-,n,5,5,5,5,5,TRUE,TRUE
+3,Site of infection,Cardiovascular,Sepsis+/BC-,%,0.5,0.524109014675052,0.5,0.524109014675052,0.5,TRUE,TRUE
+3,Site of infection,Cardiovascular,Sepsis-/BC+,n,14,14,14,14,14,TRUE,TRUE
+3,Site of infection,Cardiovascular,Sepsis-/BC+,%,1.6,1.58910329171396,1.6,1.58910329171396,1.6,TRUE,TRUE
+3,Site of infection,Cardiovascular,Sepsis-/BC-,n,7,7,7,7,7,TRUE,TRUE
+3,Site of infection,Cardiovascular,Sepsis-/BC-,%,0.7,0.651162790697675,0.7,0.651162790697675,0.7,TRUE,TRUE
+3,Site of infection,Cardiovascular,P-value,p,0.061,0.0606296163321477,0.061,0.0606296163321477,0.061,TRUE,TRUE
+3,Site of infection,Osteoarticular,Overall,n,31,31,31,31,31,TRUE,TRUE
+3,Site of infection,Osteoarticular,Overall,%,0.8,0.804150453955901,0.8,0.804150453955901,0.8,TRUE,TRUE
+3,Site of infection,Osteoarticular,Sepsis+/BC+,n,4,4,4,4,4,TRUE,TRUE
+3,Site of infection,Osteoarticular,Sepsis+/BC+,%,0.4,0.423280423280423,0.4,0.423280423280423,0.4,TRUE,TRUE
+3,Site of infection,Osteoarticular,Sepsis+/BC-,n,4,4,4,4,4,TRUE,TRUE
+3,Site of infection,Osteoarticular,Sepsis+/BC-,%,0.4,0.419287211740042,0.4,0.419287211740042,0.4,TRUE,TRUE
+3,Site of infection,Osteoarticular,Sepsis-/BC+,n,18,18,18,18,18,TRUE,TRUE
+3,Site of infection,Osteoarticular,Sepsis-/BC+,%,2.0,2.04313280363224,2.0,2.04313280363224,2.0,TRUE,TRUE
+3,Site of infection,Osteoarticular,Sepsis-/BC-,n,5,5,5,5,5,TRUE,TRUE
+3,Site of infection,Osteoarticular,Sepsis-/BC-,%,0.5,0.465116279069768,0.5,0.465116279069768,0.5,TRUE,TRUE
+3,Site of infection,Osteoarticular,P-value,p,0.00007,6.54456597368634e-05,0.00007,6.54456597368634e-05,0.00007,TRUE,TRUE
+3,Site of infection,Central Nervous System,Overall,n,29,29,29,29,29,TRUE,TRUE
+3,Site of infection,Central Nervous System,Overall,%,0.8,0.752269779507134,0.8,0.752269779507134,0.8,TRUE,TRUE
+3,Site of infection,Central Nervous System,Sepsis+/BC+,n,9,9,9,9,9,TRUE,TRUE
+3,Site of infection,Central Nervous System,Sepsis+/BC+,%,1.0,0.952380952380952,1.0,0.952380952380952,1.0,TRUE,TRUE
+3,Site of infection,Central Nervous System,Sepsis+/BC-,n,6,6,6,6,6,TRUE,TRUE
+3,Site of infection,Central Nervous System,Sepsis+/BC-,%,0.6,0.628930817610063,0.6,0.628930817610063,0.6,TRUE,TRUE
+3,Site of infection,Central Nervous System,Sepsis-/BC+,n,6,6,6,6,6,TRUE,TRUE
+3,Site of infection,Central Nervous System,Sepsis-/BC+,%,0.7,0.681044267877412,0.7,0.681044267877412,0.7,TRUE,TRUE
+3,Site of infection,Central Nervous System,Sepsis-/BC-,n,8,8,8,8,8,TRUE,TRUE
+3,Site of infection,Central Nervous System,Sepsis-/BC-,%,0.7,0.744186046511628,0.7,0.744186046511628,0.7,TRUE,TRUE
+3,Site of infection,Central Nervous System,P-value,p,0.86,0.858524388149309,0.86,0.858524388149309,0.86,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Overall,n,9,9,9,9,9,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Overall,%,0.2,0.233463035019455,0.2,0.233463035019455,0.2,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Sepsis+/BC+,n,0,0,0,0,0,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Sepsis+/BC+,%,0.0,0,0.0,0,0.0,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Sepsis+/BC-,n,2,2,2,2,2,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Sepsis+/BC-,%,0.2,0.209643605870021,0.2,0.209643605870021,0.2,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Sepsis-/BC+,n,2,2,2,2,2,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Sepsis-/BC+,%,0.2,0.227014755959137,0.2,0.227014755959137,0.2,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Sepsis-/BC-,n,5,5,5,5,5,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,Sepsis-/BC-,%,0.5,0.465116279069768,0.5,0.465116279069768,0.5,TRUE,TRUE
+3,Site of infection,Obstetrics-gynaecological,P-value,p,0.19,0.194064134740676,0.19,0.194064134740676,0.19,TRUE,TRUE
+4,,Escherichia coli,Overall,n,846,846,846,846,846,TRUE,TRUE
+4,,Escherichia coli,Overall,%,42.9,42.9006085192698,42.9,42.9006085192698,42.9,TRUE,TRUE
+4,,Escherichia coli,Sepsis+/BC+,n,457,457,457,457,457,TRUE,TRUE
+4,,Escherichia coli,Sepsis+/BC+,%,44.1,44.069431051109,44.1,44.069431051109,44.1,TRUE,TRUE
+4,,Escherichia coli,Sepsis-/BC+,n,389,389,389,389,389,TRUE,TRUE
+4,,Escherichia coli,Sepsis-/BC+,%,41.6,41.6042780748663,41.6,41.6042780748663,41.6,TRUE,TRUE
+4,,Escherichia coli,P-value,p,0.27,0.269406717138702,0.27,0.269406717138702,0.27,TRUE,TRUE
+4,,Klebsiella pneumoniae,Overall,n,221,221,221,221,221,TRUE,TRUE
+4,,Klebsiella pneumoniae,Overall,%,11.2,11.2068965517241,11.2,11.2068965517241,11.2,TRUE,TRUE
+4,,Klebsiella pneumoniae,Sepsis+/BC+,n,119,119,119,119,119,TRUE,TRUE
+4,,Klebsiella pneumoniae,Sepsis+/BC+,%,11.5,11.4754098360656,11.5,11.4754098360656,11.5,TRUE,TRUE
+4,,Klebsiella pneumoniae,Sepsis-/BC+,n,102,102,102,102,102,TRUE,TRUE
+4,,Klebsiella pneumoniae,Sepsis-/BC+,%,10.9,10.9090909090909,10.9,10.9090909090909,10.9,TRUE,TRUE
+4,,Klebsiella pneumoniae,P-value,p,0.69,0.690571117225264,0.69,0.690571117225264,0.69,TRUE,TRUE
+4,,Staphylococcus aureus,Overall,n,174,174,174,174,174,TRUE,TRUE
+4,,Staphylococcus aureus,Overall,%,8.8,8.82352941176471,8.8,8.82352941176471,8.8,TRUE,TRUE
+4,,Staphylococcus aureus,Sepsis+/BC+,n,86,86,86,86,86,TRUE,TRUE
+4,,Staphylococcus aureus,Sepsis+/BC+,%,8.3,8.29315332690453,8.3,8.29315332690453,8.3,TRUE,TRUE
+4,,Staphylococcus aureus,Sepsis-/BC+,n,88,88,88,88,88,TRUE,TRUE
+4,,Staphylococcus aureus,Sepsis-/BC+,%,9.4,9.41176470588235,9.4,9.41176470588235,9.4,TRUE,TRUE
+4,,Staphylococcus aureus,P-value,p,0.38,0.381847565592361,0.38,0.381847565592361,0.38,TRUE,TRUE
+4,,Pseudomonas aeruginosa,Overall,n,90,90,90,90,90,TRUE,TRUE
+4,,Pseudomonas aeruginosa,Overall,%,4.6,4.56389452332657,4.6,4.56389452332657,4.6,TRUE,TRUE
+4,,Pseudomonas aeruginosa,Sepsis+/BC+,n,57,57,57,57,57,TRUE,TRUE
+4,,Pseudomonas aeruginosa,Sepsis+/BC+,%,5.5,5.49662487945998,5.5,5.49662487945998,5.5,TRUE,TRUE
+4,,Pseudomonas aeruginosa,Sepsis-/BC+,n,33,33,33,33,33,TRUE,TRUE
+4,,Pseudomonas aeruginosa,Sepsis-/BC+,%,3.5,3.52941176470588,3.5,3.52941176470588,3.5,TRUE,TRUE
+4,,Pseudomonas aeruginosa,P-value,p,0.04,0.0366079876244059,0.04,0.0366079876244059,0.04,TRUE,TRUE
+4,,Streptococcus pneumoniae,Overall,n,106,106,106,106,106,TRUE,TRUE
+4,,Streptococcus pneumoniae,Overall,%,5.4,5.37525354969574,5.4,5.37525354969574,5.4,TRUE,TRUE
+4,,Streptococcus pneumoniae,Sepsis+/BC+,n,63,63,63,63,63,TRUE,TRUE
+4,,Streptococcus pneumoniae,Sepsis+/BC+,%,6.1,6.07521697203472,6.1,6.07521697203472,6.1,TRUE,TRUE
+4,,Streptococcus pneumoniae,Sepsis-/BC+,n,43,43,43,43,43,TRUE,TRUE
+4,,Streptococcus pneumoniae,Sepsis-/BC+,%,4.6,4.59893048128342,4.6,4.59893048128342,4.6,TRUE,TRUE
+4,,Streptococcus pneumoniae,P-value,p,0.15,0.146646734586159,0.15,0.146646734586159,0.15,TRUE,TRUE
+4,,Other Enterobacterales,Overall,n,211,211,211,211,211,TRUE,TRUE
+4,,Other Enterobacterales,Overall,%,10.7,10.6997971602434,10.7,10.6997971602434,10.7,TRUE,TRUE
+4,,Other Enterobacterales,Sepsis+/BC+,n,119,119,119,119,119,TRUE,TRUE
+4,,Other Enterobacterales,Sepsis+/BC+,%,11.5,11.4754098360656,11.5,11.4754098360656,11.5,TRUE,TRUE
+4,,Other Enterobacterales,Sepsis-/BC+,n,92,92,92,92,92,TRUE,TRUE
+4,,Other Enterobacterales,Sepsis-/BC+,%,9.8,9.83957219251337,9.8,9.83957219251337,9.8,TRUE,TRUE
+4,,Other Enterobacterales,P-value,p,0.24,0.240611777367841,0.24,0.240611777367841,0.24,TRUE,TRUE
+4,,Other bacteria,Overall,n,324,324,324,324,324,TRUE,TRUE
+4,,Other bacteria,Overall,%,16.4,16.4300202839757,16.4,16.4300202839757,16.4,TRUE,TRUE
+4,,Other bacteria,Sepsis+/BC+,n,136,136,136,136,136,TRUE,TRUE
+4,,Other bacteria,Sepsis+/BC+,%,13.1,13.1147540983607,13.1,13.1147540983607,13.1,TRUE,TRUE
+4,,Other bacteria,Sepsis-/BC+,n,188,188,188,188,188,TRUE,TRUE
+4,,Other bacteria,Sepsis-/BC+,%,20.1,20.1069518716578,20.1,20.1069518716578,20.1,TRUE,TRUE
+4,,Other bacteria,P-value,p,<0.0001,2.86186664249667e-05,<0.0001,2.86186664249667e-05,<0.0001,TRUE,TRUE
+4,,Total isolates,Overall,n,1972,1972,1972,1972,1972,TRUE,TRUE
+4,,Total isolates,Overall,%,100.0,100,100.0,100,100.0,TRUE,TRUE
+4,,Total isolates,Sepsis+/BC+,n,1037,1037,1037,1037,1037,TRUE,TRUE
+4,,Total isolates,Sepsis+/BC+,%,100.0,100,100.0,100,100.0,TRUE,TRUE
+4,,Total isolates,Sepsis-/BC+,n,935,935,935,935,935,TRUE,TRUE
+4,,Total isolates,Sepsis-/BC+,%,100.0,100,100.0,100,100.0,TRUE,TRUE
+4,,Total patients with bacteraemia,Overall,n,1826,1826,1826,1826,1826,TRUE,TRUE
+4,,Total patients with bacteraemia,Sepsis+/BC+,n,945,945,945,945,945,TRUE,TRUE
+4,,Total patients with bacteraemia,Sepsis-/BC+,n,881,881,881,881,881,TRUE,TRUE
+5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,Overall,n,452,452,452,452,452,TRUE,TRUE
+5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,Overall,%,57.4,57.3604060913706,57.4,57.3604060913706,57.4,TRUE,TRUE
+5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,Sepsis+/BC+,n,263,263,263,263,263,TRUE,TRUE
+5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,Sepsis+/BC+,%,61.7,61.7370892018779,61.7,61.7370892018779,61.7,TRUE,TRUE
+5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,Sepsis-/BC+,n,189,189,189,189,189,TRUE,TRUE
+5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,Sepsis-/BC+,%,52.2,52.2099447513812,52.2,52.2099447513812,52.2,TRUE,TRUE
+5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,P-value,p,0.0070,0.00704052573985314,0.0070,0.00704052573985314,0.0070,TRUE,TRUE
+5,,Ciprofloxacin-resistant Gram-negative bacillus,Overall,n,318,318,318,318,318,TRUE,TRUE
+5,,Ciprofloxacin-resistant Gram-negative bacillus,Overall,%,40.4,40.3553299492386,40.4,40.3553299492386,40.4,TRUE,TRUE
+5,,Ciprofloxacin-resistant Gram-negative bacillus,Sepsis+/BC+,n,175,175,175,175,175,TRUE,TRUE
+5,,Ciprofloxacin-resistant Gram-negative bacillus,Sepsis+/BC+,%,41.1,41.0798122065728,41.1,41.0798122065728,41.1,TRUE,TRUE
+5,,Ciprofloxacin-resistant Gram-negative bacillus,Sepsis-/BC+,n,143,143,143,143,143,TRUE,TRUE
+5,,Ciprofloxacin-resistant Gram-negative bacillus,Sepsis-/BC+,%,39.5,39.5027624309392,39.5,39.5027624309392,39.5,TRUE,TRUE
+5,,Ciprofloxacin-resistant Gram-negative bacillus,P-value,p,0.65,0.652940049529159,0.65,0.652940049529159,0.65,TRUE,TRUE
+5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,Overall,n,211,211,211,211,211,TRUE,TRUE
+5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,Overall,%,26.8,26.7766497461929,26.8,26.7766497461929,26.8,TRUE,TRUE
+5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,Sepsis+/BC+,n,123,123,123,123,123,TRUE,TRUE
+5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,Sepsis+/BC+,%,28.9,28.8732394366197,28.9,28.8732394366197,28.9,TRUE,TRUE
+5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,Sepsis-/BC+,n,88,88,88,88,88,TRUE,TRUE
+5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,Sepsis-/BC+,%,24.3,24.3093922651934,24.3,24.3093922651934,24.3,TRUE,TRUE
+5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,P-value,p,0.15,0.149340880935178,0.15,0.149340880935178,0.15,TRUE,TRUE
+5,,Ceftazidime-resistant Gram-negative bacillus,Overall,n,192,192,192,192,192,TRUE,TRUE
+5,,Ceftazidime-resistant Gram-negative bacillus,Overall,%,24.4,24.3654822335025,24.4,24.3654822335025,24.4,TRUE,TRUE
+5,,Ceftazidime-resistant Gram-negative bacillus,Sepsis+/BC+,n,112,112,112,112,112,TRUE,TRUE
+5,,Ceftazidime-resistant Gram-negative bacillus,Sepsis+/BC+,%,26.3,26.2910798122066,26.3,26.2910798122066,26.3,TRUE,TRUE
+5,,Ceftazidime-resistant Gram-negative bacillus,Sepsis-/BC+,n,80,80,80,80,80,TRUE,TRUE
+5,,Ceftazidime-resistant Gram-negative bacillus,Sepsis-/BC+,%,22.1,22.0994475138122,22.1,22.0994475138122,22.1,TRUE,TRUE
+5,,Ceftazidime-resistant Gram-negative bacillus,P-value,p,0.17,0.17195779211359,0.17,0.17195779211359,0.17,TRUE,TRUE
+5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,Overall,n,175,175,175,175,175,TRUE,TRUE
+5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,Overall,%,22.2,22.2081218274112,22.2,22.2081218274112,22.2,TRUE,TRUE
+5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,Sepsis+/BC+,n,109,109,109,109,109,TRUE,TRUE
+5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,Sepsis+/BC+,%,25.6,25.5868544600939,25.6,25.5868544600939,25.6,TRUE,TRUE
+5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,Sepsis-/BC+,n,66,66,66,66,66,TRUE,TRUE
+5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,Sepsis-/BC+,%,18.2,18.232044198895,18.2,18.232044198895,18.2,TRUE,TRUE
+5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,P-value,p,0.013,0.01330891107134,0.013,0.01330891107134,0.013,TRUE,TRUE
+5,,Cefepime-resistant Gram-negative bacillus,Overall,n,171,171,171,171,171,TRUE,TRUE
+5,,Cefepime-resistant Gram-negative bacillus,Overall,%,21.7,21.7005076142132,21.7,21.7005076142132,21.7,TRUE,TRUE
+5,,Cefepime-resistant Gram-negative bacillus,Sepsis+/BC+,n,103,103,103,103,103,TRUE,TRUE
+5,,Cefepime-resistant Gram-negative bacillus,Sepsis+/BC+,%,24.2,24.1784037558685,24.2,24.1784037558685,24.2,TRUE,TRUE
+5,,Cefepime-resistant Gram-negative bacillus,Sepsis-/BC+,n,68,68,68,68,68,TRUE,TRUE
+5,,Cefepime-resistant Gram-negative bacillus,Sepsis-/BC+,%,18.8,18.7845303867403,18.8,18.7845303867403,18.8,TRUE,TRUE
+5,,Cefepime-resistant Gram-negative bacillus,P-value,p,0.067,0.0671672921971014,0.067,0.0671672921971014,0.067,TRUE,TRUE
+5,,Meropenem-resistant Gram-negative bacillus,Overall,n,11,11,11,11,11,TRUE,TRUE
+5,,Meropenem-resistant Gram-negative bacillus,Overall,%,1.4,1.39593908629442,1.4,1.39593908629442,1.4,TRUE,TRUE
+5,,Meropenem-resistant Gram-negative bacillus,Sepsis+/BC+,n,7,7,7,7,7,TRUE,TRUE
+5,,Meropenem-resistant Gram-negative bacillus,Sepsis+/BC+,%,1.6,1.64319248826291,1.6,1.64319248826291,1.6,TRUE,TRUE
+5,,Meropenem-resistant Gram-negative bacillus,Sepsis-/BC+,n,4,4,4,4,4,TRUE,TRUE
+5,,Meropenem-resistant Gram-negative bacillus,Sepsis-/BC+,%,1.1,1.10497237569061,1.1,1.10497237569061,1.1,TRUE,TRUE
+5,,Meropenem-resistant Gram-negative bacillus,P-value,p,0.52,0.521026511106103,0.52,0.521026511106103,0.52,TRUE,TRUE
+5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,Overall,n,4,4,4,4,4,TRUE,TRUE
+5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,Overall,%,0.5,0.50761421319797,0.5,0.50761421319797,0.5,TRUE,TRUE
+5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,Sepsis+/BC+,n,2,2,2,2,2,TRUE,TRUE
+5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,Sepsis+/BC+,%,0.5,0.469483568075117,0.5,0.469483568075117,0.5,TRUE,TRUE
+5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,Sepsis-/BC+,n,2,2,2,2,2,TRUE,TRUE
+5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,Sepsis-/BC+,%,0.6,0.552486187845304,0.6,0.552486187845304,0.6,TRUE,TRUE
+5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,P-value,p,0.87,0.870211229665527,0.87,0.870211229665527,0.87,TRUE,TRUE
+5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,Overall,n,4,4,4,4,4,TRUE,TRUE
+5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,Overall,%,0.5,0.50761421319797,0.5,0.50761421319797,0.5,TRUE,TRUE
+5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,Sepsis+/BC+,n,4,4,4,4,4,TRUE,TRUE
+5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,Sepsis+/BC+,%,0.9,0.938967136150235,0.9,0.938967136150235,0.9,TRUE,TRUE
+5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,Sepsis-/BC+,n,0,0,0,0,0,TRUE,TRUE
+5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,Sepsis-/BC+,%,0.0,0,0.0,0,0.0,TRUE,TRUE
+5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,P-value,p,0.065,0.0645515134319857,0.065,0.0645515134319857,0.065,TRUE,TRUE
+5,,Ampicillin- or penicillin-resistant Gram-positive coccus,Overall,n,168,168,168,168,168,TRUE,TRUE
+5,,Ampicillin- or penicillin-resistant Gram-positive coccus,Overall,%,21.3,21.3197969543147,21.3,21.3197969543147,21.3,TRUE,TRUE
+5,,Ampicillin- or penicillin-resistant Gram-positive coccus,Sepsis+/BC+,n,79,79,79,79,79,TRUE,TRUE
+5,,Ampicillin- or penicillin-resistant Gram-positive coccus,Sepsis+/BC+,%,18.5,18.5446009389671,18.5,18.5446009389671,18.5,TRUE,TRUE
+5,,Ampicillin- or penicillin-resistant Gram-positive coccus,Sepsis-/BC+,n,89,89,89,89,89,TRUE,TRUE
+5,,Ampicillin- or penicillin-resistant Gram-positive coccus,Sepsis-/BC+,%,24.6,24.585635359116,24.6,24.585635359116,24.6,TRUE,TRUE
+5,,Ampicillin- or penicillin-resistant Gram-positive coccus,P-value,p,0.039,0.0390748239943121,0.039,0.0390748239943121,0.039,TRUE,TRUE
+5,,Meticillin-resistant Gram-positive coccus,Overall,n,57,57,57,57,57,TRUE,TRUE
+5,,Meticillin-resistant Gram-positive coccus,Overall,%,7.2,7.23350253807107,7.2,7.23350253807107,7.2,TRUE,TRUE
+5,,Meticillin-resistant Gram-positive coccus,Sepsis+/BC+,n,30,30,30,30,30,TRUE,TRUE
+5,,Meticillin-resistant Gram-positive coccus,Sepsis+/BC+,%,7.0,7.04225352112676,7.0,7.04225352112676,7.0,TRUE,TRUE
+5,,Meticillin-resistant Gram-positive coccus,Sepsis-/BC+,n,27,27,27,27,27,TRUE,TRUE
+5,,Meticillin-resistant Gram-positive coccus,Sepsis-/BC+,%,7.5,7.4585635359116,7.5,7.4585635359116,7.5,TRUE,TRUE
+5,,Meticillin-resistant Gram-positive coccus,P-value,p,0.82,0.822116087844051,0.82,0.822116087844051,0.82,TRUE,TRUE
+5,,Vancomycin-resistant Gram-positive coccus,Overall,n,2,2,2,2,2,TRUE,TRUE
+5,,Vancomycin-resistant Gram-positive coccus,Overall,%,0.3,0.253807106598985,0.3,0.253807106598985,0.3,TRUE,TRUE
+5,,Vancomycin-resistant Gram-positive coccus,Sepsis+/BC+,n,2,2,2,2,2,TRUE,TRUE
+5,,Vancomycin-resistant Gram-positive coccus,Sepsis+/BC+,%,0.5,0.469483568075117,0.5,0.469483568075117,0.5,TRUE,TRUE
+5,,Vancomycin-resistant Gram-positive coccus,Sepsis-/BC+,n,0,0,0,0,0,TRUE,TRUE
+5,,Vancomycin-resistant Gram-positive coccus,Sepsis-/BC+,%,0.0,0,0.0,0,0.0,TRUE,TRUE
+5,,Vancomycin-resistant Gram-positive coccus,P-value,p,0.19,0.191784595089685,0.19,0.191784595089685,0.19,TRUE,TRUE
+5,,Total MDRO isolates,Overall,n,788,788,788,788,788,TRUE,TRUE
+5,,Total MDRO isolates,Sepsis+/BC+,n,426,426,426,426,426,TRUE,TRUE
+5,,Total MDRO isolates,Sepsis-/BC+,n,362,362,362,362,362,TRUE,TRUE
+5,,Total MDRO isolates,P-value,p,0.28,0.284647757061293,0.28,0.284647757061293,0.28,TRUE,TRUE
+5,,Total isolates,Overall,n,1972,1972,1972,1972,1972,TRUE,TRUE
+5,,Total isolates,Sepsis+/BC+,n,1037,1037,1037,1037,1037,TRUE,TRUE
+5,,Total isolates,Sepsis-/BC+,n,935,935,935,935,935,TRUE,TRUE
+5,,Total patients with bacteraemia,Overall,n,1826,1826,1826,1826,1826,TRUE,TRUE
+5,,Total patients with bacteraemia,Sepsis+/BC+,n,945,945,945,945,945,TRUE,TRUE
+5,,Total patients with bacteraemia,Sepsis-/BC+,n,881,881,881,881,881,TRUE,TRUE

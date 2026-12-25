@@ -1,0 +1,15 @@
+check,value
+isolates in the export,1972
+isolates in the specification (BC+ groups),1972
+isolates of the specification outside the BC+ groups,0
+repeated isolate_id,0
+invalid aetiology,0
+phenotype rows whose isolate_id is not in isolates.sql (ignored),0
+patients with isolates in the export,1826
+patients with isolates in the specification,1826
+patients with isolates in one source only,0
+patients with the same number of isolates,1826
+"patients with the same organisms (SNOMED codes, with multiplicity)",1797
+patients with the same aetiologies,1826
+patients with the same number of MDRO isolates,1826
+patients with the same counts of phenotypes 1 to 12,1826

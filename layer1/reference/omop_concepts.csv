@@ -1,0 +1,127 @@
+use,concept_id,concept_name,domain_id,vocabulary_id,concept_code,standard_concept
+Group: sepsis,132797,Sepsis,Condition,SNOMED,91302008,S
+Blood culture test: bacteria,3023368,Bacteria identified in Blood by Culture,Measurement,LOINC,600-7,S
+Blood culture test: fungus,3009171,Fungus identified in Blood by Culture,Measurement,LOINC,601-5,S
+Blood culture test: virus,3005074,Virus identified in Blood by Culture,Measurement,LOINC,5883-4,S
+Blood culture test: protozoa,3048173,Protozoa identified in Specimen,Measurement,LOINC,38401-6,S
+Blood culture test: organism without kingdom,3024461,Microorganism identified in Specimen by Culture,Measurement,LOINC,11475-1,S
+Blood culture: specimen of the culture,4001225,Blood specimen,Specimen,SNOMED,119297000,S
+Group: positive blood culture (value),9191,Positive,Meas Value,SNOMED,10828004,S
+Men (gender_concept_id),8507,MALE,Gender,Gender,M,S
+Symptoms: Fever,437663,Fever,Condition,SNOMED,386661006,S
+Symptoms: Cough,254761,Cough,Condition,SNOMED,49727002,S
+Symptoms: Shortness of breath,312437,Dyspnea,Condition,SNOMED,267036007,S
+Symptoms: Rib pain,4182327,Rib pain,Condition,SNOMED,297217002,S
+Symptoms: Dysuria,197684,Dysuria,Condition,SNOMED,49650001,S
+Symptoms: Pollakiuria (observation_concept_id),4012368,Increased frequency of urination,Observation,SNOMED,162116003,S
+Symptoms: Tenesmus (condition_source_concept_id; condition_concept_id 0),4149860,Tenesmus,Condition,SNOMED,267053000,
+Symptoms: Pain in the renal fossa,4012551,Renal angle pain,Condition,SNOMED,102831002,S
+Symptoms: Nausea,31967,Nausea,Condition,SNOMED,422587007,S
+Symptoms: Vomiting,441408,Vomiting,Condition,SNOMED,422400008,S
+Symptoms: Abdominal pain,200219,Abdominal pain,Condition,SNOMED,21522001,S
+Symptoms: Diarrhoea,196523,Diarrhea,Condition,SNOMED,62315008,S
+Symptoms: Skin lesions,4316083,Skin lesion,Condition,SNOMED,95324001,S
+Symptoms: Mucous membranes lesions,4077967,Lesion of mucosa,Condition,SNOMED,276320009,S
+Symptoms: Cephalalgia,378253,Headache,Condition,SNOMED,25064002,S
+Symptoms: Joint pain,77074,Pain of joint,Condition,SNOMED,57676002,S
+Signs: Tachycardia,444070,Tachycardia,Condition,SNOMED,3424008,S
+Signs: Hypoxaemia,437390,Hypoxemia,Condition,SNOMED,389087006,S
+Signs: Hypotension,317002,Low blood pressure,Condition,SNOMED,45007003,S
+Signs: Fever,4178904,Body temperature above reference range,Condition,SNOMED,50177009,S
+Signs: Tachypnoea,317376,Tachypnea,Condition,SNOMED,271823003,S
+Signs: Hypothermia,435371,Hypothermia,Condition,SNOMED,386689009,S
+Signs: Altered mental status (observation),436222,Altered mental status,Observation,SNOMED,419284004,S
+Comorbidities: History of event (observation),1340204,History of event,Observation,OMOP Extension,OMOP5165859,S
+Comorbidities: Diabetes (value),201820,Diabetes mellitus,Condition,SNOMED,73211009,S
+Comorbidities: Diabetes (value),442793,Complication due to diabetes mellitus,Condition,SNOMED,74627003,S
+Comorbidities: Neoplasia (value),443392,Malignant neoplastic disease,Condition,SNOMED,363346000,S
+Comorbidities: Neoplasia (value),432851,Metastatic malignant neoplasm,Condition,SNOMED,128462008,S
+Comorbidities: Chronic kidney disease (value),46271022,Chronic kidney disease,Condition,SNOMED,709044004,S
+Comorbidities: Congestive heart failure (value),319835,Congestive heart failure,Condition,SNOMED,42343007,S
+Comorbidities: Chronic lung disease (value),255573,Chronic obstructive pulmonary disease,Condition,SNOMED,13645005,S
+Comorbidities: Cerebrovascular disease (value),381316,Cerebrovascular accident,Condition,SNOMED,230690007,S
+Comorbidities: Peripheral vascular disease (value),321052,Peripheral vascular disease,Condition,SNOMED,400047006,S
+Comorbidities: Dementia (value),4182210,Dementia,Condition,SNOMED,52448006,S
+Comorbidities: Liver disease (value),194984,Disease of liver,Condition,SNOMED,235856003,S
+Comorbidities: Myocardial infarction (value),4329847,Myocardial infarction,Condition,SNOMED,22298006,S
+Comorbidities: Lymphoma (value),432571,Malignant lymphoma,Condition,SNOMED,118600007,S
+Comorbidities: Leukaemia (value),317510,Leukemia,Condition,SNOMED,93143009,S
+Comorbidities: Collagenopathy (value),255334,Collagen disease,Condition,SNOMED,81573002,S
+Comorbidities: Peptic ulcer (value),4027663,Peptic ulcer,Condition,SNOMED,13200003,S
+Comorbidities: AIDS (value),4267414,AIDS,Condition,SNOMED,62479008,S
+Comorbidities: Hemiplegia (value),374022,Hemiplegia,Condition,SNOMED,50582007,S
+Comorbidities: Immunosuppression (value),4242843,Immunosuppression,Condition,SNOMED,38013005,S
+Charlson index (measurement),42538860,Charlson Comorbidity Index,Measurement,SNOMED,762713009,S
+qSOFA (measurement),1616732,Quick SOFA score SOFA.quick,Measurement,LOINC,96791-9,S
+SOFA (measurement),1616852,SOFA Total Score,Measurement,LOINC,96790-1,S
+Risk factors: History of event within 1 month,1340216,History of event within 1 month,Observation,OMOP Extension,OMOP5165871,S
+Risk factors: History of event within 1 year,1340218,History of event within 1 year,Observation,OMOP Extension,OMOP5165873,S
+Risk factors: Hospital admission < last 12 months (value),8715,Hospital admission,Observation,SNOMED,32485007,S
+Risk factors: Hospital admission < last month (value),8715,Hospital admission,Observation,SNOMED,32485007,S
+Risk factors: Venous catheter (value),4214115,Catheterization of vein,Procedure,SNOMED,392230005,S
+Risk factors: Other indwelling devices (value),37204303,Insertion procedure,Procedure,SNOMED,782901001,S
+Risk factors: Ambulatory invasive procedures < last month (value),4004517,Ambulatory surgery,Procedure,SNOMED,110468005,S
+Risk factors: Urinary catheter (value),36715149,Introduction of urinary catheter,Procedure,SNOMED,720649006,S
+Risk factors: Prosthetic surgery < last 12 months (value),37204304,Implantation procedure,Procedure,SNOMED,782902008,S
+Risk factors: Non-prosthetic surgery < last 12 months (value),4301351,Surgical procedure,Procedure,SNOMED,387713003,S
+Risk factors: ICU admission < last 12 months (value),4138933,Admission to intensive care unit,Observation,SNOMED,305351004,S
+Risk factors: Prosthetic cardiac valve (value),4145884,Prosthetic replacement of heart valve,Procedure,SNOMED,307279007,S
+Risk factors: Permanent haemodialysis (value),4120120,Hemodialysis,Procedure,SNOMED,302497006,S
+Risk factors: Peritoneal dialysis (value),4324124,Peritoneal dialysis,Procedure,SNOMED,71192002,S
+Risk factors: Nasogastric tube (value),4227418,Insertion of nasogastric tube,Procedure,SNOMED,87750000,S
+Risk factors: Ventriculoperitoneal shunt (value),4188466,Ventriculoperitoneal shunt,Procedure,SNOMED,47020004,S
+Prior infection / site: syndrome code 1,4181583,Upper respiratory infection,Condition,SNOMED,54150009,S
+Prior infection / site: syndrome code 2,4175297,Lower respiratory tract infection,Condition,SNOMED,50417007,S
+Prior infection / site: syndrome code 3,4311853,Upper urinary tract infection,Condition,SNOMED,422747000,S
+Prior infection / site: syndrome code 4,4220328,Lower urinary tract infectious disease,Condition,SNOMED,4009004,S
+Prior infection / site: syndrome code 5,4028062,Infectious disease of abdomen,Condition,SNOMED,128070006,S
+Prior infection / site: syndrome code 6,3655135,Infection of biliary tract,Condition,SNOMED,846685008,S
+Prior infection / site: syndrome code 7,4029043,Infection of skin,Condition,SNOMED,108365000,S
+Prior infection / site: syndrome code 8,4181811,Infection of vascular catheter,Condition,SNOMED,429268001,S
+Prior infection / site: syndrome code 9,4193176,Musculoskeletal infective disorder,Condition,SNOMED,312154004,S
+Prior infection / site: syndrome code 10,4028265,Infectious disease of cardiovascular system,Condition,SNOMED,128402005,S
+Prior infection / site: syndrome code 11,4193988,Genital infection,Condition,SNOMED,312155003,S
+Prior infection / site: syndrome code 12,4028070,Infectious disease of central nervous system,Condition,SNOMED,128117002,S
+Prior infection / site: syndrome code 13,4327875,Infection of uncertain etiology,Condition,SNOMED,428921007,S
+Prior infection / site: syndrome code 14,4328373,Pyrexia of unknown origin,Condition,SNOMED,7520000,S
+Site of infection: status Admission diagnosis,32890,Admission diagnosis,Condition Status,Condition Status,OMOP4976960,S
+Site of infection: Pulmonary,4028389,Infectious disease of lung,Condition,SNOMED,128601007,S
+Site of infection: Intra-abdominal,4028062,Infectious disease of abdomen,Condition,SNOMED,128070006,S
+Site of infection: Biliary,3655135,Infection of biliary tract,Condition,SNOMED,846685008,S
+Site of infection: Urinary,81902,Urinary tract infectious disease,Condition,SNOMED,68566005,S
+Site of infection: Cardiovascular,4028265,Infectious disease of cardiovascular system,Condition,SNOMED,128402005,S
+Site of infection: Skin and soft tissue,4029043,Infection of skin,Condition,SNOMED,108365000,S
+Site of infection: Central Nervous System,4028070,Infectious disease of central nervous system,Condition,SNOMED,128117002,S
+Site of infection: Venous catheter,4181811,Infection of vascular catheter,Condition,SNOMED,429268001,S
+"Site of infection: Ear, nose and throath",4181583,Upper respiratory infection,Condition,SNOMED,54150009,S
+Site of infection: Osteoarticular,4193176,Musculoskeletal infective disorder,Condition,SNOMED,312154004,S
+Site of infection: Obstetrics-gynaecological,4193182,Female genital infection,Condition,SNOMED,312196000,S
+Site of infection: Unknown,432250,Infectious disease,Condition,SNOMED,40733004,S
+Colonisation: Carrier of infectious organism,4280828,Carrier of infectious organism,Observation,SNOMED,66598005,S
+"MDRO (observation; value 9191 Positive, 9189 Negative)",37017134,Multidrug-resistant bacteria,Observation,SNOMED,713351000,S
+fact_relationship link Has causative agent,44818768,Has causative agent (SNOMED),Metadata,Relationship,OMOP generated,
+Phenotype: value Resistant,45878594,Resistant,Meas Value,LOINC,LA6676-6,S
+Event field: specimen_id,1147049,specimen.specimen_id,Metadata,CDM,CDM105,S
+Event field: measurement_id,1147138,measurement.measurement_id,Metadata,CDM,CDM194,S
+Event field: observation_id,1147165,observation.observation_id,Metadata,CDM,CDM221,S
+Phenotype 1,3025242,Penicillin [Susceptibility],Measurement,LOINC,18964-7,S
+Phenotype 1,3009403,Ampicillin [Susceptibility],Measurement,LOINC,18864-9,S
+Phenotype 2,3009016,Methicillin [Susceptibility],Measurement,LOINC,18945-6,S
+Phenotype 3,3014271,Vancomycin [Susceptibility],Measurement,LOINC,19000-9,S
+Phenotype 4,3035366,Amoxicillin+Clavulanate [Susceptibility],Measurement,LOINC,18862-3,S
+Phenotype 5,3022324,Piperacillin+Tazobactam [Susceptibility],Measurement,LOINC,18970-4,S
+Phenotype 6,3025361,cefTRIAXone [Susceptibility],Measurement,LOINC,18895-3,S
+Phenotype 7,3006072,Cefepime [Susceptibility],Measurement,LOINC,18879-7,S
+Phenotype 8,3024521,cefTAZidime [Susceptibility],Measurement,LOINC,18893-8,S
+Phenotype 9,3023143,Ciprofloxacin [Susceptibility],Measurement,LOINC,18906-8,S
+Phenotype 10,3009196,Meropenem [Susceptibility],Measurement,LOINC,18943-1,S
+Phenotype 11,43533627,Ceftolozane+Tazobactam [Susceptibility],Measurement,LOINC,73602-5,S
+Phenotype 12,43533628,cefTAZidime+Avibactam [Susceptibility],Measurement,LOINC,73603-3,S
+Taxonomy root: enterobacterales,4166716,Enterobacterales,Observation,SNOMED,417937002,S
+Taxonomy root: bacteria,4249833,Domain Bacteria,Observation,SNOMED,409822003,S
+Taxonomy root: fungi,4188300,Fungi,Observation,SNOMED,414561005,S
+S4 Table: Escherichia coli,4011683,Escherichia coli,Observation,SNOMED,112283007,S
+S4 Table: Klebsiella pneumoniae,4209452,Klebsiella pneumoniae,Observation,SNOMED,56415008,S
+S4 Table: Staphylococcus aureus,4149419,Staphylococcus aureus,Observation,SNOMED,3092008,S
+S4 Table: Pseudomonas aeruginosa,4198675,Pseudomonas aeruginosa,Observation,SNOMED,52499004,S
+S4 Table: Streptococcus pneumoniae,4321152,Streptococcus pneumoniae,Observation,SNOMED,9861002,S

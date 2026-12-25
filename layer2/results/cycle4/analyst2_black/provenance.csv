@@ -1,0 +1,11 @@
+item,value
+label,analyst2_black
+specification,layer2/specifications/cycle4/analyst2_black
+md5_export,241bdd07af4bc606fa99af0f89436d8f
+cohort_persons,3855
+persons_duplicated_in_cohort,0
+persons_with_several_ages,0
+persons_with_several_charlson,0
+persons_with_several_sofa,0
+files_with_error,0
+time,2026-12-22 09:57:59

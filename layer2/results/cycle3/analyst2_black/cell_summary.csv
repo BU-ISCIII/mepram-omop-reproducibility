@@ -1,0 +1,17 @@
+mode,appendix,type,cells,same_printed,same_exact
+end_to_end,0,figure,942,596,399
+end_to_end,3,figure,810,525,340
+end_to_end,4,figure,51,33,21
+end_to_end,5,figure,81,38,38
+end_to_end,0,p,101,47,0
+end_to_end,3,p,81,44,0
+end_to_end,4,p,7,3,0
+end_to_end,5,p,13,0,0
+source_groups,0,figure,942,773,761
+source_groups,3,figure,810,702,702
+source_groups,4,figure,51,33,21
+source_groups,5,figure,81,38,38
+source_groups,0,p,101,73,68
+source_groups,3,p,81,70,68
+source_groups,4,p,7,3,0
+source_groups,5,p,13,0,0

@@ -1,0 +1,919 @@
+id,cycle,level,analyst,mode,section_group,figures,equal,pct
+white,0,White box,,end_to_end,Sociodemographic,40,40,100
+white,0,White box,,end_to_end,Symptoms,160,160,100
+white,0,White box,,end_to_end,Signs,70,70,100
+white,0,White box,,end_to_end,Comorbidities,180,180,100
+white,0,White box,,end_to_end,Severity,50,50,100
+white,0,White box,,end_to_end,MDRO risk factors,190,190,100
+white,0,White box,,end_to_end,Site of infection,120,120,100
+white,0,White box,,end_to_end,Aetiology (S4),51,51,100
+white,0,White box,,end_to_end,Resistance (S5),81,81,100
+white,0,White box,,source_groups,Sociodemographic,40,40,100
+white,0,White box,,source_groups,Symptoms,160,160,100
+white,0,White box,,source_groups,Signs,70,70,100
+white,0,White box,,source_groups,Comorbidities,180,180,100
+white,0,White box,,source_groups,Severity,50,50,100
+white,0,White box,,source_groups,MDRO risk factors,190,190,100
+white,0,White box,,source_groups,Site of infection,120,120,100
+white,0,White box,,source_groups,Aetiology (S4),51,51,100
+white,0,White box,,source_groups,Resistance (S5),81,81,100
+c1_black1,1,Black box,1,end_to_end,Sociodemographic,40,21,52.5
+c1_black1,1,Black box,1,end_to_end,Symptoms,160,122,76.2
+c1_black1,1,Black box,1,end_to_end,Signs,70,43,61.4
+c1_black1,1,Black box,1,end_to_end,Comorbidities,180,141,78.3
+c1_black1,1,Black box,1,end_to_end,Severity,50,31,62
+c1_black1,1,Black box,1,end_to_end,MDRO risk factors,190,101,53.2
+c1_black1,1,Black box,1,end_to_end,Site of infection,120,100,83.3
+c1_black1,1,Black box,1,end_to_end,Aetiology (S4),51,33,64.7
+c1_black1,1,Black box,1,end_to_end,Resistance (S5),81,75,92.6
+c1_black1,1,Black box,1,source_groups,Sociodemographic,40,40,100
+c1_black1,1,Black box,1,source_groups,Symptoms,160,160,100
+c1_black1,1,Black box,1,source_groups,Signs,70,70,100
+c1_black1,1,Black box,1,source_groups,Comorbidities,180,170,94.4
+c1_black1,1,Black box,1,source_groups,Severity,50,50,100
+c1_black1,1,Black box,1,source_groups,MDRO risk factors,190,118,62.1
+c1_black1,1,Black box,1,source_groups,Site of infection,120,120,100
+c1_black1,1,Black box,1,source_groups,Aetiology (S4),51,33,64.7
+c1_black1,1,Black box,1,source_groups,Resistance (S5),81,75,92.6
+c1_black2,1,Black box,2,end_to_end,Sociodemographic,40,40,100
+c1_black2,1,Black box,2,end_to_end,Symptoms,160,150,93.8
+c1_black2,1,Black box,2,end_to_end,Signs,70,70,100
+c1_black2,1,Black box,2,end_to_end,Comorbidities,180,180,100
+c1_black2,1,Black box,2,end_to_end,Severity,50,50,100
+c1_black2,1,Black box,2,end_to_end,MDRO risk factors,190,148,77.9
+c1_black2,1,Black box,2,end_to_end,Site of infection,120,100,83.3
+c1_black2,1,Black box,2,end_to_end,Aetiology (S4),51,51,100
+c1_black2,1,Black box,2,end_to_end,Resistance (S5),81,81,100
+c1_black2,1,Black box,2,source_groups,Sociodemographic,40,40,100
+c1_black2,1,Black box,2,source_groups,Symptoms,160,150,93.8
+c1_black2,1,Black box,2,source_groups,Signs,70,70,100
+c1_black2,1,Black box,2,source_groups,Comorbidities,180,180,100
+c1_black2,1,Black box,2,source_groups,Severity,50,50,100
+c1_black2,1,Black box,2,source_groups,MDRO risk factors,190,148,77.9
+c1_black2,1,Black box,2,source_groups,Site of infection,120,100,83.3
+c1_black2,1,Black box,2,source_groups,Aetiology (S4),51,51,100
+c1_black2,1,Black box,2,source_groups,Resistance (S5),81,81,100
+c1_black3,1,Black box,3,end_to_end,Sociodemographic,40,40,100
+c1_black3,1,Black box,3,end_to_end,Symptoms,160,160,100
+c1_black3,1,Black box,3,end_to_end,Signs,70,70,100
+c1_black3,1,Black box,3,end_to_end,Comorbidities,180,180,100
+c1_black3,1,Black box,3,end_to_end,Severity,50,50,100
+c1_black3,1,Black box,3,end_to_end,MDRO risk factors,190,154,81.1
+c1_black3,1,Black box,3,end_to_end,Site of infection,120,92,76.7
+c1_black3,1,Black box,3,end_to_end,Aetiology (S4),51,9,17.6
+c1_black3,1,Black box,3,end_to_end,Resistance (S5),81,8,9.9
+c1_black3,1,Black box,3,source_groups,Sociodemographic,40,40,100
+c1_black3,1,Black box,3,source_groups,Symptoms,160,160,100
+c1_black3,1,Black box,3,source_groups,Signs,70,70,100
+c1_black3,1,Black box,3,source_groups,Comorbidities,180,180,100
+c1_black3,1,Black box,3,source_groups,Severity,50,50,100
+c1_black3,1,Black box,3,source_groups,MDRO risk factors,190,154,81.1
+c1_black3,1,Black box,3,source_groups,Site of infection,120,92,76.7
+c1_black3,1,Black box,3,source_groups,Aetiology (S4),51,9,17.6
+c1_black3,1,Black box,3,source_groups,Resistance (S5),81,8,9.9
+c1_vote,1,Vote,,end_to_end,Sociodemographic,40,40,100
+c1_vote,1,Vote,,end_to_end,Symptoms,160,160,100
+c1_vote,1,Vote,,end_to_end,Signs,70,70,100
+c1_vote,1,Vote,,end_to_end,Comorbidities,180,180,100
+c1_vote,1,Vote,,end_to_end,Severity,50,50,100
+c1_vote,1,Vote,,end_to_end,MDRO risk factors,190,165,86.8
+c1_vote,1,Vote,,end_to_end,Site of infection,120,110,91.7
+c1_vote,1,Vote,,end_to_end,Aetiology (S4),51,51,100
+c1_vote,1,Vote,,end_to_end,Resistance (S5),81,81,100
+c1_vote,1,Vote,,source_groups,Sociodemographic,40,40,100
+c1_vote,1,Vote,,source_groups,Symptoms,160,160,100
+c1_vote,1,Vote,,source_groups,Signs,70,70,100
+c1_vote,1,Vote,,source_groups,Comorbidities,180,180,100
+c1_vote,1,Vote,,source_groups,Severity,50,50,100
+c1_vote,1,Vote,,source_groups,MDRO risk factors,190,165,86.8
+c1_vote,1,Vote,,source_groups,Site of infection,120,110,91.7
+c1_vote,1,Vote,,source_groups,Aetiology (S4),51,51,100
+c1_vote,1,Vote,,source_groups,Resistance (S5),81,81,100
+c2_black1,2,Black box,1,end_to_end,Sociodemographic,40,40,100
+c2_black1,2,Black box,1,end_to_end,Symptoms,160,150,93.8
+c2_black1,2,Black box,1,end_to_end,Signs,70,70,100
+c2_black1,2,Black box,1,end_to_end,Comorbidities,180,170,94.4
+c2_black1,2,Black box,1,end_to_end,Severity,50,50,100
+c2_black1,2,Black box,1,end_to_end,MDRO risk factors,190,182,95.8
+c2_black1,2,Black box,1,end_to_end,Site of infection,120,111,92.5
+c2_black1,2,Black box,1,end_to_end,Aetiology (S4),51,51,100
+c2_black1,2,Black box,1,end_to_end,Resistance (S5),81,81,100
+c2_black1,2,Black box,1,source_groups,Sociodemographic,40,40,100
+c2_black1,2,Black box,1,source_groups,Symptoms,160,150,93.8
+c2_black1,2,Black box,1,source_groups,Signs,70,70,100
+c2_black1,2,Black box,1,source_groups,Comorbidities,180,170,94.4
+c2_black1,2,Black box,1,source_groups,Severity,50,50,100
+c2_black1,2,Black box,1,source_groups,MDRO risk factors,190,182,95.8
+c2_black1,2,Black box,1,source_groups,Site of infection,120,111,92.5
+c2_black1,2,Black box,1,source_groups,Aetiology (S4),51,51,100
+c2_black1,2,Black box,1,source_groups,Resistance (S5),81,81,100
+c2_black2,2,Black box,2,end_to_end,Sociodemographic,40,40,100
+c2_black2,2,Black box,2,end_to_end,Symptoms,160,160,100
+c2_black2,2,Black box,2,end_to_end,Signs,70,70,100
+c2_black2,2,Black box,2,end_to_end,Comorbidities,180,170,94.4
+c2_black2,2,Black box,2,end_to_end,Severity,50,50,100
+c2_black2,2,Black box,2,end_to_end,MDRO risk factors,190,157,82.6
+c2_black2,2,Black box,2,end_to_end,Site of infection,120,120,100
+c2_black2,2,Black box,2,end_to_end,Aetiology (S4),51,51,100
+c2_black2,2,Black box,2,end_to_end,Resistance (S5),81,81,100
+c2_black2,2,Black box,2,source_groups,Sociodemographic,40,40,100
+c2_black2,2,Black box,2,source_groups,Symptoms,160,160,100
+c2_black2,2,Black box,2,source_groups,Signs,70,70,100
+c2_black2,2,Black box,2,source_groups,Comorbidities,180,170,94.4
+c2_black2,2,Black box,2,source_groups,Severity,50,50,100
+c2_black2,2,Black box,2,source_groups,MDRO risk factors,190,157,82.6
+c2_black2,2,Black box,2,source_groups,Site of infection,120,120,100
+c2_black2,2,Black box,2,source_groups,Aetiology (S4),51,51,100
+c2_black2,2,Black box,2,source_groups,Resistance (S5),81,81,100
+c2_black3,2,Black box,3,end_to_end,Sociodemographic,40,21,52.5
+c2_black3,2,Black box,3,end_to_end,Symptoms,160,122,76.2
+c2_black3,2,Black box,3,end_to_end,Signs,70,43,61.4
+c2_black3,2,Black box,3,end_to_end,Comorbidities,180,147,81.7
+c2_black3,2,Black box,3,end_to_end,Severity,50,31,62
+c2_black3,2,Black box,3,end_to_end,MDRO risk factors,190,107,56.3
+c2_black3,2,Black box,3,end_to_end,Site of infection,120,83,69.2
+c2_black3,2,Black box,3,end_to_end,Aetiology (S4),51,33,64.7
+c2_black3,2,Black box,3,end_to_end,Resistance (S5),81,75,92.6
+c2_black3,2,Black box,3,source_groups,Sociodemographic,40,40,100
+c2_black3,2,Black box,3,source_groups,Symptoms,160,160,100
+c2_black3,2,Black box,3,source_groups,Signs,70,70,100
+c2_black3,2,Black box,3,source_groups,Comorbidities,180,180,100
+c2_black3,2,Black box,3,source_groups,Severity,50,50,100
+c2_black3,2,Black box,3,source_groups,MDRO risk factors,190,140,73.7
+c2_black3,2,Black box,3,source_groups,Site of infection,120,100,83.3
+c2_black3,2,Black box,3,source_groups,Aetiology (S4),51,33,64.7
+c2_black3,2,Black box,3,source_groups,Resistance (S5),81,75,92.6
+c2_vote,2,Vote,,end_to_end,Sociodemographic,40,40,100
+c2_vote,2,Vote,,end_to_end,Symptoms,160,160,100
+c2_vote,2,Vote,,end_to_end,Signs,70,70,100
+c2_vote,2,Vote,,end_to_end,Comorbidities,180,170,94.4
+c2_vote,2,Vote,,end_to_end,Severity,50,50,100
+c2_vote,2,Vote,,end_to_end,MDRO risk factors,190,164,86.3
+c2_vote,2,Vote,,end_to_end,Site of infection,120,120,100
+c2_vote,2,Vote,,end_to_end,Aetiology (S4),51,51,100
+c2_vote,2,Vote,,end_to_end,Resistance (S5),81,81,100
+c2_vote,2,Vote,,source_groups,Sociodemographic,40,40,100
+c2_vote,2,Vote,,source_groups,Symptoms,160,160,100
+c2_vote,2,Vote,,source_groups,Signs,70,70,100
+c2_vote,2,Vote,,source_groups,Comorbidities,180,170,94.4
+c2_vote,2,Vote,,source_groups,Severity,50,50,100
+c2_vote,2,Vote,,source_groups,MDRO risk factors,190,164,86.3
+c2_vote,2,Vote,,source_groups,Site of infection,120,120,100
+c2_vote,2,Vote,,source_groups,Aetiology (S4),51,51,100
+c2_vote,2,Vote,,source_groups,Resistance (S5),81,81,100
+c3_black1,3,Black box,1,end_to_end,Sociodemographic,40,40,100
+c3_black1,3,Black box,1,end_to_end,Symptoms,160,160,100
+c3_black1,3,Black box,1,end_to_end,Signs,70,70,100
+c3_black1,3,Black box,1,end_to_end,Comorbidities,180,170,94.4
+c3_black1,3,Black box,1,end_to_end,Severity,50,50,100
+c3_black1,3,Black box,1,end_to_end,MDRO risk factors,190,86,45.3
+c3_black1,3,Black box,1,end_to_end,Site of infection,120,117,97.5
+c3_black1,3,Black box,1,end_to_end,Aetiology (S4),51,51,100
+c3_black1,3,Black box,1,end_to_end,Resistance (S5),81,81,100
+c3_black1,3,Black box,1,source_groups,Sociodemographic,40,40,100
+c3_black1,3,Black box,1,source_groups,Symptoms,160,160,100
+c3_black1,3,Black box,1,source_groups,Signs,70,70,100
+c3_black1,3,Black box,1,source_groups,Comorbidities,180,170,94.4
+c3_black1,3,Black box,1,source_groups,Severity,50,50,100
+c3_black1,3,Black box,1,source_groups,MDRO risk factors,190,86,45.3
+c3_black1,3,Black box,1,source_groups,Site of infection,120,117,97.5
+c3_black1,3,Black box,1,source_groups,Aetiology (S4),51,51,100
+c3_black1,3,Black box,1,source_groups,Resistance (S5),81,81,100
+c3_black2,3,Black box,2,end_to_end,Sociodemographic,40,21,52.5
+c3_black2,3,Black box,2,end_to_end,Symptoms,160,122,76.2
+c3_black2,3,Black box,2,end_to_end,Signs,70,43,61.4
+c3_black2,3,Black box,2,end_to_end,Comorbidities,180,147,81.7
+c3_black2,3,Black box,2,end_to_end,Severity,50,31,62
+c3_black2,3,Black box,2,end_to_end,MDRO risk factors,190,78,41.1
+c3_black2,3,Black box,2,end_to_end,Site of infection,120,83,69.2
+c3_black2,3,Black box,2,end_to_end,Aetiology (S4),51,33,64.7
+c3_black2,3,Black box,2,end_to_end,Resistance (S5),81,38,46.9
+c3_black2,3,Black box,2,source_groups,Sociodemographic,40,40,100
+c3_black2,3,Black box,2,source_groups,Symptoms,160,160,100
+c3_black2,3,Black box,2,source_groups,Signs,70,70,100
+c3_black2,3,Black box,2,source_groups,Comorbidities,180,180,100
+c3_black2,3,Black box,2,source_groups,Severity,50,50,100
+c3_black2,3,Black box,2,source_groups,MDRO risk factors,190,102,53.7
+c3_black2,3,Black box,2,source_groups,Site of infection,120,100,83.3
+c3_black2,3,Black box,2,source_groups,Aetiology (S4),51,33,64.7
+c3_black2,3,Black box,2,source_groups,Resistance (S5),81,38,46.9
+c3_black3,3,Black box,3,end_to_end,Sociodemographic,40,40,100
+c3_black3,3,Black box,3,end_to_end,Symptoms,160,150,93.8
+c3_black3,3,Black box,3,end_to_end,Signs,70,70,100
+c3_black3,3,Black box,3,end_to_end,Comorbidities,180,160,88.9
+c3_black3,3,Black box,3,end_to_end,Severity,50,50,100
+c3_black3,3,Black box,3,end_to_end,MDRO risk factors,190,140,73.7
+c3_black3,3,Black box,3,end_to_end,Site of infection,120,110,91.7
+c3_black3,3,Black box,3,end_to_end,Aetiology (S4),51,51,100
+c3_black3,3,Black box,3,end_to_end,Resistance (S5),81,81,100
+c3_black3,3,Black box,3,source_groups,Sociodemographic,40,40,100
+c3_black3,3,Black box,3,source_groups,Symptoms,160,150,93.8
+c3_black3,3,Black box,3,source_groups,Signs,70,70,100
+c3_black3,3,Black box,3,source_groups,Comorbidities,180,160,88.9
+c3_black3,3,Black box,3,source_groups,Severity,50,50,100
+c3_black3,3,Black box,3,source_groups,MDRO risk factors,190,140,73.7
+c3_black3,3,Black box,3,source_groups,Site of infection,120,110,91.7
+c3_black3,3,Black box,3,source_groups,Aetiology (S4),51,51,100
+c3_black3,3,Black box,3,source_groups,Resistance (S5),81,81,100
+c3_vote,3,Vote,,end_to_end,Sociodemographic,40,40,100
+c3_vote,3,Vote,,end_to_end,Symptoms,160,160,100
+c3_vote,3,Vote,,end_to_end,Signs,70,70,100
+c3_vote,3,Vote,,end_to_end,Comorbidities,180,170,94.4
+c3_vote,3,Vote,,end_to_end,Severity,50,50,100
+c3_vote,3,Vote,,end_to_end,MDRO risk factors,190,110,57.9
+c3_vote,3,Vote,,end_to_end,Site of infection,120,110,91.7
+c3_vote,3,Vote,,end_to_end,Aetiology (S4),51,51,100
+c3_vote,3,Vote,,end_to_end,Resistance (S5),81,81,100
+c3_vote,3,Vote,,source_groups,Sociodemographic,40,40,100
+c3_vote,3,Vote,,source_groups,Symptoms,160,160,100
+c3_vote,3,Vote,,source_groups,Signs,70,70,100
+c3_vote,3,Vote,,source_groups,Comorbidities,180,170,94.4
+c3_vote,3,Vote,,source_groups,Severity,50,50,100
+c3_vote,3,Vote,,source_groups,MDRO risk factors,190,110,57.9
+c3_vote,3,Vote,,source_groups,Site of infection,120,110,91.7
+c3_vote,3,Vote,,source_groups,Aetiology (S4),51,51,100
+c3_vote,3,Vote,,source_groups,Resistance (S5),81,81,100
+c4_black1,4,Black box,1,end_to_end,Sociodemographic,40,40,100
+c4_black1,4,Black box,1,end_to_end,Symptoms,160,150,93.8
+c4_black1,4,Black box,1,end_to_end,Signs,70,70,100
+c4_black1,4,Black box,1,end_to_end,Comorbidities,180,170,94.4
+c4_black1,4,Black box,1,end_to_end,Severity,50,50,100
+c4_black1,4,Black box,1,end_to_end,MDRO risk factors,190,110,57.9
+c4_black1,4,Black box,1,end_to_end,Site of infection,120,92,76.7
+c4_black1,4,Black box,1,end_to_end,Aetiology (S4),51,51,100
+c4_black1,4,Black box,1,end_to_end,Resistance (S5),81,81,100
+c4_black1,4,Black box,1,source_groups,Sociodemographic,40,40,100
+c4_black1,4,Black box,1,source_groups,Symptoms,160,150,93.8
+c4_black1,4,Black box,1,source_groups,Signs,70,70,100
+c4_black1,4,Black box,1,source_groups,Comorbidities,180,170,94.4
+c4_black1,4,Black box,1,source_groups,Severity,50,50,100
+c4_black1,4,Black box,1,source_groups,MDRO risk factors,190,110,57.9
+c4_black1,4,Black box,1,source_groups,Site of infection,120,92,76.7
+c4_black1,4,Black box,1,source_groups,Aetiology (S4),51,51,100
+c4_black1,4,Black box,1,source_groups,Resistance (S5),81,81,100
+c4_black2,4,Black box,2,end_to_end,Sociodemographic,40,21,52.5
+c4_black2,4,Black box,2,end_to_end,Symptoms,160,122,76.2
+c4_black2,4,Black box,2,end_to_end,Signs,70,43,61.4
+c4_black2,4,Black box,2,end_to_end,Comorbidities,180,141,78.3
+c4_black2,4,Black box,2,end_to_end,Severity,50,31,62
+c4_black2,4,Black box,2,end_to_end,MDRO risk factors,190,121,63.7
+c4_black2,4,Black box,2,end_to_end,Site of infection,120,90,75
+c4_black2,4,Black box,2,end_to_end,Aetiology (S4),51,3,5.9
+c4_black2,4,Black box,2,end_to_end,Resistance (S5),81,2,2.5
+c4_black2,4,Black box,2,source_groups,Sociodemographic,40,40,100
+c4_black2,4,Black box,2,source_groups,Symptoms,160,160,100
+c4_black2,4,Black box,2,source_groups,Signs,70,70,100
+c4_black2,4,Black box,2,source_groups,Comorbidities,180,170,94.4
+c4_black2,4,Black box,2,source_groups,Severity,50,50,100
+c4_black2,4,Black box,2,source_groups,MDRO risk factors,190,158,83.2
+c4_black2,4,Black box,2,source_groups,Site of infection,120,110,91.7
+c4_black2,4,Black box,2,source_groups,Aetiology (S4),51,3,5.9
+c4_black2,4,Black box,2,source_groups,Resistance (S5),81,2,2.5
+c4_black3,4,Black box,3,end_to_end,Sociodemographic,40,18,45
+c4_black3,4,Black box,3,end_to_end,Symptoms,160,101,63.1
+c4_black3,4,Black box,3,end_to_end,Signs,70,44,62.9
+c4_black3,4,Black box,3,end_to_end,Comorbidities,180,113,62.8
+c4_black3,4,Black box,3,end_to_end,Severity,50,37,74
+c4_black3,4,Black box,3,end_to_end,MDRO risk factors,190,133,70
+c4_black3,4,Black box,3,end_to_end,Site of infection,120,83,69.2
+c4_black3,4,Black box,3,end_to_end,Aetiology (S4),51,26,51
+c4_black3,4,Black box,3,end_to_end,Resistance (S5),81,5,6.2
+c4_black3,4,Black box,3,source_groups,Sociodemographic,40,40,100
+c4_black3,4,Black box,3,source_groups,Symptoms,160,150,93.8
+c4_black3,4,Black box,3,source_groups,Signs,70,70,100
+c4_black3,4,Black box,3,source_groups,Comorbidities,180,170,94.4
+c4_black3,4,Black box,3,source_groups,Severity,50,50,100
+c4_black3,4,Black box,3,source_groups,MDRO risk factors,190,184,96.8
+c4_black3,4,Black box,3,source_groups,Site of infection,120,102,85
+c4_black3,4,Black box,3,source_groups,Aetiology (S4),51,26,51
+c4_black3,4,Black box,3,source_groups,Resistance (S5),81,5,6.2
+c4_vote,4,Vote,,end_to_end,Sociodemographic,40,31,77.5
+c4_vote,4,Vote,,end_to_end,Symptoms,160,148,92.5
+c4_vote,4,Vote,,end_to_end,Signs,70,58,82.9
+c4_vote,4,Vote,,end_to_end,Comorbidities,180,161,89.4
+c4_vote,4,Vote,,end_to_end,Severity,50,45,90
+c4_vote,4,Vote,,end_to_end,MDRO risk factors,190,174,91.6
+c4_vote,4,Vote,,end_to_end,Site of infection,120,97,80.8
+c4_vote,4,Vote,,end_to_end,Aetiology (S4),51,31,60.8
+c4_vote,4,Vote,,end_to_end,Resistance (S5),81,7,8.6
+c4_vote,4,Vote,,source_groups,Sociodemographic,40,40,100
+c4_vote,4,Vote,,source_groups,Symptoms,160,160,100
+c4_vote,4,Vote,,source_groups,Signs,70,70,100
+c4_vote,4,Vote,,source_groups,Comorbidities,180,170,94.4
+c4_vote,4,Vote,,source_groups,Severity,50,50,100
+c4_vote,4,Vote,,source_groups,MDRO risk factors,190,184,96.8
+c4_vote,4,Vote,,source_groups,Site of infection,120,102,85
+c4_vote,4,Vote,,source_groups,Aetiology (S4),51,31,60.8
+c4_vote,4,Vote,,source_groups,Resistance (S5),81,7,8.6
+c5_black1,5,Black box,1,end_to_end,Sociodemographic,40,40,100
+c5_black1,5,Black box,1,end_to_end,Symptoms,160,160,100
+c5_black1,5,Black box,1,end_to_end,Signs,70,70,100
+c5_black1,5,Black box,1,end_to_end,Comorbidities,180,170,94.4
+c5_black1,5,Black box,1,end_to_end,Severity,50,50,100
+c5_black1,5,Black box,1,end_to_end,MDRO risk factors,190,127,66.8
+c5_black1,5,Black box,1,end_to_end,Site of infection,120,100,83.3
+c5_black1,5,Black box,1,end_to_end,Aetiology (S4),51,51,100
+c5_black1,5,Black box,1,end_to_end,Resistance (S5),81,81,100
+c5_black1,5,Black box,1,source_groups,Sociodemographic,40,40,100
+c5_black1,5,Black box,1,source_groups,Symptoms,160,160,100
+c5_black1,5,Black box,1,source_groups,Signs,70,70,100
+c5_black1,5,Black box,1,source_groups,Comorbidities,180,170,94.4
+c5_black1,5,Black box,1,source_groups,Severity,50,50,100
+c5_black1,5,Black box,1,source_groups,MDRO risk factors,190,127,66.8
+c5_black1,5,Black box,1,source_groups,Site of infection,120,100,83.3
+c5_black1,5,Black box,1,source_groups,Aetiology (S4),51,51,100
+c5_black1,5,Black box,1,source_groups,Resistance (S5),81,81,100
+c5_black2,5,Black box,2,end_to_end,Sociodemographic,40,40,100
+c5_black2,5,Black box,2,end_to_end,Symptoms,160,160,100
+c5_black2,5,Black box,2,end_to_end,Signs,70,50,71.4
+c5_black2,5,Black box,2,end_to_end,Comorbidities,180,170,94.4
+c5_black2,5,Black box,2,end_to_end,Severity,50,50,100
+c5_black2,5,Black box,2,end_to_end,MDRO risk factors,190,74,38.9
+c5_black2,5,Black box,2,end_to_end,Site of infection,120,120,100
+c5_black2,5,Black box,2,end_to_end,Aetiology (S4),51,9,17.6
+c5_black2,5,Black box,2,end_to_end,Resistance (S5),81,8,9.9
+c5_black2,5,Black box,2,source_groups,Sociodemographic,40,40,100
+c5_black2,5,Black box,2,source_groups,Symptoms,160,160,100
+c5_black2,5,Black box,2,source_groups,Signs,70,50,71.4
+c5_black2,5,Black box,2,source_groups,Comorbidities,180,170,94.4
+c5_black2,5,Black box,2,source_groups,Severity,50,50,100
+c5_black2,5,Black box,2,source_groups,MDRO risk factors,190,74,38.9
+c5_black2,5,Black box,2,source_groups,Site of infection,120,120,100
+c5_black2,5,Black box,2,source_groups,Aetiology (S4),51,9,17.6
+c5_black2,5,Black box,2,source_groups,Resistance (S5),81,8,9.9
+c5_black3,5,Black box,3,end_to_end,Sociodemographic,40,18,45
+c5_black3,5,Black box,3,end_to_end,Symptoms,160,111,69.4
+c5_black3,5,Black box,3,end_to_end,Signs,70,44,62.9
+c5_black3,5,Black box,3,end_to_end,Comorbidities,180,119,66.1
+c5_black3,5,Black box,3,end_to_end,Severity,50,37,74
+c5_black3,5,Black box,3,end_to_end,MDRO risk factors,190,92,48.4
+c5_black3,5,Black box,3,end_to_end,Site of infection,120,82,68.3
+c5_black3,5,Black box,3,end_to_end,Aetiology (S4),51,26,51
+c5_black3,5,Black box,3,end_to_end,Resistance (S5),81,43,53.1
+c5_black3,5,Black box,3,source_groups,Sociodemographic,40,40,100
+c5_black3,5,Black box,3,source_groups,Symptoms,160,160,100
+c5_black3,5,Black box,3,source_groups,Signs,70,70,100
+c5_black3,5,Black box,3,source_groups,Comorbidities,180,180,100
+c5_black3,5,Black box,3,source_groups,Severity,50,50,100
+c5_black3,5,Black box,3,source_groups,MDRO risk factors,190,122,64.2
+c5_black3,5,Black box,3,source_groups,Site of infection,120,99,82.5
+c5_black3,5,Black box,3,source_groups,Aetiology (S4),51,26,51
+c5_black3,5,Black box,3,source_groups,Resistance (S5),81,43,53.1
+c5_vote,5,Vote,,end_to_end,Sociodemographic,40,40,100
+c5_vote,5,Vote,,end_to_end,Symptoms,160,160,100
+c5_vote,5,Vote,,end_to_end,Signs,70,70,100
+c5_vote,5,Vote,,end_to_end,Comorbidities,180,170,94.4
+c5_vote,5,Vote,,end_to_end,Severity,50,50,100
+c5_vote,5,Vote,,end_to_end,MDRO risk factors,190,178,93.7
+c5_vote,5,Vote,,end_to_end,Site of infection,120,110,91.7
+c5_vote,5,Vote,,end_to_end,Aetiology (S4),51,33,64.7
+c5_vote,5,Vote,,end_to_end,Resistance (S5),81,45,55.6
+c5_vote,5,Vote,,source_groups,Sociodemographic,40,40,100
+c5_vote,5,Vote,,source_groups,Symptoms,160,160,100
+c5_vote,5,Vote,,source_groups,Signs,70,70,100
+c5_vote,5,Vote,,source_groups,Comorbidities,180,170,94.4
+c5_vote,5,Vote,,source_groups,Severity,50,50,100
+c5_vote,5,Vote,,source_groups,MDRO risk factors,190,178,93.7
+c5_vote,5,Vote,,source_groups,Site of infection,120,110,91.7
+c5_vote,5,Vote,,source_groups,Aetiology (S4),51,33,64.7
+c5_vote,5,Vote,,source_groups,Resistance (S5),81,45,55.6
+c1_grey1_1,1,Grey box 1,1,end_to_end,Sociodemographic,40,40,100
+c1_grey1_1,1,Grey box 1,1,end_to_end,Symptoms,160,160,100
+c1_grey1_1,1,Grey box 1,1,end_to_end,Signs,70,70,100
+c1_grey1_1,1,Grey box 1,1,end_to_end,Comorbidities,180,180,100
+c1_grey1_1,1,Grey box 1,1,end_to_end,Severity,50,50,100
+c1_grey1_1,1,Grey box 1,1,end_to_end,MDRO risk factors,190,190,100
+c1_grey1_1,1,Grey box 1,1,end_to_end,Site of infection,120,120,100
+c1_grey1_1,1,Grey box 1,1,end_to_end,Aetiology (S4),51,51,100
+c1_grey1_1,1,Grey box 1,1,end_to_end,Resistance (S5),81,81,100
+c1_grey1_1,1,Grey box 1,1,source_groups,Sociodemographic,40,40,100
+c1_grey1_1,1,Grey box 1,1,source_groups,Symptoms,160,160,100
+c1_grey1_1,1,Grey box 1,1,source_groups,Signs,70,70,100
+c1_grey1_1,1,Grey box 1,1,source_groups,Comorbidities,180,180,100
+c1_grey1_1,1,Grey box 1,1,source_groups,Severity,50,50,100
+c1_grey1_1,1,Grey box 1,1,source_groups,MDRO risk factors,190,190,100
+c1_grey1_1,1,Grey box 1,1,source_groups,Site of infection,120,120,100
+c1_grey1_1,1,Grey box 1,1,source_groups,Aetiology (S4),51,51,100
+c1_grey1_1,1,Grey box 1,1,source_groups,Resistance (S5),81,81,100
+c1_grey1_2,1,Grey box 1,2,end_to_end,Sociodemographic,40,40,100
+c1_grey1_2,1,Grey box 1,2,end_to_end,Symptoms,160,160,100
+c1_grey1_2,1,Grey box 1,2,end_to_end,Signs,70,70,100
+c1_grey1_2,1,Grey box 1,2,end_to_end,Comorbidities,180,180,100
+c1_grey1_2,1,Grey box 1,2,end_to_end,Severity,50,50,100
+c1_grey1_2,1,Grey box 1,2,end_to_end,MDRO risk factors,190,190,100
+c1_grey1_2,1,Grey box 1,2,end_to_end,Site of infection,120,100,83.3
+c1_grey1_2,1,Grey box 1,2,end_to_end,Aetiology (S4),51,51,100
+c1_grey1_2,1,Grey box 1,2,end_to_end,Resistance (S5),81,81,100
+c1_grey1_2,1,Grey box 1,2,source_groups,Sociodemographic,40,40,100
+c1_grey1_2,1,Grey box 1,2,source_groups,Symptoms,160,160,100
+c1_grey1_2,1,Grey box 1,2,source_groups,Signs,70,70,100
+c1_grey1_2,1,Grey box 1,2,source_groups,Comorbidities,180,180,100
+c1_grey1_2,1,Grey box 1,2,source_groups,Severity,50,50,100
+c1_grey1_2,1,Grey box 1,2,source_groups,MDRO risk factors,190,190,100
+c1_grey1_2,1,Grey box 1,2,source_groups,Site of infection,120,100,83.3
+c1_grey1_2,1,Grey box 1,2,source_groups,Aetiology (S4),51,51,100
+c1_grey1_2,1,Grey box 1,2,source_groups,Resistance (S5),81,81,100
+c1_grey2_1,1,Grey box 2,1,end_to_end,Sociodemographic,40,40,100
+c1_grey2_1,1,Grey box 2,1,end_to_end,Symptoms,160,160,100
+c1_grey2_1,1,Grey box 2,1,end_to_end,Signs,70,70,100
+c1_grey2_1,1,Grey box 2,1,end_to_end,Comorbidities,180,180,100
+c1_grey2_1,1,Grey box 2,1,end_to_end,Severity,50,50,100
+c1_grey2_1,1,Grey box 2,1,end_to_end,MDRO risk factors,190,187,98.4
+c1_grey2_1,1,Grey box 2,1,end_to_end,Site of infection,120,120,100
+c1_grey2_1,1,Grey box 2,1,end_to_end,Aetiology (S4),51,51,100
+c1_grey2_1,1,Grey box 2,1,end_to_end,Resistance (S5),81,81,100
+c1_grey2_1,1,Grey box 2,1,source_groups,Sociodemographic,40,40,100
+c1_grey2_1,1,Grey box 2,1,source_groups,Symptoms,160,160,100
+c1_grey2_1,1,Grey box 2,1,source_groups,Signs,70,70,100
+c1_grey2_1,1,Grey box 2,1,source_groups,Comorbidities,180,180,100
+c1_grey2_1,1,Grey box 2,1,source_groups,Severity,50,50,100
+c1_grey2_1,1,Grey box 2,1,source_groups,MDRO risk factors,190,187,98.4
+c1_grey2_1,1,Grey box 2,1,source_groups,Site of infection,120,120,100
+c1_grey2_1,1,Grey box 2,1,source_groups,Aetiology (S4),51,51,100
+c1_grey2_1,1,Grey box 2,1,source_groups,Resistance (S5),81,81,100
+c1_grey2_2,1,Grey box 2,2,end_to_end,Sociodemographic,40,40,100
+c1_grey2_2,1,Grey box 2,2,end_to_end,Symptoms,160,160,100
+c1_grey2_2,1,Grey box 2,2,end_to_end,Signs,70,70,100
+c1_grey2_2,1,Grey box 2,2,end_to_end,Comorbidities,180,180,100
+c1_grey2_2,1,Grey box 2,2,end_to_end,Severity,50,50,100
+c1_grey2_2,1,Grey box 2,2,end_to_end,MDRO risk factors,190,187,98.4
+c1_grey2_2,1,Grey box 2,2,end_to_end,Site of infection,120,120,100
+c1_grey2_2,1,Grey box 2,2,end_to_end,Aetiology (S4),51,51,100
+c1_grey2_2,1,Grey box 2,2,end_to_end,Resistance (S5),81,81,100
+c1_grey2_2,1,Grey box 2,2,source_groups,Sociodemographic,40,40,100
+c1_grey2_2,1,Grey box 2,2,source_groups,Symptoms,160,160,100
+c1_grey2_2,1,Grey box 2,2,source_groups,Signs,70,70,100
+c1_grey2_2,1,Grey box 2,2,source_groups,Comorbidities,180,180,100
+c1_grey2_2,1,Grey box 2,2,source_groups,Severity,50,50,100
+c1_grey2_2,1,Grey box 2,2,source_groups,MDRO risk factors,190,187,98.4
+c1_grey2_2,1,Grey box 2,2,source_groups,Site of infection,120,120,100
+c1_grey2_2,1,Grey box 2,2,source_groups,Aetiology (S4),51,51,100
+c1_grey2_2,1,Grey box 2,2,source_groups,Resistance (S5),81,81,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,Sociodemographic,40,40,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,Symptoms,160,160,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,Signs,70,70,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,Comorbidities,180,180,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,Severity,50,50,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,MDRO risk factors,190,190,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,Site of infection,120,120,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,Aetiology (S4),51,51,100
+c1_grey3_1,1,Grey box 3,1,end_to_end,Resistance (S5),81,81,100
+c1_grey3_1,1,Grey box 3,1,source_groups,Sociodemographic,40,40,100
+c1_grey3_1,1,Grey box 3,1,source_groups,Symptoms,160,160,100
+c1_grey3_1,1,Grey box 3,1,source_groups,Signs,70,70,100
+c1_grey3_1,1,Grey box 3,1,source_groups,Comorbidities,180,180,100
+c1_grey3_1,1,Grey box 3,1,source_groups,Severity,50,50,100
+c1_grey3_1,1,Grey box 3,1,source_groups,MDRO risk factors,190,190,100
+c1_grey3_1,1,Grey box 3,1,source_groups,Site of infection,120,120,100
+c1_grey3_1,1,Grey box 3,1,source_groups,Aetiology (S4),51,51,100
+c1_grey3_1,1,Grey box 3,1,source_groups,Resistance (S5),81,81,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,Sociodemographic,40,40,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,Symptoms,160,160,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,Signs,70,70,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,Comorbidities,180,180,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,Severity,50,50,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,MDRO risk factors,190,190,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,Site of infection,120,120,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,Aetiology (S4),51,51,100
+c1_grey3_2,1,Grey box 3,2,end_to_end,Resistance (S5),81,81,100
+c1_grey3_2,1,Grey box 3,2,source_groups,Sociodemographic,40,40,100
+c1_grey3_2,1,Grey box 3,2,source_groups,Symptoms,160,160,100
+c1_grey3_2,1,Grey box 3,2,source_groups,Signs,70,70,100
+c1_grey3_2,1,Grey box 3,2,source_groups,Comorbidities,180,180,100
+c1_grey3_2,1,Grey box 3,2,source_groups,Severity,50,50,100
+c1_grey3_2,1,Grey box 3,2,source_groups,MDRO risk factors,190,190,100
+c1_grey3_2,1,Grey box 3,2,source_groups,Site of infection,120,120,100
+c1_grey3_2,1,Grey box 3,2,source_groups,Aetiology (S4),51,51,100
+c1_grey3_2,1,Grey box 3,2,source_groups,Resistance (S5),81,81,100
+c2_grey1_1,2,Grey box 1,1,end_to_end,Sociodemographic,40,40,100
+c2_grey1_1,2,Grey box 1,1,end_to_end,Symptoms,160,160,100
+c2_grey1_1,2,Grey box 1,1,end_to_end,Signs,70,70,100
+c2_grey1_1,2,Grey box 1,1,end_to_end,Comorbidities,180,170,94.4
+c2_grey1_1,2,Grey box 1,1,end_to_end,Severity,50,50,100
+c2_grey1_1,2,Grey box 1,1,end_to_end,MDRO risk factors,190,190,100
+c2_grey1_1,2,Grey box 1,1,end_to_end,Site of infection,120,120,100
+c2_grey1_1,2,Grey box 1,1,end_to_end,Aetiology (S4),51,51,100
+c2_grey1_1,2,Grey box 1,1,end_to_end,Resistance (S5),81,81,100
+c2_grey1_1,2,Grey box 1,1,source_groups,Sociodemographic,40,40,100
+c2_grey1_1,2,Grey box 1,1,source_groups,Symptoms,160,160,100
+c2_grey1_1,2,Grey box 1,1,source_groups,Signs,70,70,100
+c2_grey1_1,2,Grey box 1,1,source_groups,Comorbidities,180,170,94.4
+c2_grey1_1,2,Grey box 1,1,source_groups,Severity,50,50,100
+c2_grey1_1,2,Grey box 1,1,source_groups,MDRO risk factors,190,190,100
+c2_grey1_1,2,Grey box 1,1,source_groups,Site of infection,120,120,100
+c2_grey1_1,2,Grey box 1,1,source_groups,Aetiology (S4),51,51,100
+c2_grey1_1,2,Grey box 1,1,source_groups,Resistance (S5),81,81,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,Sociodemographic,40,40,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,Symptoms,160,160,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,Signs,70,70,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,Comorbidities,180,180,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,Severity,50,50,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,MDRO risk factors,190,190,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,Site of infection,120,120,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,Aetiology (S4),51,51,100
+c2_grey1_2,2,Grey box 1,2,end_to_end,Resistance (S5),81,81,100
+c2_grey1_2,2,Grey box 1,2,source_groups,Sociodemographic,40,40,100
+c2_grey1_2,2,Grey box 1,2,source_groups,Symptoms,160,160,100
+c2_grey1_2,2,Grey box 1,2,source_groups,Signs,70,70,100
+c2_grey1_2,2,Grey box 1,2,source_groups,Comorbidities,180,180,100
+c2_grey1_2,2,Grey box 1,2,source_groups,Severity,50,50,100
+c2_grey1_2,2,Grey box 1,2,source_groups,MDRO risk factors,190,190,100
+c2_grey1_2,2,Grey box 1,2,source_groups,Site of infection,120,120,100
+c2_grey1_2,2,Grey box 1,2,source_groups,Aetiology (S4),51,51,100
+c2_grey1_2,2,Grey box 1,2,source_groups,Resistance (S5),81,81,100
+c2_grey2_1,2,Grey box 2,1,end_to_end,Sociodemographic,40,40,100
+c2_grey2_1,2,Grey box 2,1,end_to_end,Symptoms,160,160,100
+c2_grey2_1,2,Grey box 2,1,end_to_end,Signs,70,70,100
+c2_grey2_1,2,Grey box 2,1,end_to_end,Comorbidities,180,180,100
+c2_grey2_1,2,Grey box 2,1,end_to_end,Severity,50,50,100
+c2_grey2_1,2,Grey box 2,1,end_to_end,MDRO risk factors,190,187,98.4
+c2_grey2_1,2,Grey box 2,1,end_to_end,Site of infection,120,120,100
+c2_grey2_1,2,Grey box 2,1,end_to_end,Aetiology (S4),51,51,100
+c2_grey2_1,2,Grey box 2,1,end_to_end,Resistance (S5),81,81,100
+c2_grey2_1,2,Grey box 2,1,source_groups,Sociodemographic,40,40,100
+c2_grey2_1,2,Grey box 2,1,source_groups,Symptoms,160,160,100
+c2_grey2_1,2,Grey box 2,1,source_groups,Signs,70,70,100
+c2_grey2_1,2,Grey box 2,1,source_groups,Comorbidities,180,180,100
+c2_grey2_1,2,Grey box 2,1,source_groups,Severity,50,50,100
+c2_grey2_1,2,Grey box 2,1,source_groups,MDRO risk factors,190,187,98.4
+c2_grey2_1,2,Grey box 2,1,source_groups,Site of infection,120,120,100
+c2_grey2_1,2,Grey box 2,1,source_groups,Aetiology (S4),51,51,100
+c2_grey2_1,2,Grey box 2,1,source_groups,Resistance (S5),81,81,100
+c2_grey2_2,2,Grey box 2,2,end_to_end,Sociodemographic,40,40,100
+c2_grey2_2,2,Grey box 2,2,end_to_end,Symptoms,160,160,100
+c2_grey2_2,2,Grey box 2,2,end_to_end,Signs,70,70,100
+c2_grey2_2,2,Grey box 2,2,end_to_end,Comorbidities,180,180,100
+c2_grey2_2,2,Grey box 2,2,end_to_end,Severity,50,50,100
+c2_grey2_2,2,Grey box 2,2,end_to_end,MDRO risk factors,190,187,98.4
+c2_grey2_2,2,Grey box 2,2,end_to_end,Site of infection,120,120,100
+c2_grey2_2,2,Grey box 2,2,end_to_end,Aetiology (S4),51,51,100
+c2_grey2_2,2,Grey box 2,2,end_to_end,Resistance (S5),81,81,100
+c2_grey2_2,2,Grey box 2,2,source_groups,Sociodemographic,40,40,100
+c2_grey2_2,2,Grey box 2,2,source_groups,Symptoms,160,160,100
+c2_grey2_2,2,Grey box 2,2,source_groups,Signs,70,70,100
+c2_grey2_2,2,Grey box 2,2,source_groups,Comorbidities,180,180,100
+c2_grey2_2,2,Grey box 2,2,source_groups,Severity,50,50,100
+c2_grey2_2,2,Grey box 2,2,source_groups,MDRO risk factors,190,187,98.4
+c2_grey2_2,2,Grey box 2,2,source_groups,Site of infection,120,120,100
+c2_grey2_2,2,Grey box 2,2,source_groups,Aetiology (S4),51,51,100
+c2_grey2_2,2,Grey box 2,2,source_groups,Resistance (S5),81,81,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,Sociodemographic,40,40,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,Symptoms,160,160,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,Signs,70,70,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,Comorbidities,180,180,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,Severity,50,50,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,MDRO risk factors,190,190,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,Site of infection,120,120,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,Aetiology (S4),51,51,100
+c2_grey3_1,2,Grey box 3,1,end_to_end,Resistance (S5),81,81,100
+c2_grey3_1,2,Grey box 3,1,source_groups,Sociodemographic,40,40,100
+c2_grey3_1,2,Grey box 3,1,source_groups,Symptoms,160,160,100
+c2_grey3_1,2,Grey box 3,1,source_groups,Signs,70,70,100
+c2_grey3_1,2,Grey box 3,1,source_groups,Comorbidities,180,180,100
+c2_grey3_1,2,Grey box 3,1,source_groups,Severity,50,50,100
+c2_grey3_1,2,Grey box 3,1,source_groups,MDRO risk factors,190,190,100
+c2_grey3_1,2,Grey box 3,1,source_groups,Site of infection,120,120,100
+c2_grey3_1,2,Grey box 3,1,source_groups,Aetiology (S4),51,51,100
+c2_grey3_1,2,Grey box 3,1,source_groups,Resistance (S5),81,81,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,Sociodemographic,40,40,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,Symptoms,160,160,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,Signs,70,70,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,Comorbidities,180,180,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,Severity,50,50,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,MDRO risk factors,190,190,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,Site of infection,120,120,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,Aetiology (S4),51,51,100
+c2_grey3_2,2,Grey box 3,2,end_to_end,Resistance (S5),81,81,100
+c2_grey3_2,2,Grey box 3,2,source_groups,Sociodemographic,40,40,100
+c2_grey3_2,2,Grey box 3,2,source_groups,Symptoms,160,160,100
+c2_grey3_2,2,Grey box 3,2,source_groups,Signs,70,70,100
+c2_grey3_2,2,Grey box 3,2,source_groups,Comorbidities,180,180,100
+c2_grey3_2,2,Grey box 3,2,source_groups,Severity,50,50,100
+c2_grey3_2,2,Grey box 3,2,source_groups,MDRO risk factors,190,190,100
+c2_grey3_2,2,Grey box 3,2,source_groups,Site of infection,120,120,100
+c2_grey3_2,2,Grey box 3,2,source_groups,Aetiology (S4),51,51,100
+c2_grey3_2,2,Grey box 3,2,source_groups,Resistance (S5),81,81,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,Sociodemographic,40,40,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,Symptoms,160,160,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,Signs,70,70,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,Comorbidities,180,180,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,Severity,50,50,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,MDRO risk factors,190,190,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,Site of infection,120,120,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,Aetiology (S4),51,51,100
+c3_grey1_1,3,Grey box 1,1,end_to_end,Resistance (S5),81,81,100
+c3_grey1_1,3,Grey box 1,1,source_groups,Sociodemographic,40,40,100
+c3_grey1_1,3,Grey box 1,1,source_groups,Symptoms,160,160,100
+c3_grey1_1,3,Grey box 1,1,source_groups,Signs,70,70,100
+c3_grey1_1,3,Grey box 1,1,source_groups,Comorbidities,180,180,100
+c3_grey1_1,3,Grey box 1,1,source_groups,Severity,50,50,100
+c3_grey1_1,3,Grey box 1,1,source_groups,MDRO risk factors,190,190,100
+c3_grey1_1,3,Grey box 1,1,source_groups,Site of infection,120,120,100
+c3_grey1_1,3,Grey box 1,1,source_groups,Aetiology (S4),51,51,100
+c3_grey1_1,3,Grey box 1,1,source_groups,Resistance (S5),81,81,100
+c3_grey1_2,3,Grey box 1,2,end_to_end,Sociodemographic,40,40,100
+c3_grey1_2,3,Grey box 1,2,end_to_end,Symptoms,160,160,100
+c3_grey1_2,3,Grey box 1,2,end_to_end,Signs,70,70,100
+c3_grey1_2,3,Grey box 1,2,end_to_end,Comorbidities,180,180,100
+c3_grey1_2,3,Grey box 1,2,end_to_end,Severity,50,50,100
+c3_grey1_2,3,Grey box 1,2,end_to_end,MDRO risk factors,190,190,100
+c3_grey1_2,3,Grey box 1,2,end_to_end,Site of infection,120,100,83.3
+c3_grey1_2,3,Grey box 1,2,end_to_end,Aetiology (S4),51,51,100
+c3_grey1_2,3,Grey box 1,2,end_to_end,Resistance (S5),81,81,100
+c3_grey1_2,3,Grey box 1,2,source_groups,Sociodemographic,40,40,100
+c3_grey1_2,3,Grey box 1,2,source_groups,Symptoms,160,160,100
+c3_grey1_2,3,Grey box 1,2,source_groups,Signs,70,70,100
+c3_grey1_2,3,Grey box 1,2,source_groups,Comorbidities,180,180,100
+c3_grey1_2,3,Grey box 1,2,source_groups,Severity,50,50,100
+c3_grey1_2,3,Grey box 1,2,source_groups,MDRO risk factors,190,190,100
+c3_grey1_2,3,Grey box 1,2,source_groups,Site of infection,120,100,83.3
+c3_grey1_2,3,Grey box 1,2,source_groups,Aetiology (S4),51,51,100
+c3_grey1_2,3,Grey box 1,2,source_groups,Resistance (S5),81,81,100
+c3_grey2_1,3,Grey box 2,1,end_to_end,Sociodemographic,40,40,100
+c3_grey2_1,3,Grey box 2,1,end_to_end,Symptoms,160,160,100
+c3_grey2_1,3,Grey box 2,1,end_to_end,Signs,70,70,100
+c3_grey2_1,3,Grey box 2,1,end_to_end,Comorbidities,180,180,100
+c3_grey2_1,3,Grey box 2,1,end_to_end,Severity,50,50,100
+c3_grey2_1,3,Grey box 2,1,end_to_end,MDRO risk factors,190,187,98.4
+c3_grey2_1,3,Grey box 2,1,end_to_end,Site of infection,120,120,100
+c3_grey2_1,3,Grey box 2,1,end_to_end,Aetiology (S4),51,51,100
+c3_grey2_1,3,Grey box 2,1,end_to_end,Resistance (S5),81,81,100
+c3_grey2_1,3,Grey box 2,1,source_groups,Sociodemographic,40,40,100
+c3_grey2_1,3,Grey box 2,1,source_groups,Symptoms,160,160,100
+c3_grey2_1,3,Grey box 2,1,source_groups,Signs,70,70,100
+c3_grey2_1,3,Grey box 2,1,source_groups,Comorbidities,180,180,100
+c3_grey2_1,3,Grey box 2,1,source_groups,Severity,50,50,100
+c3_grey2_1,3,Grey box 2,1,source_groups,MDRO risk factors,190,187,98.4
+c3_grey2_1,3,Grey box 2,1,source_groups,Site of infection,120,120,100
+c3_grey2_1,3,Grey box 2,1,source_groups,Aetiology (S4),51,51,100
+c3_grey2_1,3,Grey box 2,1,source_groups,Resistance (S5),81,81,100
+c3_grey2_2,3,Grey box 2,2,end_to_end,Sociodemographic,40,40,100
+c3_grey2_2,3,Grey box 2,2,end_to_end,Symptoms,160,160,100
+c3_grey2_2,3,Grey box 2,2,end_to_end,Signs,70,70,100
+c3_grey2_2,3,Grey box 2,2,end_to_end,Comorbidities,180,180,100
+c3_grey2_2,3,Grey box 2,2,end_to_end,Severity,50,50,100
+c3_grey2_2,3,Grey box 2,2,end_to_end,MDRO risk factors,190,187,98.4
+c3_grey2_2,3,Grey box 2,2,end_to_end,Site of infection,120,120,100
+c3_grey2_2,3,Grey box 2,2,end_to_end,Aetiology (S4),51,51,100
+c3_grey2_2,3,Grey box 2,2,end_to_end,Resistance (S5),81,81,100
+c3_grey2_2,3,Grey box 2,2,source_groups,Sociodemographic,40,40,100
+c3_grey2_2,3,Grey box 2,2,source_groups,Symptoms,160,160,100
+c3_grey2_2,3,Grey box 2,2,source_groups,Signs,70,70,100
+c3_grey2_2,3,Grey box 2,2,source_groups,Comorbidities,180,180,100
+c3_grey2_2,3,Grey box 2,2,source_groups,Severity,50,50,100
+c3_grey2_2,3,Grey box 2,2,source_groups,MDRO risk factors,190,187,98.4
+c3_grey2_2,3,Grey box 2,2,source_groups,Site of infection,120,120,100
+c3_grey2_2,3,Grey box 2,2,source_groups,Aetiology (S4),51,51,100
+c3_grey2_2,3,Grey box 2,2,source_groups,Resistance (S5),81,81,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,Sociodemographic,40,40,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,Symptoms,160,160,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,Signs,70,70,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,Comorbidities,180,180,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,Severity,50,50,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,MDRO risk factors,190,190,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,Site of infection,120,120,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,Aetiology (S4),51,51,100
+c3_grey3_1,3,Grey box 3,1,end_to_end,Resistance (S5),81,81,100
+c3_grey3_1,3,Grey box 3,1,source_groups,Sociodemographic,40,40,100
+c3_grey3_1,3,Grey box 3,1,source_groups,Symptoms,160,160,100
+c3_grey3_1,3,Grey box 3,1,source_groups,Signs,70,70,100
+c3_grey3_1,3,Grey box 3,1,source_groups,Comorbidities,180,180,100
+c3_grey3_1,3,Grey box 3,1,source_groups,Severity,50,50,100
+c3_grey3_1,3,Grey box 3,1,source_groups,MDRO risk factors,190,190,100
+c3_grey3_1,3,Grey box 3,1,source_groups,Site of infection,120,120,100
+c3_grey3_1,3,Grey box 3,1,source_groups,Aetiology (S4),51,51,100
+c3_grey3_1,3,Grey box 3,1,source_groups,Resistance (S5),81,81,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,Sociodemographic,40,40,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,Symptoms,160,160,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,Signs,70,70,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,Comorbidities,180,180,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,Severity,50,50,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,MDRO risk factors,190,190,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,Site of infection,120,120,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,Aetiology (S4),51,51,100
+c3_grey3_2,3,Grey box 3,2,end_to_end,Resistance (S5),81,81,100
+c3_grey3_2,3,Grey box 3,2,source_groups,Sociodemographic,40,40,100
+c3_grey3_2,3,Grey box 3,2,source_groups,Symptoms,160,160,100
+c3_grey3_2,3,Grey box 3,2,source_groups,Signs,70,70,100
+c3_grey3_2,3,Grey box 3,2,source_groups,Comorbidities,180,180,100
+c3_grey3_2,3,Grey box 3,2,source_groups,Severity,50,50,100
+c3_grey3_2,3,Grey box 3,2,source_groups,MDRO risk factors,190,190,100
+c3_grey3_2,3,Grey box 3,2,source_groups,Site of infection,120,120,100
+c3_grey3_2,3,Grey box 3,2,source_groups,Aetiology (S4),51,51,100
+c3_grey3_2,3,Grey box 3,2,source_groups,Resistance (S5),81,81,100
+c4_grey1_1,4,Grey box 1,1,end_to_end,Sociodemographic,40,40,100
+c4_grey1_1,4,Grey box 1,1,end_to_end,Symptoms,160,160,100
+c4_grey1_1,4,Grey box 1,1,end_to_end,Signs,70,70,100
+c4_grey1_1,4,Grey box 1,1,end_to_end,Comorbidities,180,180,100
+c4_grey1_1,4,Grey box 1,1,end_to_end,Severity,50,50,100
+c4_grey1_1,4,Grey box 1,1,end_to_end,MDRO risk factors,190,190,100
+c4_grey1_1,4,Grey box 1,1,end_to_end,Site of infection,120,92,76.7
+c4_grey1_1,4,Grey box 1,1,end_to_end,Aetiology (S4),51,51,100
+c4_grey1_1,4,Grey box 1,1,end_to_end,Resistance (S5),81,81,100
+c4_grey1_1,4,Grey box 1,1,source_groups,Sociodemographic,40,40,100
+c4_grey1_1,4,Grey box 1,1,source_groups,Symptoms,160,160,100
+c4_grey1_1,4,Grey box 1,1,source_groups,Signs,70,70,100
+c4_grey1_1,4,Grey box 1,1,source_groups,Comorbidities,180,180,100
+c4_grey1_1,4,Grey box 1,1,source_groups,Severity,50,50,100
+c4_grey1_1,4,Grey box 1,1,source_groups,MDRO risk factors,190,190,100
+c4_grey1_1,4,Grey box 1,1,source_groups,Site of infection,120,92,76.7
+c4_grey1_1,4,Grey box 1,1,source_groups,Aetiology (S4),51,51,100
+c4_grey1_1,4,Grey box 1,1,source_groups,Resistance (S5),81,81,100
+c4_grey1_2,4,Grey box 1,2,end_to_end,Sociodemographic,40,40,100
+c4_grey1_2,4,Grey box 1,2,end_to_end,Symptoms,160,160,100
+c4_grey1_2,4,Grey box 1,2,end_to_end,Signs,70,70,100
+c4_grey1_2,4,Grey box 1,2,end_to_end,Comorbidities,180,180,100
+c4_grey1_2,4,Grey box 1,2,end_to_end,Severity,50,50,100
+c4_grey1_2,4,Grey box 1,2,end_to_end,MDRO risk factors,190,190,100
+c4_grey1_2,4,Grey box 1,2,end_to_end,Site of infection,120,110,91.7
+c4_grey1_2,4,Grey box 1,2,end_to_end,Aetiology (S4),51,51,100
+c4_grey1_2,4,Grey box 1,2,end_to_end,Resistance (S5),81,81,100
+c4_grey1_2,4,Grey box 1,2,source_groups,Sociodemographic,40,40,100
+c4_grey1_2,4,Grey box 1,2,source_groups,Symptoms,160,160,100
+c4_grey1_2,4,Grey box 1,2,source_groups,Signs,70,70,100
+c4_grey1_2,4,Grey box 1,2,source_groups,Comorbidities,180,180,100
+c4_grey1_2,4,Grey box 1,2,source_groups,Severity,50,50,100
+c4_grey1_2,4,Grey box 1,2,source_groups,MDRO risk factors,190,190,100
+c4_grey1_2,4,Grey box 1,2,source_groups,Site of infection,120,110,91.7
+c4_grey1_2,4,Grey box 1,2,source_groups,Aetiology (S4),51,51,100
+c4_grey1_2,4,Grey box 1,2,source_groups,Resistance (S5),81,81,100
+c4_grey2_1,4,Grey box 2,1,end_to_end,Sociodemographic,40,40,100
+c4_grey2_1,4,Grey box 2,1,end_to_end,Symptoms,160,160,100
+c4_grey2_1,4,Grey box 2,1,end_to_end,Signs,70,70,100
+c4_grey2_1,4,Grey box 2,1,end_to_end,Comorbidities,180,180,100
+c4_grey2_1,4,Grey box 2,1,end_to_end,Severity,50,50,100
+c4_grey2_1,4,Grey box 2,1,end_to_end,MDRO risk factors,190,187,98.4
+c4_grey2_1,4,Grey box 2,1,end_to_end,Site of infection,120,120,100
+c4_grey2_1,4,Grey box 2,1,end_to_end,Aetiology (S4),51,51,100
+c4_grey2_1,4,Grey box 2,1,end_to_end,Resistance (S5),81,81,100
+c4_grey2_1,4,Grey box 2,1,source_groups,Sociodemographic,40,40,100
+c4_grey2_1,4,Grey box 2,1,source_groups,Symptoms,160,160,100
+c4_grey2_1,4,Grey box 2,1,source_groups,Signs,70,70,100
+c4_grey2_1,4,Grey box 2,1,source_groups,Comorbidities,180,180,100
+c4_grey2_1,4,Grey box 2,1,source_groups,Severity,50,50,100
+c4_grey2_1,4,Grey box 2,1,source_groups,MDRO risk factors,190,187,98.4
+c4_grey2_1,4,Grey box 2,1,source_groups,Site of infection,120,120,100
+c4_grey2_1,4,Grey box 2,1,source_groups,Aetiology (S4),51,51,100
+c4_grey2_1,4,Grey box 2,1,source_groups,Resistance (S5),81,81,100
+c4_grey2_2,4,Grey box 2,2,end_to_end,Sociodemographic,40,40,100
+c4_grey2_2,4,Grey box 2,2,end_to_end,Symptoms,160,160,100
+c4_grey2_2,4,Grey box 2,2,end_to_end,Signs,70,70,100
+c4_grey2_2,4,Grey box 2,2,end_to_end,Comorbidities,180,180,100
+c4_grey2_2,4,Grey box 2,2,end_to_end,Severity,50,50,100
+c4_grey2_2,4,Grey box 2,2,end_to_end,MDRO risk factors,190,187,98.4
+c4_grey2_2,4,Grey box 2,2,end_to_end,Site of infection,120,120,100
+c4_grey2_2,4,Grey box 2,2,end_to_end,Aetiology (S4),51,51,100
+c4_grey2_2,4,Grey box 2,2,end_to_end,Resistance (S5),81,81,100
+c4_grey2_2,4,Grey box 2,2,source_groups,Sociodemographic,40,40,100
+c4_grey2_2,4,Grey box 2,2,source_groups,Symptoms,160,160,100
+c4_grey2_2,4,Grey box 2,2,source_groups,Signs,70,70,100
+c4_grey2_2,4,Grey box 2,2,source_groups,Comorbidities,180,180,100
+c4_grey2_2,4,Grey box 2,2,source_groups,Severity,50,50,100
+c4_grey2_2,4,Grey box 2,2,source_groups,MDRO risk factors,190,187,98.4
+c4_grey2_2,4,Grey box 2,2,source_groups,Site of infection,120,120,100
+c4_grey2_2,4,Grey box 2,2,source_groups,Aetiology (S4),51,51,100
+c4_grey2_2,4,Grey box 2,2,source_groups,Resistance (S5),81,81,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,Sociodemographic,40,40,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,Symptoms,160,160,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,Signs,70,70,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,Comorbidities,180,180,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,Severity,50,50,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,MDRO risk factors,190,190,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,Site of infection,120,120,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,Aetiology (S4),51,51,100
+c4_grey3_1,4,Grey box 3,1,end_to_end,Resistance (S5),81,81,100
+c4_grey3_1,4,Grey box 3,1,source_groups,Sociodemographic,40,40,100
+c4_grey3_1,4,Grey box 3,1,source_groups,Symptoms,160,160,100
+c4_grey3_1,4,Grey box 3,1,source_groups,Signs,70,70,100
+c4_grey3_1,4,Grey box 3,1,source_groups,Comorbidities,180,180,100
+c4_grey3_1,4,Grey box 3,1,source_groups,Severity,50,50,100
+c4_grey3_1,4,Grey box 3,1,source_groups,MDRO risk factors,190,190,100
+c4_grey3_1,4,Grey box 3,1,source_groups,Site of infection,120,120,100
+c4_grey3_1,4,Grey box 3,1,source_groups,Aetiology (S4),51,51,100
+c4_grey3_1,4,Grey box 3,1,source_groups,Resistance (S5),81,81,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,Sociodemographic,40,40,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,Symptoms,160,160,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,Signs,70,70,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,Comorbidities,180,180,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,Severity,50,50,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,MDRO risk factors,190,190,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,Site of infection,120,120,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,Aetiology (S4),51,51,100
+c4_grey3_2,4,Grey box 3,2,end_to_end,Resistance (S5),81,81,100
+c4_grey3_2,4,Grey box 3,2,source_groups,Sociodemographic,40,40,100
+c4_grey3_2,4,Grey box 3,2,source_groups,Symptoms,160,160,100
+c4_grey3_2,4,Grey box 3,2,source_groups,Signs,70,70,100
+c4_grey3_2,4,Grey box 3,2,source_groups,Comorbidities,180,180,100
+c4_grey3_2,4,Grey box 3,2,source_groups,Severity,50,50,100
+c4_grey3_2,4,Grey box 3,2,source_groups,MDRO risk factors,190,190,100
+c4_grey3_2,4,Grey box 3,2,source_groups,Site of infection,120,120,100
+c4_grey3_2,4,Grey box 3,2,source_groups,Aetiology (S4),51,51,100
+c4_grey3_2,4,Grey box 3,2,source_groups,Resistance (S5),81,81,100
+c5_grey1_1,5,Grey box 1,1,end_to_end,Sociodemographic,40,40,100
+c5_grey1_1,5,Grey box 1,1,end_to_end,Symptoms,160,160,100
+c5_grey1_1,5,Grey box 1,1,end_to_end,Signs,70,70,100
+c5_grey1_1,5,Grey box 1,1,end_to_end,Comorbidities,180,170,94.4
+c5_grey1_1,5,Grey box 1,1,end_to_end,Severity,50,50,100
+c5_grey1_1,5,Grey box 1,1,end_to_end,MDRO risk factors,190,190,100
+c5_grey1_1,5,Grey box 1,1,end_to_end,Site of infection,120,100,83.3
+c5_grey1_1,5,Grey box 1,1,end_to_end,Aetiology (S4),51,51,100
+c5_grey1_1,5,Grey box 1,1,end_to_end,Resistance (S5),81,81,100
+c5_grey1_1,5,Grey box 1,1,source_groups,Sociodemographic,40,40,100
+c5_grey1_1,5,Grey box 1,1,source_groups,Symptoms,160,160,100
+c5_grey1_1,5,Grey box 1,1,source_groups,Signs,70,70,100
+c5_grey1_1,5,Grey box 1,1,source_groups,Comorbidities,180,170,94.4
+c5_grey1_1,5,Grey box 1,1,source_groups,Severity,50,50,100
+c5_grey1_1,5,Grey box 1,1,source_groups,MDRO risk factors,190,190,100
+c5_grey1_1,5,Grey box 1,1,source_groups,Site of infection,120,100,83.3
+c5_grey1_1,5,Grey box 1,1,source_groups,Aetiology (S4),51,51,100
+c5_grey1_1,5,Grey box 1,1,source_groups,Resistance (S5),81,81,100
+c5_grey1_2,5,Grey box 1,2,end_to_end,Sociodemographic,40,40,100
+c5_grey1_2,5,Grey box 1,2,end_to_end,Symptoms,160,160,100
+c5_grey1_2,5,Grey box 1,2,end_to_end,Signs,70,70,100
+c5_grey1_2,5,Grey box 1,2,end_to_end,Comorbidities,180,170,94.4
+c5_grey1_2,5,Grey box 1,2,end_to_end,Severity,50,50,100
+c5_grey1_2,5,Grey box 1,2,end_to_end,MDRO risk factors,190,180,94.7
+c5_grey1_2,5,Grey box 1,2,end_to_end,Site of infection,120,120,100
+c5_grey1_2,5,Grey box 1,2,end_to_end,Aetiology (S4),51,51,100
+c5_grey1_2,5,Grey box 1,2,end_to_end,Resistance (S5),81,81,100
+c5_grey1_2,5,Grey box 1,2,source_groups,Sociodemographic,40,40,100
+c5_grey1_2,5,Grey box 1,2,source_groups,Symptoms,160,160,100
+c5_grey1_2,5,Grey box 1,2,source_groups,Signs,70,70,100
+c5_grey1_2,5,Grey box 1,2,source_groups,Comorbidities,180,170,94.4
+c5_grey1_2,5,Grey box 1,2,source_groups,Severity,50,50,100
+c5_grey1_2,5,Grey box 1,2,source_groups,MDRO risk factors,190,180,94.7
+c5_grey1_2,5,Grey box 1,2,source_groups,Site of infection,120,120,100
+c5_grey1_2,5,Grey box 1,2,source_groups,Aetiology (S4),51,51,100
+c5_grey1_2,5,Grey box 1,2,source_groups,Resistance (S5),81,81,100
+c5_grey2_1,5,Grey box 2,1,end_to_end,Sociodemographic,40,40,100
+c5_grey2_1,5,Grey box 2,1,end_to_end,Symptoms,160,160,100
+c5_grey2_1,5,Grey box 2,1,end_to_end,Signs,70,70,100
+c5_grey2_1,5,Grey box 2,1,end_to_end,Comorbidities,180,180,100
+c5_grey2_1,5,Grey box 2,1,end_to_end,Severity,50,50,100
+c5_grey2_1,5,Grey box 2,1,end_to_end,MDRO risk factors,190,184,96.8
+c5_grey2_1,5,Grey box 2,1,end_to_end,Site of infection,120,120,100
+c5_grey2_1,5,Grey box 2,1,end_to_end,Aetiology (S4),51,51,100
+c5_grey2_1,5,Grey box 2,1,end_to_end,Resistance (S5),81,81,100
+c5_grey2_1,5,Grey box 2,1,source_groups,Sociodemographic,40,40,100
+c5_grey2_1,5,Grey box 2,1,source_groups,Symptoms,160,160,100
+c5_grey2_1,5,Grey box 2,1,source_groups,Signs,70,70,100
+c5_grey2_1,5,Grey box 2,1,source_groups,Comorbidities,180,180,100
+c5_grey2_1,5,Grey box 2,1,source_groups,Severity,50,50,100
+c5_grey2_1,5,Grey box 2,1,source_groups,MDRO risk factors,190,184,96.8
+c5_grey2_1,5,Grey box 2,1,source_groups,Site of infection,120,120,100
+c5_grey2_1,5,Grey box 2,1,source_groups,Aetiology (S4),51,51,100
+c5_grey2_1,5,Grey box 2,1,source_groups,Resistance (S5),81,81,100
+c5_grey2_2,5,Grey box 2,2,end_to_end,Sociodemographic,40,40,100
+c5_grey2_2,5,Grey box 2,2,end_to_end,Symptoms,160,160,100
+c5_grey2_2,5,Grey box 2,2,end_to_end,Signs,70,70,100
+c5_grey2_2,5,Grey box 2,2,end_to_end,Comorbidities,180,180,100
+c5_grey2_2,5,Grey box 2,2,end_to_end,Severity,50,50,100
+c5_grey2_2,5,Grey box 2,2,end_to_end,MDRO risk factors,190,187,98.4
+c5_grey2_2,5,Grey box 2,2,end_to_end,Site of infection,120,120,100
+c5_grey2_2,5,Grey box 2,2,end_to_end,Aetiology (S4),51,51,100
+c5_grey2_2,5,Grey box 2,2,end_to_end,Resistance (S5),81,81,100
+c5_grey2_2,5,Grey box 2,2,source_groups,Sociodemographic,40,40,100
+c5_grey2_2,5,Grey box 2,2,source_groups,Symptoms,160,160,100
+c5_grey2_2,5,Grey box 2,2,source_groups,Signs,70,70,100
+c5_grey2_2,5,Grey box 2,2,source_groups,Comorbidities,180,180,100
+c5_grey2_2,5,Grey box 2,2,source_groups,Severity,50,50,100
+c5_grey2_2,5,Grey box 2,2,source_groups,MDRO risk factors,190,187,98.4
+c5_grey2_2,5,Grey box 2,2,source_groups,Site of infection,120,120,100
+c5_grey2_2,5,Grey box 2,2,source_groups,Aetiology (S4),51,51,100
+c5_grey2_2,5,Grey box 2,2,source_groups,Resistance (S5),81,81,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,Sociodemographic,40,40,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,Symptoms,160,160,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,Signs,70,70,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,Comorbidities,180,180,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,Severity,50,50,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,MDRO risk factors,190,190,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,Site of infection,120,120,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,Aetiology (S4),51,51,100
+c5_grey3_1,5,Grey box 3,1,end_to_end,Resistance (S5),81,81,100
+c5_grey3_1,5,Grey box 3,1,source_groups,Sociodemographic,40,40,100
+c5_grey3_1,5,Grey box 3,1,source_groups,Symptoms,160,160,100
+c5_grey3_1,5,Grey box 3,1,source_groups,Signs,70,70,100
+c5_grey3_1,5,Grey box 3,1,source_groups,Comorbidities,180,180,100
+c5_grey3_1,5,Grey box 3,1,source_groups,Severity,50,50,100
+c5_grey3_1,5,Grey box 3,1,source_groups,MDRO risk factors,190,190,100
+c5_grey3_1,5,Grey box 3,1,source_groups,Site of infection,120,120,100
+c5_grey3_1,5,Grey box 3,1,source_groups,Aetiology (S4),51,51,100
+c5_grey3_1,5,Grey box 3,1,source_groups,Resistance (S5),81,81,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,Sociodemographic,40,40,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,Symptoms,160,160,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,Signs,70,70,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,Comorbidities,180,180,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,Severity,50,50,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,MDRO risk factors,190,190,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,Site of infection,120,120,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,Aetiology (S4),51,51,100
+c5_grey3_2,5,Grey box 3,2,end_to_end,Resistance (S5),81,81,100
+c5_grey3_2,5,Grey box 3,2,source_groups,Sociodemographic,40,40,100
+c5_grey3_2,5,Grey box 3,2,source_groups,Symptoms,160,160,100
+c5_grey3_2,5,Grey box 3,2,source_groups,Signs,70,70,100
+c5_grey3_2,5,Grey box 3,2,source_groups,Comorbidities,180,180,100
+c5_grey3_2,5,Grey box 3,2,source_groups,Severity,50,50,100
+c5_grey3_2,5,Grey box 3,2,source_groups,MDRO risk factors,190,190,100
+c5_grey3_2,5,Grey box 3,2,source_groups,Site of infection,120,120,100
+c5_grey3_2,5,Grey box 3,2,source_groups,Aetiology (S4),51,51,100
+c5_grey3_2,5,Grey box 3,2,source_groups,Resistance (S5),81,81,100

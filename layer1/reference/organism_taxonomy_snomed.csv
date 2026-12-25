@@ -1,0 +1,122 @@
+concept_id,snomed_code,concept_name,standard,invalid,enterobacterales,bacteria,fungi
+4205585,55744003,Citrobacter amalonaticus,S,"",TRUE,TRUE,FALSE
+4014816,114263005,Citrobacter farmeri,S,"",TRUE,TRUE,FALSE
+4269070,6265002,Citrobacter freundii,S,"",TRUE,TRUE,FALSE
+4016448,114264004,Citrobacter koseri,S,"",TRUE,TRUE,FALSE
+4017113,114443001,Citrobacter youngae,S,"",TRUE,TRUE,FALSE
+4242438,58683007,Enterobacter,S,"",TRUE,TRUE,FALSE
+4140527,33115003,Enterobacter asburiae,S,"",TRUE,TRUE,FALSE
+4030716,14385002,Enterobacter cloacae,S,"",TRUE,TRUE,FALSE
+4023812,106544002,Enterobacteriaceae,S,"",TRUE,TRUE,FALSE
+4011683,112283007,Escherichia coli,S,"",TRUE,TRUE,FALSE
+4267438,62592009,Klebsiella aerogenes,S,"",TRUE,TRUE,FALSE
+4254213,40886007,Klebsiella oxytoca,S,"",TRUE,TRUE,FALSE
+4209452,56415008,Klebsiella pneumoniae,S,"",TRUE,TRUE,FALSE
+4329767,431976004,Klebsiella variicola,S,"",TRUE,TRUE,FALSE
+4178264,50713005,Morganella,S,"",TRUE,TRUE,FALSE
+4348164,243301005,Morganella morganii,S,"",TRUE,TRUE,FALSE
+4018788,115015008,Pantoea agglomerans,S,"",TRUE,TRUE,FALSE
+4196666,50517009,Proteus,S,"",TRUE,TRUE,FALSE
+4248426,73457008,Proteus mirabilis,S,"",TRUE,TRUE,FALSE
+4163698,45298005,Proteus penneri,S,"",TRUE,TRUE,FALSE
+4164566,45834001,Proteus vulgaris,S,"",TRUE,TRUE,FALSE
+4030558,14196002,Providencia rettgeri,S,"",TRUE,TRUE,FALSE
+4031192,1445008,Providencia stuartii,S,"",TRUE,TRUE,FALSE
+4212063,416832000,Raoultella ornithinolytica,S,"",TRUE,TRUE,FALSE
+4099188,27268008,Salmonella,S,"",TRUE,TRUE,FALSE
+4005794,110378009,Salmonella enterica,S,"",TRUE,TRUE,FALSE
+4140691,33522002,Serratia marcescens,S,"",TRUE,TRUE,FALSE
+4034351,113714003,Abiotrophia defectiva,S,"",FALSE,TRUE,FALSE
+4296863,77045006,Acinetobacter haemolyticus,S,"",FALSE,TRUE,FALSE
+4307075,83088009,Acinetobacter lwoffii,S,"",FALSE,TRUE,FALSE
+44784215,698244000,Acinetobacter pittii,S,"",FALSE,TRUE,FALSE
+4347674,243230001,Aerococcus urinae,S,"",FALSE,TRUE,FALSE
+4018795,115036005,Aeromonas caviae,S,"",FALSE,TRUE,FALSE
+4312105,85823000,Aeromonas hydrophila,S,"",FALSE,TRUE,FALSE
+40483346,445381008,Anaerobic Gram positive coccobacillus,S,"",FALSE,TRUE,FALSE
+4186053,413525007,Anaerococcus vaginalis,S,"",FALSE,TRUE,FALSE
+4210455,56214009,Arthrobacter,S,"",FALSE,TRUE,FALSE
+4309212,84408007,Bacillus cereus,S,"",FALSE,TRUE,FALSE
+4277574,64840009,Bacillus thuringiensis,S,"",FALSE,TRUE,FALSE
+4212359,57522007,Bacteroides,S,"",FALSE,TRUE,FALSE
+4208525,55247009,Bacteroides fragilis,S,"",FALSE,TRUE,FALSE
+4142058,34236001,Bacteroides thetaiotaomicron,S,"",FALSE,TRUE,FALSE
+4200707,53490009,Beta-hemolytic Streptococcus,S,"",FALSE,TRUE,FALSE
+4186734,413695007,Brachybacterium muris,S,"",FALSE,TRUE,FALSE
+4015242,114114002,Brevibacillus,S,"",FALSE,TRUE,FALSE
+4015524,114115001,Brevibacillus agri,S,"",FALSE,TRUE,FALSE
+4238845,57301000,Brevibacterium epidermidis,S,"",FALSE,TRUE,FALSE
+4223541,84210007,Campylobacter fetus,S,"",FALSE,TRUE,FALSE
+4282778,66543000,Campylobacter jejuni,S,"",FALSE,TRUE,FALSE
+4014670,113529004,Capnocytophaga canimorsus,S,"",FALSE,TRUE,FALSE
+4221627,41966004,Clostridium paraputrificum,S,"",FALSE,TRUE,FALSE
+4307974,8331005,Clostridium perfringens,S,"",FALSE,TRUE,FALSE
+4219232,81909005,Clostridium tertium,S,"",FALSE,TRUE,FALSE
+4299363,77086004,Corynebacterium,S,"",FALSE,TRUE,FALSE
+4012161,113608003,Corynebacterium afermentans,S,"",FALSE,TRUE,FALSE
+4269491,63410006,Corynebacterium jeikeium,S,"",FALSE,TRUE,FALSE
+4188994,413929006,Corynebacterium mucifaciens,S,"",FALSE,TRUE,FALSE
+4274350,63815007,Corynebacterium striatum,S,"",FALSE,TRUE,FALSE
+4189166,414077004,Eggerthella lenta,S,"",FALSE,TRUE,FALSE
+4142252,426244005,Elizabethkingia,S,"",FALSE,TRUE,FALSE
+4338685,87875008,Enterococcus avium,S,"",FALSE,TRUE,FALSE
+4263064,46464008,Enterococcus durans,S,"",FALSE,TRUE,FALSE
+4302157,78065002,Enterococcus faecalis,S,"",FALSE,TRUE,FALSE
+4234555,90272000,Enterococcus faecium,S,"",FALSE,TRUE,FALSE
+4180694,53233007,Enterococcus gallinarum,S,"",FALSE,TRUE,FALSE
+4216751,416607000,Facklamia languida,S,"",FALSE,TRUE,FALSE
+4139265,32763000,Fusobacterium nucleatum,S,"",FALSE,TRUE,FALSE
+4183468,43492007,Group B streptococcus,S,"",FALSE,TRUE,FALSE
+4195939,44470000,Haemophilus influenzae,S,"",FALSE,TRUE,FALSE
+4007682,1017006,Lacticaseibacillus casei,S,"",FALSE,TRUE,FALSE
+4160833,431794003,Leptotrichia trevisanii,S,"",FALSE,TRUE,FALSE
+4261846,36094007,Listeria monocytogenes,S,"",FALSE,TRUE,FALSE
+4199767,52864008,Micrococcus,S,"",FALSE,TRUE,FALSE
+4174810,48299003,Micrococcus luteus,S,"",FALSE,TRUE,FALSE
+4216542,72401008,Moraxella osloensis,S,"",FALSE,TRUE,FALSE
+4076436,17872004,Neisseria meningitidis,S,"",FALSE,TRUE,FALSE
+40487907,446487001,Odoribacter splanchnicus,S,"",FALSE,TRUE,FALSE
+4200633,434293007,Parvimonas micra,S,"",FALSE,TRUE,FALSE
+4032583,10879005,Pasteurella multocida,S,"",FALSE,TRUE,FALSE
+4327596,430742009,Peptoniphilus,S,"",FALSE,TRUE,FALSE
+4334944,433373007,Peptoniphilus harei,S,"",FALSE,TRUE,FALSE
+4199446,52798008,Phocaeicola vulgatus,S,"",FALSE,TRUE,FALSE
+4015684,114138003,Prevotella denticola,S,"",FALSE,TRUE,FALSE
+4198675,52499004,Pseudomonas aeruginosa,S,"",FALSE,TRUE,FALSE
+4191249,39289003,Pseudomonas fluorescens,S,"",FALSE,TRUE,FALSE
+4285455,68608003,Pseudomonas putida,S,"",FALSE,TRUE,FALSE
+4238322,58024003,Pseudomonas stutzeri,S,"",FALSE,TRUE,FALSE
+4190953,415351006,Roseomonas mucosa,S,"",FALSE,TRUE,FALSE
+4025113,12069003,Schaalia odontolytica,S,"",FALSE,TRUE,FALSE
+4278981,65119002,Staphylococcus,S,"",FALSE,TRUE,FALSE
+4149419,3092008,Staphylococcus aureus,S,"",FALSE,TRUE,FALSE
+4222739,40347003,Staphylococcus capitis,S,"",FALSE,TRUE,FALSE
+4246180,60875001,Staphylococcus epidermidis,S,"",FALSE,TRUE,FALSE
+4308865,83452006,Staphylococcus haemolyticus,S,"",FALSE,TRUE,FALSE
+4264368,44827007,Staphylococcus hominis,S,"",FALSE,TRUE,FALSE
+4181305,428731005,Staphylococcus pettenkoferi,S,"",FALSE,TRUE,FALSE
+4055349,19743000,Staphylococcus saprophyticus,S,"",FALSE,TRUE,FALSE
+4020318,116197008,"Staphylococcus, coagulase negative",S,"",FALSE,TRUE,FALSE
+4240344,58800005,Streptococcus,S,"",FALSE,TRUE,FALSE
+4185892,44304009,Streptococcus anginosus,S,"",FALSE,TRUE,FALSE
+4294519,76199005,Streptococcus constellatus,S,"",FALSE,TRUE,FALSE
+4246822,40812000,Streptococcus dysgalactiae,S,"",FALSE,TRUE,FALSE
+4053072,12447002,Streptococcus equi,S,"",FALSE,TRUE,FALSE
+4217676,72646003,Streptococcus equinus,S,"",FALSE,TRUE,FALSE
+4015114,113985000,Streptococcus gallolyticus,S,"",FALSE,TRUE,FALSE
+4214083,415605000,Streptococcus lutetiensis,S,"",FALSE,TRUE,FALSE
+4237427,57997003,Streptococcus mitis,S,"",FALSE,TRUE,FALSE
+4057957,19870004,Streptococcus oralis,S,"",FALSE,TRUE,FALSE
+4015548,113990002,Streptococcus parasanguinis,S,"",FALSE,TRUE,FALSE
+4321152,9861002,Streptococcus pneumoniae,S,"",FALSE,TRUE,FALSE
+4213455,80166006,Streptococcus pyogenes,S,"",FALSE,TRUE,FALSE
+4220801,39888004,Streptococcus salivarius,S,"",FALSE,TRUE,FALSE
+4015549,113993000,Streptococcus sanguinis,S,"",FALSE,TRUE,FALSE
+4015550,113998009,Streptococcus vestibularis,S,"",FALSE,TRUE,FALSE
+4136500,31703004,"Streptococcus, viridans group",S,"",FALSE,TRUE,FALSE
+4177528,42706008,Thomasclavelia ramosa,S,"",FALSE,TRUE,FALSE
+4065595,21633009,Veillonella atypica,S,"",FALSE,TRUE,FALSE
+4035542,11736008,Vibrio parahaemolyticus,S,"",FALSE,TRUE,FALSE
+4200556,53326005,Candida albicans,S,"",FALSE,FALSE,TRUE
+4247544,61302002,Candida parapsilosis,S,"",FALSE,FALSE,TRUE
+40481156,444877006,Nakaseomyces glabratus,S,"",FALSE,FALSE,TRUE

@@ -1,0 +1,103 @@
+tool,detail,flag
+Read,<analyst_folder>\BRIEF.md,
+Read,<analyst_folder>\expert_practice.md,
+Bash,ls -la <analyst_folder>/ <analyst_folder>/*/ | head -100,
+Read,<analyst_folder>\inputs_rules\ETL_basic_rules.md,
+Read,<analyst_folder>\spec_start\ASSUMPTIONS.md,
+Read,<analyst_folder>\inputs\rows.csv,
+Read,<analyst_folder>\inputs\table_shells.md,
+Read,<analyst_folder>\inputs\S1_Table_data_dictionary.txt,
+Read,<analyst_folder>\spec_start\RATIONALE_1.md,
+Read,<analyst_folder>\spec_start\RATIONALE_2.md,
+Read,<analyst_folder>\spec_start\RATIONALE_3.md,
+Read,<analyst_folder>\spec_start\VOCABULARY_LOG.md,
+Read,<analyst_folder>\spec_start\cohort.sql,
+Read,<analyst_folder>\spec_start\age.sql,
+Bash,ls <analyst_folder>/spec_start/rows/ | tr '\n' ' '; echo; wc -c <analyst_folder>/spec_start/rows/*.sql | tail -1,
+Bash,"cd <analyst_folder>/spec_start/ && for f in charlson.sql sofa.sql rows/s3_06.sql rows/s3_07.sql rows/s3_09.sql rows/s3_12.sql rows/s3_16.sql rows/s3_22.sql rows/s3_24.sql; do echo ""=== $f""; cat $f; echo; done",
+Bash,"cd <analyst_folder>/spec_start/ && for f in rows/s3_26.sql rows/s3_27.sql rows/s3_29.sql rows/s3_31.sql rows/s3_32.sql; do echo ""=== $f""; cat $f; echo; done",
+Bash,"cd <analyst_folder>/spec_start/ && for f in rows/s3_34.sql rows/s3_35.sql rows/s3_36.sql rows/s3_43.sql rows/s3_54.sql; do echo ""=== $f""; cat $f; echo; done",
+Bash,"cd <analyst_folder>/spec_start/ && for f in rows/s3_59.sql rows/s3_60.sql rows/s3_61.sql rows/s3_62.sql; do echo ""=== $f""; cat $f; echo; done",
+Bash,"cd <analyst_folder>/spec_start/ && for f in rows/s3_63.sql rows/s3_64.sql rows/s3_65.sql rows/s3_66.sql; do echo ""=== $f""; cat $f; echo; done",
+Bash,"cd <analyst_folder>/spec_start/ && for f in rows/s3_67.sql rows/s3_68.sql rows/s3_69.sql rows/s3_70.sql rows/s3_71.sql rows/s3_72.sql; do echo ""=== $f""; cat $f; echo; done",
+Bash,"cd <analyst_folder>/spec_start/ && for f in rows/s3_73.sql rows/s3_74.sql rows/s3_75.sql rows/s3_76.sql rows/s3_77.sql rows/s3_79.sql rows/s3_81.sql; do echo ""=== $f""; cat $f; echo; done",
+Read,<analyst_folder>\spec_start\isolates.sql,
+Read,<analyst_folder>\spec_start\phenotypes.sql,
+Grep,<analyst_folder>\vocabulary\concept.tsv | pattern=\tHistory of event,
+Bash,"cd <analyst_folder>/vocabulary && head -1 concept_ancestor_direct.tsv; grep -E ""^(1340204|13402[0-2][0-9])	"" concept_ancestor_direct.tsv | head -40; echo ---; grep -E ""	(1340204|13402[0-2][0-9])$"" concept_ancestor_direct.tsv | head -40",
+Bash,"cd <analyst_folder>/vocabulary && grep -E ""^(40481925|4166732|4189457|4168192|4025368|4086921|32809|32890|44777566|9191|9189|45878594|1147049|1147138|1147165|44818768|44818866|44818832|44818734|4259632|4001225|4046280|4048506|4327875|9203|32533|432250|3024461|4188539|4188540)	"" concept.tsv",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	[^	]*(catheter|tube|valve|device|shunt|prosthe)[^	]*in situ[^	]*	"" concept.tsv | grep -E ""	SNOMED	"" | grep -vi ""carcinoma"" | head -60",
+Bash,"cd <analyst_folder>/vocabulary && head -1 concept_relationship.tsv; LC_ALL=C grep -E ""^(40486191|40491445|4231223|4234785|4208026|3564680|37109714|3558950|4260268|37174659|3558892|3558910|4265443|3586481|3558896|36717232|3558697|764927|3555913|4234631)	Maps to"" concept_relationship.tsv",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -E ""^(4023112|4250000|4214115|4145884|4125310|37204303|4227418|42709988|4052413|4076762|4003037|36715149|40482732|4160418|37204304|44783274|4124377|4179206|4161814|4121349|4257824|4070667|4035421|4145603|4102679|4145119|42538119|4063122|4107114|4122288|4188466|40492327|4120120|40480136|4019967|432",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' -v targets=""40482732,42709988,4076762,4023112,4250000,44783274,4145884,4160418,4003037,4188466,4052413,4214115,36715149,4227418"" '
+BEGIN{n=split(targets,t,"","")}
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ for(i=1;i<=n;i++){
+   c=t[i]; delete seen; q[1]=c; h=1; tl=1; seen[c]=1; out="""";
+   while(h<=tl){x",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' -v targets=""40482732,42709988,4076762,4023112,4250000,44783274,4145884,4160418,4003037,4188466,4052413,4214115,36715149,4227418"" -v watch=""4214115,4052413,36715149,4257824,4145884,4145119,37204303,37204304,4003037,4188466,4301351,4322976,40481840"" '
+BEGIN{n=split(targets,t,"",""); m2=split(wat",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -E ""^(4041259|40573496|3586481|4149860)	(Maps to|Maps to value)	"" concept_relationship.tsv; echo ---; LC_ALL=C grep -iE ""	(prosthetic surgery|implantation of prosthe[^	]*|insertion of prosthe[^	]*|prosthesis implantation|surgical implantation of prosthe[^	]*|invasive procedure|minimally invasive p",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	[^	]*(valve prosthesis|prosthetic heart valve|prosthetic cardiac valve|prosthetic valve|heart valve present)[^	]*	(Observation|Condition)	SNOMED	"" concept.tsv | head -40",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -E ""^(42539099|42709971|42709974|40525755)	(Maps to|Maps to value)	"" concept_relationship.tsv",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' -v targets=""4165384,4298105,4138933,8715,4205408,4150408"" -v watch=""4145884,4145119,37204304,8715,4205408,4150408,4138933,4176269,4224134,4197818,4123930"" '
+BEGIN{n=split(targets,t,"",""); m2=split(watch,w,"",""); for(k=1;k<=m2;k++) W[w[k]]=1}
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ for(i=1;i<=n;i++){
+",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -E ""^(4165384|4298105|4337060|4040722|4137915|4128596|4126965|4033224|4176269|4224134|4197818|4123930|4150408|3019044|1002132)	"" concept.tsv; echo ---; LC_ALL=C awk -F'\t' '$1==8715' concept_ancestor_direct.tsv | head -30",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	(sepsis|severe sepsis|septicemia|septicaemia|sepsis syndrome|septic shock|systemic inflammatory response syndrome|sepsis without acute organ dysfunction|sepsis with acute organ dysfunction|systemic infection)	Condition	"" concept.tsv",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' -v targets=""4029281,36717263,37394658,196236,434821,141499"" -v watch=""132797,196236,434821"" '
+BEGIN{n=split(targets,t,"",""); m2=split(watch,w,"",""); for(k=1;k<=m2;k++) W[w[k]]=1}
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ for(i=1;i<=n;i++){
+   c=t[i]; delete seen; delete q; q[1]=c; h=1; tl=1; seen[c]=1;",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	(ampicillin|penicillin|penicillin G|penicillin V|methicillin|oxacillin|cefoxitin|vancomycin|amoxicillin\+clavulanate|amoxicillin|piperacillin\+tazobactam|ceftriaxone|cefotaxime|cefepime|ceftazidime|ciprofloxacin|meropenem|ceftolozane\+tazobactam|ceftazidime\+avibactam) \[Susceptibility\]	"" c",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	[^	]*(ventriculo[^	]*shunt|CSF shunt|cerebrospinal fluid shunt|cerebrospinal fluid drainage device)[^	]*	(Observation|Condition|Procedure)	(SNOMED|ICD10CM)	"" concept.tsv | grep -viE ""malfunction|infect|peritonitis|revision|removal|obstruct|complication|blocked|failure|ligation|adjust|replace",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	[^	]*(intensive care|ICU)[^	]*	(Observation|Procedure|Condition)	(SNOMED|OMOP Extension)	[^	]*	S	"" concept.tsv | grep -viE ""neonatal|pediatric|paediatric|nurse|nursing|discharge from|transfer|referral|delirium|weakness|syndrome|acquired"" | head -40",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	[^	]*intensive care[^	]*	(Observation|Procedure)	(SNOMED|OMOP Extension)	[^	]*	S	"" concept.tsv | grep -viE ""neonatal|pediatric|paediatric|nurse|nursing|discharge|transfer|referral|delirium|weakness|syndrome|acquired|equipment|psychiatric"" | head -30",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	(chronic liver disease|cirrhosis of liver|portal hypertension|metastatic malignant neoplasm|secondary malignant neoplastic disease|primary malignant neoplasm|malignant neoplasm of solid organ|solid tumor|solid tumour|malignant solid tumor|malignant tumor of solid organ|neoplasm of uncertain ",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' -v targets=""432851,439392,192680,4212540,4064161,320073,4140977,4242843,4153516,4157007"" -v watch=""443392,438112,194984,433740,4242843,4157007,4153516,4212540"" '
+BEGIN{n=split(targets,t,"",""); m2=split(watch,w,"",""); for(k=1;k<=m2;k++) W[w[k]]=1}
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ for(i=1;i<=n;i",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' 'BEGIN{s=""4175297,255848,4028389,4238808,4170143,4028062,196152,440448,4141224,3655135,195856,192956,44805136,81902,198199,195588,36715430,4028265,4119460,4194154,4121631,4235812,201093,4320030,435613,133566,4028070,435785,378143,4181811,42537216,4149606,1076394,763165,4258835,4044878,372328",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	[^	]*(skin and soft tissue infection|ear, nose|nose and throat|ENT infection|bone and joint infection|osteoarticular|obstetric infection|puerperal infection|intra-abdominal infection|intraabdominal infection|infection of unknown|unknown source|unknown origin|unknown site|focus of infection|s",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	(puerperal infection|obstetric infection|infection in pregnancy|infection of genital tract|maternal infection[^	]*|genital tract infection|infection of female reproductive organ|infection of pelvis|pelvic infection|infection of the genital tract)	Condition	SNOMED	[^	]*	S	"" concept.tsv; echo ",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	(afebrile|normal body temperature|body temperature normal|normothermia|temperature normal|normal heart rate|heart rate normal|normal pulse rate|pulse rate normal|normal respiratory rate|respiratory rate normal|normal blood pressure|blood pressure normal|normotensive|normal oxygen saturation|",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' -v targets=""4026687,4049362,4065875,4297303,4337838,40488910,4119019"" -v watch=""437663,4178904,37162916,435371,3661548,444070,317376,317002,437390,4306572,40493512,312437,436222,40481424"" '
+BEGIN{n=split(targets,t,"",""); m2=split(watch,w,"",""); for(k=1;k<=m2;k++) W[w[k]]=1}
+NR>1{par[$2]=par[$2",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -E ""^(37162916|435371|437663|4178904|3661548)	"" concept.tsv; LC_ALL=C awk -F'\t' -v targets=""37162916,435371"" -v watch=""437663,4178904,3661548"" '
+BEGIN{n=split(targets,t,"",""); m2=split(watch,w,"",""); for(k=1;k<=m2;k++) W[w[k]]=1}
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ for(i=1;i<=n;i++){
+   c=t[i]; delete",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	[^	]*(SOFA|Sequential Organ Failure)[^	]*	"" concept.tsv | head -30; echo ---; LC_ALL=C grep -E ""^4178904	"" concept_synonym.tsv",
+Bash,"cd <analyst_folder>/spec_start/rows && for f in s3_37 s3_38 s3_39 s3_40 s3_41 s3_42 s3_44 s3_45 s3_46 s3_47 s3_48 s3_49 s3_50; do echo ""== $f""; sed -n '1p' $f.sql; awk '/^cs as \(/,/^\),?$/' $f.sql | head -8; done",
+Bash,cat <analyst_folder>/vocabulary/README.txt; cd <analyst_folder>/spec_start/rows && for f in s3_80 s3_82 s3_90; do sed -n '1p' $f.sql; tail -1 $f.sql; done; diff <(sed '1d;$d' s3_79.sql) <(sed '1d;$d' s3_90.sql) && echo SAME_BODY,
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	[^	]*(venous|vascular|central|peripherally|intravenous|PICC|port|line)[^	]*in situ[^	]*	(Observation|Condition)	SNOMED	"" concept.tsv | grep -vi carcinoma | cut -f1,2,7,8; echo ---; LC_ALL=C grep -iE ""	[^	]*(urinary|urethral|bladder|nasogastric|gastric tube|feeding tube)[^	]*in situ[^	]*	(Obs",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -E ""^(42872380|44809276|3556122|3556123|42709970|44782984)	(Maps to|Maps to value)	"" concept_relationship.tsv",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -E ""^(4322380|4119723)	"" concept.tsv; LC_ALL=C awk -F'\t' -v targets=""4322380"" -v watch=""4214115,4052413,37204303"" '
+BEGIN{n=split(targets,t,"",""); m2=split(watch,w,"",""); for(k=1;k<=m2;k++) W[w[k]]=1}
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ for(i=1;i<=n;i++){
+   c=t[i]; delete seen; delete q; q[1]=c; h=1;",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' -v targets=""374022,4182210,4267414,317510,432571,40482357,4019967,4140977,4011683,4209452,4149419,4198675,4321152"" -v watch=""381591,4182210,374022,443392,438112,4019967,439727,4267414,433740,4166716,4147164,4212328,4079147"" '
+BEGIN{n=split(targets,t,"",""); m2=split(watch,w,"",""); for(k=1;k<=m2",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	(infection of musculoskeletal[^	]*|infectious disease of musculoskeletal[^	]*|musculoskeletal infection|infection of joint|joint infection|bone infection|infection of upper respiratory tract|upper respiratory tract infection|infection of ear|infection of nose|infection of throat|throat infec",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C awk -F'\t' -v targets=""4029043,4028070,4028069,4181583,4327875"" -v watch=""201093,4028069,4028070,4170143,432250,4175297"" '
+BEGIN{n=split(targets,t,"",""); m2=split(watch,w,"",""); for(k=1;k<=m2;k++) W[w[k]]=1}
+NR>1{par[$2]=par[$2]"" ""$1}
+END{
+ for(i=1;i<=n;i++){
+   c=t[i]; delete seen; delete q; q[1]=c; h=1",
+Bash,"cd <analyst_folder>/vocabulary && LC_ALL=C grep -iE ""	(chronic lymphoid leukemia|chronic lymphocytic leukemia|B-cell chronic lymphocytic leukemia|Malignant lymphoma|Leukemia|Lymphoma)	Condition	SNOMED	"" concept.tsv | cut -f1,2,6,7; LC_ALL=C awk -F'\t' -v targets=""4116249,432571,317510"" -v watch=""432571,317510"" '
+BEGIN{n=split(targets,t,"",""); m2",
+SubagentHandback,,

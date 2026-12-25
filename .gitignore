@@ -1,0 +1,13 @@
+# Output of run_all.R (aggregates, but specific to each run)
+output/
+# Patient-level data must never enter the repository
+data/
+raw.csv
+raw_cleaned.csv
+*.rds
+*.RData
+*.rda
+# Local settings and credentials
+.Renviron
+.Rhistory
+.Rproj.user/

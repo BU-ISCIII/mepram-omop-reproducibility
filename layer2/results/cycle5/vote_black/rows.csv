@@ -1,0 +1,211 @@
+row_id,mode,appendix,section,row,kind,cells,same_printed,figures,same_figures,same_p,reproduced,both,raw_only,omop_only,kappa
+s3_04,end_to_end,3,Sociodemographic data,Patients,patients,11,11,10,10,TRUE,TRUE,,,,
+s3_05,end_to_end,3,Sociodemographic data,Age [median (IQR)],median_iqr,11,11,10,10,TRUE,TRUE,,,,
+s3_06,end_to_end,3,Sociodemographic data,Over 65,binary,11,11,10,10,TRUE,TRUE,2457,0,0,1
+s3_07,end_to_end,3,Sociodemographic data,Men,binary,11,11,10,10,TRUE,TRUE,2198,0,0,1
+s3_09,end_to_end,3,Symptoms,Fever,binary,11,11,10,10,TRUE,TRUE,2718,0,0,1
+s3_10,end_to_end,3,Symptoms,Shortness of breath,binary,11,11,10,10,TRUE,TRUE,966,0,0,1
+s3_11,end_to_end,3,Symptoms,Cough,binary,11,11,10,10,TRUE,TRUE,904,0,0,1
+s3_12,end_to_end,3,Symptoms,Abdominal pain,binary,11,11,10,10,TRUE,TRUE,632,0,0,1
+s3_13,end_to_end,3,Symptoms,Vomiting,binary,11,11,10,10,TRUE,TRUE,605,0,0,1
+s3_14,end_to_end,3,Symptoms,Dysuria,binary,11,11,10,10,TRUE,TRUE,397,0,0,1
+s3_15,end_to_end,3,Symptoms,Diarrhoea,binary,11,11,10,10,TRUE,TRUE,411,0,0,1
+s3_16,end_to_end,3,Symptoms,Pain in the renal fossa,binary,11,11,10,10,TRUE,TRUE,235,0,0,1
+s3_17,end_to_end,3,Symptoms,Joint pain,binary,11,11,10,10,TRUE,TRUE,158,0,0,1
+s3_18,end_to_end,3,Symptoms,Nausea,binary,11,11,10,10,TRUE,TRUE,376,0,0,1
+s3_19,end_to_end,3,Symptoms,Skin lesions,binary,11,11,10,10,TRUE,TRUE,125,0,0,1
+s3_20,end_to_end,3,Symptoms,Cephalalgia,binary,11,11,10,10,TRUE,TRUE,177,0,0,1
+s3_21,end_to_end,3,Symptoms,Rib pain,binary,11,11,10,10,TRUE,TRUE,195,0,0,1
+s3_22,end_to_end,3,Symptoms,Pollakiuria,binary,11,11,10,10,TRUE,TRUE,178,0,0,1
+s3_23,end_to_end,3,Symptoms,Mucous membranes lesions,binary,11,11,10,10,TRUE,TRUE,24,0,0,1
+s3_24,end_to_end,3,Symptoms,Tenesmus,binary,11,11,10,10,TRUE,TRUE,65,0,0,1
+s3_26,end_to_end,3,Signs,Tachycardia,binary,11,11,10,10,TRUE,TRUE,2366,0,0,1
+s3_27,end_to_end,3,Signs,Hypoxaemia,binary,11,11,10,10,TRUE,TRUE,1438,0,0,1
+s3_28,end_to_end,3,Signs,Hypotension,binary,11,11,10,10,TRUE,TRUE,1242,0,0,1
+s3_29,end_to_end,3,Signs,Fever,binary,11,11,10,10,TRUE,TRUE,1168,0,0,1
+s3_30,end_to_end,3,Signs,Tachypnoea,binary,11,11,10,10,TRUE,TRUE,1107,0,0,1
+s3_31,end_to_end,3,Signs,Altered mental status,binary,11,11,10,10,TRUE,TRUE,697,0,0,1
+s3_32,end_to_end,3,Signs,Hypothermia,binary,11,11,10,10,TRUE,TRUE,248,0,0,1
+s3_34,end_to_end,3,Comorbidities,Diabetes,binary,11,11,10,10,TRUE,TRUE,1041,0,0,1
+s3_35,end_to_end,3,Comorbidities,Immunosuppression,binary,11,11,10,10,TRUE,TRUE,948,0,0,1
+s3_36,end_to_end,3,Comorbidities,Neoplasia,binary,11,11,10,10,TRUE,TRUE,872,0,0,1
+s3_37,end_to_end,3,Comorbidities,Chronic kidney disease,binary,11,11,10,10,TRUE,TRUE,780,0,0,1
+s3_38,end_to_end,3,Comorbidities,Congestive heart failure,binary,11,11,10,10,TRUE,TRUE,666,0,0,1
+s3_39,end_to_end,3,Comorbidities,Chronic lung disease,binary,11,11,10,10,TRUE,TRUE,634,0,0,1
+s3_40,end_to_end,3,Comorbidities,Cerebrovascular disease,binary,11,11,10,10,TRUE,TRUE,414,0,0,1
+s3_41,end_to_end,3,Comorbidities,Peripheral vascular disease,binary,11,11,10,10,TRUE,TRUE,409,0,0,1
+s3_42,end_to_end,3,Comorbidities,Dementia,binary,11,11,10,10,TRUE,TRUE,362,0,0,1
+s3_43,end_to_end,3,Comorbidities,Liver disease,binary,11,0,10,0,FALSE,FALSE,269,0,8,0.9842315487646
+s3_44,end_to_end,3,Comorbidities,Myocardial infarction,binary,11,11,10,10,TRUE,TRUE,259,0,0,1
+s3_45,end_to_end,3,Comorbidities,Lymphoma,binary,11,11,10,10,TRUE,TRUE,209,0,0,1
+s3_46,end_to_end,3,Comorbidities,Leukaemia,binary,11,11,10,10,TRUE,TRUE,133,0,0,1
+s3_47,end_to_end,3,Comorbidities,Collagenopathy,binary,11,11,10,10,TRUE,TRUE,109,0,0,1
+s3_48,end_to_end,3,Comorbidities,Peptic ulcer,binary,11,11,10,10,TRUE,TRUE,58,0,0,1
+s3_49,end_to_end,3,Comorbidities,AIDS,binary,11,11,10,10,TRUE,TRUE,40,0,0,1
+s3_50,end_to_end,3,Comorbidities,Hemiplegia,binary,11,11,10,10,TRUE,TRUE,36,0,0,1
+s3_51,end_to_end,3,Comorbidities,Charlson index [mean (SD)],mean_sd,11,11,10,10,TRUE,TRUE,,,,
+s3_53,end_to_end,3,Severity,SOFA [mean (SD)],mean_sd,11,11,10,10,TRUE,TRUE,,,,
+s3_54,end_to_end,3,Severity,qSOFA 0,binary,11,11,10,10,TRUE,TRUE,1704,0,0,1
+s3_55,end_to_end,3,Severity,qSOFA 1,binary,11,11,10,10,TRUE,TRUE,1393,0,0,1
+s3_56,end_to_end,3,Severity,qSOFA 2,binary,11,11,10,10,TRUE,TRUE,620,0,0,1
+s3_57,end_to_end,3,Severity,qSOFA 3,binary,11,11,10,10,TRUE,TRUE,138,0,0,1
+s3_59,end_to_end,3,Previous risk factors for MDRO,Hospital admission < last 12 months,binary,11,11,10,10,TRUE,TRUE,1926,0,0,1
+s3_60,end_to_end,3,Previous risk factors for MDRO,Antibiotics < last 3 months,binary,11,4,10,4,FALSE,FALSE,1426,3,0,0.998331293321984
+s3_61,end_to_end,3,Previous risk factors for MDRO,Infection < last 12 months,binary,11,4,10,4,FALSE,FALSE,1195,4,0,0.997576713822789
+s3_62,end_to_end,3,Previous risk factors for MDRO,Hospital admission < last month,binary,11,11,10,10,TRUE,TRUE,869,0,0,1
+s3_63,end_to_end,3,Previous risk factors for MDRO,Venous catheter,binary,11,11,10,10,TRUE,TRUE,515,0,0,1
+s3_64,end_to_end,3,Previous risk factors for MDRO,Other indwelling devices,binary,11,11,10,10,TRUE,TRUE,509,0,0,1
+s3_65,end_to_end,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,binary,11,11,10,10,TRUE,TRUE,502,0,0,1
+s3_66,end_to_end,3,Previous risk factors for MDRO,MDRO infection < last 12 months,binary,11,11,10,10,TRUE,TRUE,529,0,0,1
+s3_67,end_to_end,3,Previous risk factors for MDRO,Urinary catheter,binary,11,11,10,10,TRUE,TRUE,328,0,0,1
+s3_68,end_to_end,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,binary,11,11,10,10,TRUE,TRUE,278,0,0,1
+s3_69,end_to_end,3,Previous risk factors for MDRO,Colonisation < last 12 months,binary,11,11,10,10,TRUE,TRUE,227,0,0,1
+s3_70,end_to_end,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,binary,11,11,10,10,TRUE,TRUE,196,0,0,1
+s3_71,end_to_end,3,Previous risk factors for MDRO,ICU admission < last 12 months,binary,11,11,10,10,TRUE,TRUE,181,0,0,1
+s3_72,end_to_end,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,binary,11,11,10,10,TRUE,TRUE,227,0,0,1
+s3_73,end_to_end,3,Previous risk factors for MDRO,Prosthetic cardiac valve,binary,11,11,10,10,TRUE,TRUE,106,0,0,1
+s3_74,end_to_end,3,Previous risk factors for MDRO,Permanent haemodialysis,binary,11,11,10,10,TRUE,TRUE,98,0,0,1
+s3_75,end_to_end,3,Previous risk factors for MDRO,Peritoneal dialysis,binary,11,11,10,10,TRUE,TRUE,19,0,0,1
+s3_76,end_to_end,3,Previous risk factors for MDRO,Nasogastric tube,binary,11,11,10,10,TRUE,TRUE,11,0,0,1
+s3_77,end_to_end,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,binary,11,11,10,10,TRUE,TRUE,13,0,0,1
+s3_79,end_to_end,3,Site of infection,Urinary,binary,11,11,10,10,TRUE,TRUE,1282,0,0,1
+s3_80,end_to_end,3,Site of infection,Pulmonary,binary,11,11,10,10,TRUE,TRUE,1148,0,0,1
+s3_81,end_to_end,3,Site of infection,Unknown,binary,11,11,10,10,TRUE,TRUE,436,0,0,1
+s3_82,end_to_end,3,Site of infection,Intra-abdominal,binary,11,11,10,10,TRUE,TRUE,406,0,0,1
+s3_83,end_to_end,3,Site of infection,Biliary,binary,11,11,10,10,TRUE,TRUE,190,0,0,1
+s3_84,end_to_end,3,Site of infection,Skin and soft tissue,binary,11,11,10,10,TRUE,TRUE,175,0,0,1
+s3_85,end_to_end,3,Site of infection,Venous catheter,binary,11,11,10,10,TRUE,TRUE,70,0,0,1
+s3_86,end_to_end,3,Site of infection,"Ear, nose and throath",binary,11,11,10,10,TRUE,TRUE,41,0,0,1
+s3_87,end_to_end,3,Site of infection,Cardiovascular,binary,11,11,10,10,TRUE,TRUE,38,0,0,1
+s3_88,end_to_end,3,Site of infection,Osteoarticular,binary,11,0,10,0,FALSE,FALSE,0,31,0,0
+s3_89,end_to_end,3,Site of infection,Central Nervous System,binary,11,11,10,10,TRUE,TRUE,29,0,0,1
+s3_90,end_to_end,3,Site of infection,Obstetrics-gynaecological,binary,11,11,10,10,TRUE,TRUE,9,0,0,1
+s4_02,end_to_end,4,,Escherichia coli,aetiology,7,2,6,2,FALSE,FALSE,,,,
+s4_03,end_to_end,4,,Klebsiella pneumoniae,aetiology,7,5,6,5,FALSE,FALSE,,,,
+s4_04,end_to_end,4,,Staphylococcus aureus,aetiology,7,5,6,5,FALSE,FALSE,,,,
+s4_05,end_to_end,4,,Pseudomonas aeruginosa,aetiology,7,3,6,2,TRUE,FALSE,,,,
+s4_06,end_to_end,4,,Streptococcus pneumoniae,aetiology,7,6,6,6,FALSE,FALSE,,,,
+s4_07,end_to_end,4,,Other Enterobacterales,aetiology,7,4,6,4,FALSE,FALSE,,,,
+s4_08,end_to_end,4,,Other bacteria,aetiology,7,5,6,4,TRUE,FALSE,,,,
+s4_09,end_to_end,4,,Total isolates,total_isolates,6,4,6,4,TRUE,FALSE,,,,
+s4_10,end_to_end,4,,Total patients with bacteraemia,total_patients,3,1,3,1,TRUE,FALSE,,,,
+s5_03,end_to_end,5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_04,end_to_end,5,,Ciprofloxacin-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_05,end_to_end,5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_06,end_to_end,5,,Ceftazidime-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_07,end_to_end,5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_08,end_to_end,5,,Cefepime-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_09,end_to_end,5,,Meropenem-resistant Gram-negative bacillus,phenotype,7,5,6,5,FALSE,FALSE,,,,
+s5_10,end_to_end,5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,phenotype,7,6,6,6,FALSE,FALSE,,,,
+s5_11,end_to_end,5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,phenotype,7,6,6,6,FALSE,FALSE,,,,
+s5_13,end_to_end,5,,Ampicillin- or penicillin-resistant Gram-positive coccus,phenotype,7,3,6,3,FALSE,FALSE,,,,
+s5_14,end_to_end,5,,Meticillin-resistant Gram-positive coccus,phenotype,7,4,6,4,FALSE,FALSE,,,,
+s5_15,end_to_end,5,,Vancomycin-resistant Gram-positive coccus,phenotype,7,7,6,6,TRUE,TRUE,,,,
+s5_16,end_to_end,5,,Total MDRO isolates,total_mdro,4,1,3,1,FALSE,FALSE,,,,
+s5_17,end_to_end,5,,Total isolates,total_isolates,3,1,3,1,TRUE,FALSE,,,,
+s5_18,end_to_end,5,,Total patients with bacteraemia,total_patients,3,1,3,1,TRUE,FALSE,,,,
+s3_04,source_groups,3,Sociodemographic data,Patients,patients,11,11,10,10,TRUE,TRUE,,,,
+s3_05,source_groups,3,Sociodemographic data,Age [median (IQR)],median_iqr,11,11,10,10,TRUE,TRUE,,,,
+s3_06,source_groups,3,Sociodemographic data,Over 65,binary,11,11,10,10,TRUE,TRUE,2457,0,0,1
+s3_07,source_groups,3,Sociodemographic data,Men,binary,11,11,10,10,TRUE,TRUE,2198,0,0,1
+s3_09,source_groups,3,Symptoms,Fever,binary,11,11,10,10,TRUE,TRUE,2718,0,0,1
+s3_10,source_groups,3,Symptoms,Shortness of breath,binary,11,11,10,10,TRUE,TRUE,966,0,0,1
+s3_11,source_groups,3,Symptoms,Cough,binary,11,11,10,10,TRUE,TRUE,904,0,0,1
+s3_12,source_groups,3,Symptoms,Abdominal pain,binary,11,11,10,10,TRUE,TRUE,632,0,0,1
+s3_13,source_groups,3,Symptoms,Vomiting,binary,11,11,10,10,TRUE,TRUE,605,0,0,1
+s3_14,source_groups,3,Symptoms,Dysuria,binary,11,11,10,10,TRUE,TRUE,397,0,0,1
+s3_15,source_groups,3,Symptoms,Diarrhoea,binary,11,11,10,10,TRUE,TRUE,411,0,0,1
+s3_16,source_groups,3,Symptoms,Pain in the renal fossa,binary,11,11,10,10,TRUE,TRUE,235,0,0,1
+s3_17,source_groups,3,Symptoms,Joint pain,binary,11,11,10,10,TRUE,TRUE,158,0,0,1
+s3_18,source_groups,3,Symptoms,Nausea,binary,11,11,10,10,TRUE,TRUE,376,0,0,1
+s3_19,source_groups,3,Symptoms,Skin lesions,binary,11,11,10,10,TRUE,TRUE,125,0,0,1
+s3_20,source_groups,3,Symptoms,Cephalalgia,binary,11,11,10,10,TRUE,TRUE,177,0,0,1
+s3_21,source_groups,3,Symptoms,Rib pain,binary,11,11,10,10,TRUE,TRUE,195,0,0,1
+s3_22,source_groups,3,Symptoms,Pollakiuria,binary,11,11,10,10,TRUE,TRUE,178,0,0,1
+s3_23,source_groups,3,Symptoms,Mucous membranes lesions,binary,11,11,10,10,TRUE,TRUE,24,0,0,1
+s3_24,source_groups,3,Symptoms,Tenesmus,binary,11,11,10,10,TRUE,TRUE,65,0,0,1
+s3_26,source_groups,3,Signs,Tachycardia,binary,11,11,10,10,TRUE,TRUE,2366,0,0,1
+s3_27,source_groups,3,Signs,Hypoxaemia,binary,11,11,10,10,TRUE,TRUE,1438,0,0,1
+s3_28,source_groups,3,Signs,Hypotension,binary,11,11,10,10,TRUE,TRUE,1242,0,0,1
+s3_29,source_groups,3,Signs,Fever,binary,11,11,10,10,TRUE,TRUE,1168,0,0,1
+s3_30,source_groups,3,Signs,Tachypnoea,binary,11,11,10,10,TRUE,TRUE,1107,0,0,1
+s3_31,source_groups,3,Signs,Altered mental status,binary,11,11,10,10,TRUE,TRUE,697,0,0,1
+s3_32,source_groups,3,Signs,Hypothermia,binary,11,11,10,10,TRUE,TRUE,248,0,0,1
+s3_34,source_groups,3,Comorbidities,Diabetes,binary,11,11,10,10,TRUE,TRUE,1041,0,0,1
+s3_35,source_groups,3,Comorbidities,Immunosuppression,binary,11,11,10,10,TRUE,TRUE,948,0,0,1
+s3_36,source_groups,3,Comorbidities,Neoplasia,binary,11,11,10,10,TRUE,TRUE,872,0,0,1
+s3_37,source_groups,3,Comorbidities,Chronic kidney disease,binary,11,11,10,10,TRUE,TRUE,780,0,0,1
+s3_38,source_groups,3,Comorbidities,Congestive heart failure,binary,11,11,10,10,TRUE,TRUE,666,0,0,1
+s3_39,source_groups,3,Comorbidities,Chronic lung disease,binary,11,11,10,10,TRUE,TRUE,634,0,0,1
+s3_40,source_groups,3,Comorbidities,Cerebrovascular disease,binary,11,11,10,10,TRUE,TRUE,414,0,0,1
+s3_41,source_groups,3,Comorbidities,Peripheral vascular disease,binary,11,11,10,10,TRUE,TRUE,409,0,0,1
+s3_42,source_groups,3,Comorbidities,Dementia,binary,11,11,10,10,TRUE,TRUE,362,0,0,1
+s3_43,source_groups,3,Comorbidities,Liver disease,binary,11,0,10,0,FALSE,FALSE,269,0,8,0.9842315487646
+s3_44,source_groups,3,Comorbidities,Myocardial infarction,binary,11,11,10,10,TRUE,TRUE,259,0,0,1
+s3_45,source_groups,3,Comorbidities,Lymphoma,binary,11,11,10,10,TRUE,TRUE,209,0,0,1
+s3_46,source_groups,3,Comorbidities,Leukaemia,binary,11,11,10,10,TRUE,TRUE,133,0,0,1
+s3_47,source_groups,3,Comorbidities,Collagenopathy,binary,11,11,10,10,TRUE,TRUE,109,0,0,1
+s3_48,source_groups,3,Comorbidities,Peptic ulcer,binary,11,11,10,10,TRUE,TRUE,58,0,0,1
+s3_49,source_groups,3,Comorbidities,AIDS,binary,11,11,10,10,TRUE,TRUE,40,0,0,1
+s3_50,source_groups,3,Comorbidities,Hemiplegia,binary,11,11,10,10,TRUE,TRUE,36,0,0,1
+s3_51,source_groups,3,Comorbidities,Charlson index [mean (SD)],mean_sd,11,11,10,10,TRUE,TRUE,,,,
+s3_53,source_groups,3,Severity,SOFA [mean (SD)],mean_sd,11,11,10,10,TRUE,TRUE,,,,
+s3_54,source_groups,3,Severity,qSOFA 0,binary,11,11,10,10,TRUE,TRUE,1704,0,0,1
+s3_55,source_groups,3,Severity,qSOFA 1,binary,11,11,10,10,TRUE,TRUE,1393,0,0,1
+s3_56,source_groups,3,Severity,qSOFA 2,binary,11,11,10,10,TRUE,TRUE,620,0,0,1
+s3_57,source_groups,3,Severity,qSOFA 3,binary,11,11,10,10,TRUE,TRUE,138,0,0,1
+s3_59,source_groups,3,Previous risk factors for MDRO,Hospital admission < last 12 months,binary,11,11,10,10,TRUE,TRUE,1926,0,0,1
+s3_60,source_groups,3,Previous risk factors for MDRO,Antibiotics < last 3 months,binary,11,4,10,4,FALSE,FALSE,1426,3,0,0.998331293321984
+s3_61,source_groups,3,Previous risk factors for MDRO,Infection < last 12 months,binary,11,4,10,4,FALSE,FALSE,1195,4,0,0.997576713822789
+s3_62,source_groups,3,Previous risk factors for MDRO,Hospital admission < last month,binary,11,11,10,10,TRUE,TRUE,869,0,0,1
+s3_63,source_groups,3,Previous risk factors for MDRO,Venous catheter,binary,11,11,10,10,TRUE,TRUE,515,0,0,1
+s3_64,source_groups,3,Previous risk factors for MDRO,Other indwelling devices,binary,11,11,10,10,TRUE,TRUE,509,0,0,1
+s3_65,source_groups,3,Previous risk factors for MDRO,Ambulatory invasive procedures < last month,binary,11,11,10,10,TRUE,TRUE,502,0,0,1
+s3_66,source_groups,3,Previous risk factors for MDRO,MDRO infection < last 12 months,binary,11,11,10,10,TRUE,TRUE,529,0,0,1
+s3_67,source_groups,3,Previous risk factors for MDRO,Urinary catheter,binary,11,11,10,10,TRUE,TRUE,328,0,0,1
+s3_68,source_groups,3,Previous risk factors for MDRO,Prosthetic surgery < last 12 months,binary,11,11,10,10,TRUE,TRUE,278,0,0,1
+s3_69,source_groups,3,Previous risk factors for MDRO,Colonisation < last 12 months,binary,11,11,10,10,TRUE,TRUE,227,0,0,1
+s3_70,source_groups,3,Previous risk factors for MDRO,Non-prosthetic surgery < last 12 months,binary,11,11,10,10,TRUE,TRUE,196,0,0,1
+s3_71,source_groups,3,Previous risk factors for MDRO,ICU admission < last 12 months,binary,11,11,10,10,TRUE,TRUE,181,0,0,1
+s3_72,source_groups,3,Previous risk factors for MDRO,MDRO colonisation < last 12 months,binary,11,11,10,10,TRUE,TRUE,227,0,0,1
+s3_73,source_groups,3,Previous risk factors for MDRO,Prosthetic cardiac valve,binary,11,11,10,10,TRUE,TRUE,106,0,0,1
+s3_74,source_groups,3,Previous risk factors for MDRO,Permanent haemodialysis,binary,11,11,10,10,TRUE,TRUE,98,0,0,1
+s3_75,source_groups,3,Previous risk factors for MDRO,Peritoneal dialysis,binary,11,11,10,10,TRUE,TRUE,19,0,0,1
+s3_76,source_groups,3,Previous risk factors for MDRO,Nasogastric tube,binary,11,11,10,10,TRUE,TRUE,11,0,0,1
+s3_77,source_groups,3,Previous risk factors for MDRO,Ventriculoperitoneal shunt,binary,11,11,10,10,TRUE,TRUE,13,0,0,1
+s3_79,source_groups,3,Site of infection,Urinary,binary,11,11,10,10,TRUE,TRUE,1282,0,0,1
+s3_80,source_groups,3,Site of infection,Pulmonary,binary,11,11,10,10,TRUE,TRUE,1148,0,0,1
+s3_81,source_groups,3,Site of infection,Unknown,binary,11,11,10,10,TRUE,TRUE,436,0,0,1
+s3_82,source_groups,3,Site of infection,Intra-abdominal,binary,11,11,10,10,TRUE,TRUE,406,0,0,1
+s3_83,source_groups,3,Site of infection,Biliary,binary,11,11,10,10,TRUE,TRUE,190,0,0,1
+s3_84,source_groups,3,Site of infection,Skin and soft tissue,binary,11,11,10,10,TRUE,TRUE,175,0,0,1
+s3_85,source_groups,3,Site of infection,Venous catheter,binary,11,11,10,10,TRUE,TRUE,70,0,0,1
+s3_86,source_groups,3,Site of infection,"Ear, nose and throath",binary,11,11,10,10,TRUE,TRUE,41,0,0,1
+s3_87,source_groups,3,Site of infection,Cardiovascular,binary,11,11,10,10,TRUE,TRUE,38,0,0,1
+s3_88,source_groups,3,Site of infection,Osteoarticular,binary,11,0,10,0,FALSE,FALSE,0,31,0,0
+s3_89,source_groups,3,Site of infection,Central Nervous System,binary,11,11,10,10,TRUE,TRUE,29,0,0,1
+s3_90,source_groups,3,Site of infection,Obstetrics-gynaecological,binary,11,11,10,10,TRUE,TRUE,9,0,0,1
+s4_02,source_groups,4,,Escherichia coli,aetiology,7,2,6,2,FALSE,FALSE,,,,
+s4_03,source_groups,4,,Klebsiella pneumoniae,aetiology,7,5,6,5,FALSE,FALSE,,,,
+s4_04,source_groups,4,,Staphylococcus aureus,aetiology,7,5,6,5,FALSE,FALSE,,,,
+s4_05,source_groups,4,,Pseudomonas aeruginosa,aetiology,7,3,6,2,TRUE,FALSE,,,,
+s4_06,source_groups,4,,Streptococcus pneumoniae,aetiology,7,6,6,6,FALSE,FALSE,,,,
+s4_07,source_groups,4,,Other Enterobacterales,aetiology,7,4,6,4,FALSE,FALSE,,,,
+s4_08,source_groups,4,,Other bacteria,aetiology,7,5,6,4,TRUE,FALSE,,,,
+s4_09,source_groups,4,,Total isolates,total_isolates,6,4,6,4,TRUE,FALSE,,,,
+s4_10,source_groups,4,,Total patients with bacteraemia,total_patients,3,1,3,1,TRUE,FALSE,,,,
+s5_03,source_groups,5,,Amoxicillin/clavulanic acid-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_04,source_groups,5,,Ciprofloxacin-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_05,source_groups,5,,Ceftriaxone or cefotaxime-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_06,source_groups,5,,Ceftazidime-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_07,source_groups,5,,Piperacillin/tazobactam-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_08,source_groups,5,,Cefepime-resistant Gram-negative bacillus,phenotype,7,2,6,2,FALSE,FALSE,,,,
+s5_09,source_groups,5,,Meropenem-resistant Gram-negative bacillus,phenotype,7,5,6,5,FALSE,FALSE,,,,
+s5_10,source_groups,5,,Ceftolozane/tazobactam-resistant Gram-negative bacillus,phenotype,7,6,6,6,FALSE,FALSE,,,,
+s5_11,source_groups,5,,Ceftazidime/avibactam-resistant Gram-negative bacillus,phenotype,7,6,6,6,FALSE,FALSE,,,,
+s5_13,source_groups,5,,Ampicillin- or penicillin-resistant Gram-positive coccus,phenotype,7,3,6,3,FALSE,FALSE,,,,
+s5_14,source_groups,5,,Meticillin-resistant Gram-positive coccus,phenotype,7,4,6,4,FALSE,FALSE,,,,
+s5_15,source_groups,5,,Vancomycin-resistant Gram-positive coccus,phenotype,7,7,6,6,TRUE,TRUE,,,,
+s5_16,source_groups,5,,Total MDRO isolates,total_mdro,4,1,3,1,FALSE,FALSE,,,,
+s5_17,source_groups,5,,Total isolates,total_isolates,3,1,3,1,TRUE,FALSE,,,,
+s5_18,source_groups,5,,Total patients with bacteraemia,total_patients,3,1,3,1,TRUE,FALSE,,,,

@@ -1,0 +1,6 @@
+Compilation check of your delivery. Each query was run as select * from (<your query>) q limit 0 in a read-only
+transaction against the instance; no rows or counts were returned.
+
+{TABLE}
+
+{CLOSING}

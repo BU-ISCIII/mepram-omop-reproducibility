@@ -1,0 +1,4 @@
+variable,equal,different,missing_omop_only,missing_raw_only,missing_both
+age,3852,3,0,0,0
+Charlson,3855,0,0,0,0
+SOFA,3094,0,0,0,761

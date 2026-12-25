@@ -1,0 +1,5 @@
+row_id,row,section,figures,systematic_figures,mean_analysts_missing
+s3_43,Liver disease,Comorbidities,10,4,11.2
+s3_61,Infection < last 12 months,Previous risk factors for MDRO,10,7,11.6
+s3_68,Prosthetic surgery < last 12 months,Previous risk factors for MDRO,10,1,9.4
+s3_81,Unknown,Site of infection,10,2,8.1

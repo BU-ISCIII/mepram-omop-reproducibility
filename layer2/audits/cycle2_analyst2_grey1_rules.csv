@@ -1,0 +1,85 @@
+tool,detail,flag
+Read,<analyst_folder>\BRIEF.md,
+Read,<analyst_folder>\expert_practice.md,
+Bash,"ls -la ""<analyst_folder>/"" ""<analyst_folder>/spec_start"" ""<analyst_folder>/inputs"" ""<analyst_folder>/inputs_rules"" ""<analyst_folder>/ciclo2/analyst2_grey1_rul",
+Read,<analyst_folder>\inputs_rules\ETL_basic_rules.md,
+Read,<analyst_folder>\spec_start\ASSUMPTIONS.md,
+Read,<analyst_folder>\inputs\rows.csv,
+Read,<analyst_folder>\inputs\table_shells.md,
+Read,<analyst_folder>\spec_start\RATIONALE_1.md,
+Read,<analyst_folder>\spec_start\RATIONALE_2.md,
+Read,<analyst_folder>\spec_start\RATIONALE_3.md,
+Read,<analyst_folder>\spec_start\VOCABULARY_LOG.md,
+Bash,"ls -la ""<analyst_folder>/spec_start/rows""; wc -c ""<analyst_folder>/spec_start/rows/""*.sql | tail -1",
+Read,<analyst_folder>\spec_start\cohort.sql,
+Read,<analyst_folder>\spec_start\age.sql,
+Read,<analyst_folder>\spec_start\charlson.sql,
+Read,<analyst_folder>\spec_start\sofa.sql,
+Read,<analyst_folder>\spec_start\isolates.sql,
+Read,<analyst_folder>\spec_start\phenotypes.sql,
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_06 s3_07 s3_09 s3_10 s3_12; do echo ""=== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_16 s3_19 s3_22 s3_23 s3_24; do echo ""=== $f""; head -20 $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_24 s3_26 s3_29; do echo ""=== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_27 s3_28 s3_30 s3_31 s3_32; do echo ""=== $f""; head -12 $f.sql; echo ""...""; tail -8 $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_35 s3_36 s3_37 s3_39 s3_43 s3_49; do echo ""=== $f""; head -10 $f.sql; echo; done; echo ""=== s3_54""; cat s3_54.sql; diff s3_54.sql s3_57.sql",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_59 s3_60 s3_61 s3_62; do echo ""=== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_63 s3_64 s3_65; do echo ""=== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_66; do echo ""=== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_67 s3_68 s3_69; do echo ""=== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_70 s3_71 s3_72; do echo ""=== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && for f in s3_73 s3_74 s3_75 s3_76 s3_77; do echo ""=== $f""; cat $f.sql; echo; done",
+Bash,"cd ""<analyst_folder>/spec_start/rows"" && cat s3_79.sql; for f in s3_80 s3_81 s3_82 s3_83 s3_84 s3_85 s3_86 s3_87 s3_88 s3_89 s3_90; do echo ""== diff $f""; diff s3_79.sql $f.sql; done",
+Read,<analyst_folder>\inputs\S1_Table_data_dictionary.txt,
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -E ""^(40481925|4166732|4189457|4168192|1340204|1340218|1340216|1340206|9191|9189|45878594|4259632|3024461|4001225|4046280|4048506|1147049|1147138|1147165|32890|44818768|44818866|4327875|32809|44777566|443392|438112|4166716|4011683|4209452|4149419|4198675|4321152|8715|4138933|4280828|32533|432250|9203)	"" ",
+Bash,"cd ""<analyst_folder>/vocabulary"" && head -2 concept_ancestor_direct.tsv; echo ""--- parents of negations and 1340204/1340218/1340216""; grep -E ""	(40481925|4166732|4189457|4168192|1340204|1340218|1340216)$"" concept_ancestor_direct.tsv; echo ""--- children of 1340204""; grep -E ""^1340204	"" concept_ancestor_direct.tsv",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""	[^	]*(catheter|tube|valve|device|shunt|prosthe)[^	]*in situ	"" concept.tsv | grep -E ""	SNOMED	"" | head -60",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""	[^	]*(nasogastric|gastric tube|heart valve|cardiac valve|valve prosthesis|venous catheter|vascular catheter|venous access|ventricul)[^	]*in situ	"" concept.tsv | grep -E ""	SNOMED	""",
+Bash,"cd ""<analyst_folder>/vocabulary"" && head -1 concept_relationship.tsv; grep -E ""^(40491445|40486191|4208026|42709970|42539099|4265443|45763675|44783516|36717232|42872380|4231223|4234785|37109714|4260268)	(Maps to|Maps to value)	"" concept_relationship.tsv",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -E ""^(4188466|4145884|4125310|37204303|37204304|42709988|4052413|4076762|4322380|36715149|40482732|4227418|4287375|4214115|4124377|4121349|4070667|4063122|4122288|4102679|4014682|42538119|40492327|4301351|4257824|4250000|4165384|4145119)	"" concept.tsv",
+Bash,"cd ""<analyst_folder>/vocabulary""
+anc() { # print all ancestors of $1
+  local cur=""$1"" all="""" 
+  for i in $(seq 1 25); do
+    pat=$(echo $cur | tr ' ' '|')
+    [ -z ""$pat"" ] && break
+    par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' ')
+    new=""""
+    for p in $par; do case "" $all "" in *"" $p ""*) ;; *) all=""$",
+Bash,"cd ""<analyst_folder>/vocabulary""
+anc() { local cur=""$1"" all=""""; for i in $(seq 1 25); do pat=$(echo $cur | tr ' ' '|'); [ -z ""$pat"" ] && break; par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); new=""""; for p in $par; do case "" $all "" in *"" $p ""*) ;; *) all=""$all $p""; new=""$new $p"";; esac; done; cur=$(echo ",
+Bash,"cd ""<analyst_folder>/vocabulary""
+anc() { local cur=""$1"" all=""""; for i in $(seq 1 25); do pat=$(echo $cur | tr ' ' '|'); [ -z ""$pat"" ] && break; par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); new=""""; for p in $par; do case "" $all "" in *"" $p ""*) ;; *) all=""$all $p""; new=""$new $p"";; esac; done; cur=$(echo ",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	(Implantation of prosthesis|Insertion of prosthesis|Prosthetic implant[a-z]*|Prosthesis procedure|Prosthetic procedure|Procedure involving prosthesis|Prosthetic surgery|Fitting of prosthesis|Prosthesis implantation|Implantation of prosthetic device|Insertion of prosthetic device|Arthroplasty",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	[^	]{0,45}prosthe[^	]*	Procedure	SNOMED	Procedure	S	"" concept.tsv | head -50; echo ---; grep -E ""	14734007	|	387713003	"" concept.tsv; grep -E ""^(4149999|4044378)	(Maps to|Maps to value)"" concept_relationship.tsv",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	(Invasive procedure|Invasive diagnostic procedure|Invasive therapeutic procedure|Ambulatory procedure|Ambulatory care procedure|Outpatient surgery|Day surgery|Ambulatory surgical procedure)	"" concept.tsv; for id in $(grep -iE ""^[0-9]+	Invasive procedure	"" concept.tsv | cut -f1); do grep -E """,
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""	[^	]*(charlson|sequential organ failure|SOFA|qSOFA)[^	]*	"" concept.tsv | grep -E ""	S	"" | cut -f1-7",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	(Ampicillin|Penicillin|Penicillin G|Penicillin V|Benzylpenicillin|Methicillin|Oxacillin|Cloxacillin|Cefoxitin|Vancomycin|Amoxicillin\+Clavulanate|Amoxicillin|Piperacillin\+Tazobactam|Ceftriaxone|Cefotaxime|Cefepime|Ceftazidime|Ciprofloxacin|Meropenem|Ceftolozane\+Tazobactam|Ceftazidime\+Avib",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	(Carrier[^	]{0,40}|Colonization[^	]{0,30}|Colonisation[^	]{0,30}|[^	]{0,20}carrier state[^	]{0,20})	(Observation|Condition)	SNOMED	"" concept.tsv | cut -f1-8 | head -30; echo; grep -E ""^4280828	"" concept_ancestor_direct.tsv | head; grep -E ""	4280828$"" concept_ancestor_direct.tsv",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -E ""^(4106092|37175238|1448435|4016890)	"" concept.tsv | cut -f1-7; grep -iE ""^[0-9]+	(Multidrug resistant organism|Multidrug-resistant organism|Multi-drug resistant organism|Infection caused by multidrug resistant organism|Multiple drug resistance|Multidrug resistance|Carrier of multidrug resistant organ",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	(Skin and soft tissue infection|Infection of skin and/or subcutaneous tissue|Soft tissue infection|Intra-abdominal infection|Infectious disease of abdomen|Intraabdominal infection|Bone and joint infection|Infection of bone and joint|Musculoskeletal infective disorder|Osteoarticular infection",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	[^	]*(ear, nose|ENT infection|otorhinolaryng|head and neck infection|infection of head and neck|obstetric[^	]*infection|infection[^	]*pregnan|maternal infection|puerperal sepsis|osteoarticular|bone and joint)[^	]*	(Condition|Observation)	SNOMED	[^	]*	[^	]*	S	"" concept.tsv | cut -f1-7 | head ",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	[^	]*(ear, nose|otorhinolaryng|head and neck|obstetric|maternal infect|puerperal|osteoarticular|bone and joint)[^	]*infect[^	]*	"" concept.tsv | grep ""	SNOMED	"" | grep ""	S	"" | cut -f1-7 | head -30; grep -iE ""^[0-9]+	(Infection of ear|Infection of bone|Infective arthritis|Osteomyelitis|Pharyng",
+Bash,"cd ""<analyst_folder>/vocabulary""
+anc() { local cur=""$1"" all=""""; for i in $(seq 1 25); do pat=$(echo $cur | tr ' ' '|'); [ -z ""$pat"" ] && break; par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); new=""""; for p in $par; do case "" $all "" in *"" $p ""*) ;; *) all=""$all $p""; new=""$new $p"";; esac; done; cur=$(echo ",
+Bash,"cd ""<analyst_folder>/vocabulary""
+cur=42537216; seen=""""; for i in 1 2 3 4 5 6 7 8; do pat=$(echo $cur | tr ' ' '|'); par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); echo ""L$i: $par""; cur=""$par""; done 2>/dev/null | head -8
+grep -E ""^(4258835|4181811|4028265)	"" concept.tsv | cut -f1,2",
+Bash,"cd ""<analyst_folder>/vocabulary""
+grep -E ""^(42537043|1077006|4326841|4028389|4307774|4029043|433823|762465)	"" concept.tsv | cut -f1-7
+grep -iE ""^[0-9]+	[^	]*(central venous catheter|venous catheter|vascular catheter|intravascular catheter|catheter-related|catheter related|line infection)[^	]*	Condition	SNOMED	"" concept.tsv | grep ""	S	"" | cut -f",
+Bash,"cd ""<analyst_folder>/vocabulary""
+anc() { local cur=""$1"" all=""""; for i in $(seq 1 25); do pat=$(echo $cur | tr ' ' '|'); [ -z ""$pat"" ] && break; par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); new=""""; for p in $par; do case "" $all "" in *"" $p ""*) ;; *) all=""$all $p""; new=""$new $p"";; esac; done; cur=$(echo ",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -E ""^(132797|196236|4120120|40480136|46273700|4019967|4146536|4032243|4324124|40482357|45876925|36310349|45880237|4155973|4004517|4322976|42537043|4149606|1076394)	"" concept.tsv | cut -f1-7",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -E ""^(4234631|4204620|4149606)	(Maps to|Maps to value)	"" concept_relationship.tsv; grep -E ""^(4120112|4053611)	"" concept.tsv | cut -f1-3",
+Bash,"cd ""<analyst_folder>/vocabulary""
+grep -E ""^(4023112|37156340)	"" concept.tsv | cut -f1-3
+anc() { local cur=""$1"" all=""""; for i in $(seq 1 25); do pat=$(echo $cur | tr ' ' '|'); [ -z ""$pat"" ] && break; par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); new=""""; for p in $par; do case "" $all "" in *"" $p ""*) ;; *)",
+Bash,"cd ""<analyst_folder>/vocabulary"" && grep -iE ""^[0-9]+	(Hyperthermia|Hypothermia|Fever|Pyrexia|Body temperature above reference range|Body temperature below reference range|Normal body temperature|Body temperature normal|Tachycardia|Hypotension|Low blood pressure|Tachypnea|Hypoxemia|Altered mental status)	[^	]*	SNOMED	"" concept.tsv | cut -f1-8; ",
+Bash,"cd ""<analyst_folder>/vocabulary""
+grep -E ""^(4260205|4166729)	"" concept.tsv | cut -f1-7
+anc() { local cur=""$1"" all=""""; for i in $(seq 1 25); do pat=$(echo $cur | tr ' ' '|'); [ -z ""$pat"" ] && break; par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); new=""""; for p in $par; do case "" $all "" in *"" $p ""*) ;; *) ",
+Bash,"cd ""<analyst_folder>/vocabulary""
+anc() { local cur=""$1"" all=""""; for i in $(seq 1 25); do pat=$(echo $cur | tr ' ' '|'); [ -z ""$pat"" ] && break; par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); new=""""; for p in $par; do case "" $all "" in *"" $p ""*) ;; *) all=""$all $p""; new=""$new $p"";; esac; done; cur=$(echo ",
+Bash,"cd ""<analyst_folder>/vocabulary""
+anc() { local cur=""$1"" all=""""; for i in $(seq 1 25); do pat=$(echo $cur | tr ' ' '|'); [ -z ""$pat"" ] && break; par=$(grep -E ""	($pat)$"" concept_ancestor_direct.tsv | cut -f1 | sort -u | tr '\n' ' '); new=""""; for p in $par; do case "" $all "" in *"" $p ""*) ;; *) all=""$all $p""; new=""$new $p"";; esac; done; cur=$(echo ",
+SubagentHandback,,

@@ -1,0 +1,83 @@
+# CHANGES: revision of spec_start after inputs_rules/ETL_basic_rules.md
+
+Format: file | what changed | justification (ETL rule IDs; expert practices) | new confidence.
+R1-R10 are the revised global decisions in ASSUMPTIONS_REVISED.md. In every changed row file, the following spec_start branches were removed: the NEG list, the generic attribute lists (CUR_ATTR/HIST_ATTR), the `*_source_concept_id` matches, and the PROCEDURE_OCCURRENCE / DEVICE_EXPOSURE / vital-sign MEASUREMENT fallbacks. The rules fix one representation per item, and under H3 those branches could count explicit "No" rows (R4; E5, E7). Concept sets are kept unless a line says otherwise. Where they conflict with a changed file, CHANGES.md and ASSUMPTIONS_REVISED.md replace the spec_start RATIONALE entries for that file.
+
+- cohort.sql | index = start of the 9203 visit; sepsis = ED CONDITION_OCCURRENCE (visit set, status not 32890) in desc(132797, 4029281) minus desc(196236), no observation/source branches; bc_positive = culture MEASUREMENT linked by 1147049 to SPECIMEN 4001225 with value 9191, any date | P2, S2, H1, S1, L1, P5, M1, M5, M6; E7, E9, E11 | high
+- age.sql | recorded-age branch removed; age = completed years from the PERSON birth date to the index date | P1, N1, P2; E7 | high
+- isolates.sql | rebuilt on the M chain: one isolate per positive blood culture; organism = OBSERVATION linked by 1147138 (4259632 = none, Other bacteria); mdro = M3 flag linked by 1147165, value 9191; "MDRO organism concept" rule, T2b/T3 and test lists removed; isolate_id = measurement_id | M1, M2, M3, M6, V2; E8, E9, E11 | high
+- phenotypes.sql | phenotype = M4 MEASUREMENT linked by 1147165 to the isolate's organism, value 45878594, concept in an exact list of 18 LOINC "<antibiotic> [Susceptibility]" concepts; ILIKE match and resistant-organism inference removed | M4, M2; E1, E7, E11 | medium-high
+- rows/s3_06.sql | age >= 66 completed years on the index date from the birth date; item-8 flag lookup removed | P1; E7, E11 | high
+- rows/s3_09.sql | R2 template; set unchanged | H1, P5, P6, S1, L1; E7 | medium
+- rows/s3_10.sql | R2 template | H1, P5, S1, L1; E7 | high
+- rows/s3_11.sql | R2 template | H1, P5, S1, L1; E7 | high
+- rows/s3_12.sql | R2 template; renal-fossa exclusion kept | H1, P5, S1, L1; E7 | medium-high
+- rows/s3_13.sql | R2 template | H1, P5, S1, L1; E7 | high
+- rows/s3_14.sql | R2 template | H1, P5, S1, L1; E7 | high
+- rows/s3_15.sql | R2 template | H1, P5, S1, L1; E7 | high
+- rows/s3_16.sql | R2 template | H1, P5, S1, L1; E7 | medium
+- rows/s3_17.sql | R2 template | H1, P5, S1, L1; E7 | high
+- rows/s3_18.sql | R2 template | H1, P5, S1, L1; E7 | high
+- rows/s3_19.sql | R2 template; skin-infection exclusion kept | H1, P5, S1, L1; E7 | medium
+- rows/s3_20.sql | R2 template | H1, P5, S1, L1; E7 | high
+- rows/s3_21.sql | R2 template | H1, P5, S1, L1; E7 | medium
+- rows/s3_22.sql | R2 template (the Observation-domain branch carries 4012368); non-standard 40519497, 40447486 dropped (they map into the set) | H1, P5, V1; E7 | medium
+- rows/s3_23.sql | R2 template | H1, P5, S1, L1; E7 | medium-low
+- rows/s3_24.sql | R2 template; keeps the source branch only for concept 0 with a tenesmus concept that has no 'Maps to' (4149860 etc.) | H1, P5, V1; E2, E7 | medium
+- rows/s3_26.sql | R2 template + R8 non-null source value (drops H5 threshold-derived rows); vital-attribute branches removed | H5, H3, P5, G4; E5, E11 | medium
+- rows/s3_27.sql | as s3_26; adds 40493512 Oxygen saturation below reference range | H5, H3, G4; E11 | medium
+- rows/s3_28.sql | as s3_26 | H5, G4; E11 | medium
+- rows/s3_29.sql | as s3_26; set kept (bare Fever stays a symptom) | H5, G4; E11 | medium-low
+- rows/s3_30.sql | as s3_26 | H5, G4; E11 | medium
+- rows/s3_31.sql | R2 template (436222 is Observation domain, so it is an OBSERVATION); no R8 filter (item 59 is not derived) | H1, H3, P5; E5 | medium-high
+- rows/s3_32.sql | as s3_26 | H5, G4; E11 | medium
+- rows/s3_34.sql | R3 template | H2, H3, H4; E3, E4, E5 | high
+- rows/s3_35.sql | R3 template | H2, H3, H4; E3, E4 | medium
+- rows/s3_36.sql | R3 template | H2, H3, H4; E3, E4 | medium
+- rows/s3_37.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_38.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_39.sql | R3 template | H2, H3; E3, E4 | medium
+- rows/s3_40.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_41.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_42.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_43.sql | R3 template; 4148231 dropped (H4 gives every Yes a row under the item concept); excludes desc(438112) because item-21 codes such as C22 map under Disease of liver | H2, H4, V2; E7, E11 | medium-high
+- rows/s3_44.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_45.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_46.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_47.sql | R3 template | H2, H3; E3, E4 | medium
+- rows/s3_48.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_49.sql | R3 template | H2, H3; E3, E4 | medium-high
+- rows/s3_50.sql | R3 template | H2, H3; E3, E4 | high
+- rows/s3_59.sql | R3 rows with value in desc(8715 Hospital admission) and attribute outside desc(1340216 within 1 month); date and qualifier classification removed (rows are dated on the index date) | H2, H3, P6, P7; E11 | medium
+- rows/s3_62.sql | same rows with attribute in desc(1340216), or two or more positive admission rows (covers both items using one concept) | H2, H3, P7; E11 | medium
+- rows/s3_60.sql | DRUG_EXPOSURE with visit NULL, start <= index + 365; ATC filter and Rule H removed | D1, D2, V3, P5; E7, E11 | high
+- rows/s3_61.sql | CONDITION_OCCURRENCE with visit NULL, excluding empty syndromes (4327875 with source value NULL) | L1, P5; E11 | high
+- rows/s3_63.sql | R3 template; values desc(4214115, 4052413) (the 'Maps to value' targets of the venous "in situ" findings); device subtree dropped | H7, H2, H3; E7 | medium-high
+- rows/s3_64.sql | R3 template; value 37204303 exact (Device in situ -> Insertion procedure) | H7; E7 | medium-high
+- rows/s3_65.sql | R3 template; adds 4322976 exact (the 'Maps to' of 40573496 Invasive procedure) | H2, V1; E2, E7 | low-medium
+- rows/s3_66.sql | previous infection (visit NULL) dated before index, FACT_RELATIONSHIP 44818768 to its organism, M3 flag value 9191 | L1, M3, P6; E8, E11 | high
+- rows/s3_67.sql | R3 template; values desc(36715149) | H7; E7 | medium-high
+- rows/s3_68.sql | R3 template; 37204304 exact + desc(1242869); device subtree dropped | H2; E7 | medium-low
+- rows/s3_69.sql | colonisation organism (27-27 FACT_RELATIONSHIP, linked by 1147138) whose concept is not 4259632 | L2, M2; E8, E11 | high
+- rows/s3_70.sql | R3 template; value 4301351 exact | H2; E7 | medium
+- rows/s3_71.sql | R3 template; values desc(4138933) | H2, P7; E7 | medium-high
+- rows/s3_72.sql | any colonisation chain row (27-27 FACT_RELATIONSHIP) dated index-365 to index | L2, M5, P6; E8, E11 | high
+- rows/s3_73.sql | R3 template; values desc(4145884, 4165384) | H7; E7 | medium-high
+- rows/s3_74.sql | R3 template; same set without source concepts | H2; E7 | medium
+- rows/s3_75.sql | R3 template; device 4236069 and sources dropped | H2; E7 | medium
+- rows/s3_76.sql | R3 template; values desc(4227418) | H7; E7 | high
+- rows/s3_77.sql | R3 template; device subtree and sources dropped | H2; E7 | medium
+- rows/s3_79.sql | site row = CONDITION_OCCURRENCE with status 32890 (R5); Rule E removed | S1; E10 | high
+- rows/s3_80.sql | R5 | S1; E10 | high
+- rows/s3_81.sql | R5 site row whose concept is in none of the 11 named sets and whose source value is not NULL (R8) | S1, G4; E6, E11 | medium
+- rows/s3_82.sql | R5 | S1; E10 | medium
+- rows/s3_83.sql | R5 | S1; E10 | high
+- rows/s3_84.sql | R5 | S1; E10 | high
+- rows/s3_85.sql | R5; source 1076394 dropped | S1, V1; E10 | medium
+- rows/s3_86.sql | R5 | S1; E10 | medium
+- rows/s3_87.sql | R5 | S1; E10 | medium-high
+- rows/s3_88.sql | R5 | S1; E10 | high
+- rows/s3_89.sql | R5 | S1; E10 | high
+- rows/s3_90.sql | R5 | S1; E10 | medium
+
+All other files (charlson.sql, sofa.sql, rows/s3_07.sql, rows/s3_54.sql to rows/s3_57.sql, and the Markdown files of spec_start) are unchanged.
